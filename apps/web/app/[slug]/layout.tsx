@@ -1,6 +1,6 @@
-import { defaultFont } from '@repo/shared/src/styles/js/vars/font';
 import { css } from '../../styled-system/css';
 import CartContext from './(base)/_components/CartContext';
+import HtmlLang from './_components/HtmlLang';
 
 export async function generateStaticParams() {
   return ['ua', 'en'].map((lang) => ({
@@ -15,17 +15,16 @@ export default async function SlugLayout(
   }>
 ) {
   return (
-    <html lang={(await props.params).slug} className={defaultFont.className}>
-      <body
-        className={css({
-          padding: ' {spacing.side.h}  {spacing.side.h} 0 {spacing.side.h}',
-          sm: {
-            paddingRight: 0,
-          },
-        })}
-      >
-        <CartContext>{props.children}</CartContext>
-      </body>
-    </html>
+    <div
+      className={css({
+        padding: ' {spacing.side.h}  {spacing.side.h} 0 {spacing.side.h}',
+        sm: {
+          paddingRight: 0,
+        },
+      })}
+    >
+      <HtmlLang lang={(await props.params).slug} />
+      <CartContext>{props.children}</CartContext>
+    </div>
   );
 }
