@@ -5,6 +5,8 @@ import tables from '../../../public/assets/tables.json';
 import { useAppContextDispatch } from '../../../src/app/context/AppContext';
 import { lsSaveTableInfo } from '../../../src/localStorage/table';
 import { lsSaveIsDeliveryInfo } from '../../../src/localStorage/isDelivery';
+import { lsGetLanguage } from '../../../src/localStorage/language';
+import { defaultLanguage } from '../../../src/languages/data';
 
 export default function ClientPage() {
   // lsDeleteTableInfo();
@@ -40,7 +42,7 @@ export default function ClientPage() {
     lsSaveTableInfo(table);
     lsSaveIsDeliveryInfo({ isDelivery });
 
-    router.replace(`/ua/categories`);
+    router.replace(`/${lsGetLanguage() ?? defaultLanguage}/categories`);
   }, [tableId]);
 
   return <p></p>;

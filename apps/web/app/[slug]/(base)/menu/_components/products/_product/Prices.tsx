@@ -2,9 +2,9 @@
 import { faUtensils } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import dynamic from 'next/dynamic';
-import { usePathname } from 'next/navigation';
 import { Fragment, useState } from 'react';
 import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { capacityUnit } from '../../../../../../../src/product/utils';
 import { css, cx } from '../../../../../../../styled-system/css';
 import { button, stack } from '../../../../../../../styled-system/recipes';
@@ -13,7 +13,7 @@ import { useCartDispatch } from '../../../../_components/CartContext';
 const AddedOrder = dynamic(() => import('./AddedOrder'));
 
 export default function Prices(props: { value: any }) {
-  const lang = usePathname().split('/')[1] ?? 'ua';
+  const { lang, t } = useLanguage();
   const appCtx = useAppContext();
   const cartDispatch = useCartDispatch();
 
@@ -131,7 +131,7 @@ export default function Prices(props: { value: any }) {
             className={cx(button())}
           >
             <FontAwesomeIcon icon={faUtensils} size='lg' />
-            Додати до замовлення
+            {t.product.addToOrder}
           </button>
         )}
         {showAddedOrder && canOrder && (

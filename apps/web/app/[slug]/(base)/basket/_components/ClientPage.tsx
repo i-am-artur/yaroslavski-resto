@@ -7,6 +7,7 @@ import Order from './Order';
 import Products from './Products';
 import Total from './Total';
 import { useAppContext } from '../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../src/languages/LanguageContext';
 import { useCart } from '../../_components/CartContext';
 import ClientContacts from './ClientContacts';
 // import { QrIndexT } from '../../../../src/instances/languages/translation/qr/index/ua';
@@ -31,6 +32,7 @@ export const defaultContactError = {
 export default function ClientPage() {
   const appCtx = useAppContext();
   const cart = useCart();
+  const { lang, t } = useLanguage();
   const [orderIsSent, setOrderIsSent] = useState(false);
   const [clientContacts, setClientContacts] = useState({
     name: '',
@@ -60,8 +62,8 @@ export default function ClientPage() {
                   justifyContent: 'space-between',
                 })}
               >
-                <h4>Найменування</h4>
-                <h4>Кількість</h4>
+                <h4>{t.basket.item}</h4>
+                <h4>{t.basket.quantity}</h4>
               </div>
               <div
                 title='divider'
@@ -84,7 +86,7 @@ export default function ClientPage() {
                 })}
               >
                 <span>
-                  Сума: <Total value={total} /> &#8372;
+                  {t.basket.total}: <Total value={total} /> &#8372;
                 </span>
                 <span className={css({ marginLeft: 'unit.h' })}> </span>
               </div>
@@ -107,12 +109,12 @@ export default function ClientPage() {
           <h1
             className={css({ marginTop: '100px', textAlign: 'center', color: 'green' })}
           >
-            Дякуємо за замовлення
+            {t.basket.thankYou}
           </h1>
         )}
         {(cartIsEmpty || (!appCtx?.table?.id && !appCtx?.delivery?.isDelivery)) && (
           <NextLink
-            href={`/ua/menu`}
+            href={`/${lang}/menu`}
             className={cx(
               button({ color: 'primary', variant: 'solid' }),
               css({
@@ -129,7 +131,7 @@ export default function ClientPage() {
               })
             )}
           >
-            Повернутися до меню
+            {t.basket.backToMenu}
           </NextLink>
         )}
       </main>

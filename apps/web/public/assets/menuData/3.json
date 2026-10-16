@@ -6,11 +6,11 @@
       "full": ["129b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Greek salad",
       "ua": "Грецький салат"
     },
     "description": {
-      "en": "",
+      "en": "A classic Mediterranean salad of juicy tomatoes, fresh cucumbers, bell pepper, red onion, olives and feta cheese. Dressed with olive oil and oregano for aroma and brightness. Light, fresh and colorful — a taste of sunny Greece on one plate.",
       "ua": "Класичний середземноморський салат із соковитих томатів, свіжих огірків, болгарського перцю, червоної цибулі, оливок і сиру фета. Заправляється оливковою олією з орегано, що надає страві аромату та яскравості. Легкий, свіжий і барвистий — справжня насолода сонячної Греції в одній тарілці"
     },
     "price": {
@@ -36,11 +36,11 @@
       "full": ["130b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Greek salad with grapes",
       "ua": "Грецький салат з виноградом"
     },
     "description": {
-      "en": "",
+      "en": "The classic combination of fresh vegetables, feta and olives, complemented with sweet, juicy grapes. A light, bright and refreshing salad with an unusual, refined accent.",
       "ua": "Класичне поєднання свіжих овочів, фети та оливок, доповнене солодкими соковитими ягідками винограду. Легкий, яскравий і освіжаючий салат з незвичним вишуканим акцентом."
     },
     "price": {
@@ -66,11 +66,11 @@
       "full": ["131b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Homestyle salad",
       "ua": "Домашній салат"
     },
     "description": {
-      "en": "",
+      "en": "A simple, beloved classic full of freshness and natural flavor. Fresh vegetables — tomatoes, cucumbers, herbs and spring onion — make a light, fragrant combination. Dressed with your choice of fragrant oil or smooth sour cream. A light, healthy, homestyle salad for any season.",
       "ua": "Проста й улюблена класика, сповнена свіжості та натурального смаку. Поєднання свіжих овочів — помідорів, огірків, зелені та молодої цибулі — створює легку й ароматну композицію. Заправляється на вибір ароматною олією або ніжною сметаною. Легкий, корисний і по-домашньому щирий салат для будь-якої пори року."
     },
     "price": {
@@ -96,11 +96,11 @@
       "full": ["155b1.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Green salad",
       "ua": "Зелений салат"
     },
     "description": {
-      "en": "",
+      "en": "A light, fresh salad of tender young cabbage, crunchy cucumbers and fragrant herbs. With a light oil or lemon dressing, it has a natural, refreshing taste and a pleasant texture. An ideal side for meat and fish dishes — simple, healthy and full of spring freshness.",
       "ua": "Легкий і свіжий салат із ніжної молодої капусти, хрустких огірків та ароматної зелені. Заправлений легкою олійною або лимонною заправкою, він має природний, освіжний смак і приємну текстуру. Ідеальний гарнір до м’ясних і рибних страв — простий, корисний і сповнений весняної свіжості"
     },
     "price": {
@@ -123,12 +123,12 @@
     "categories": [13],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Olivier salad with beef tongue",
       "ua": "Олів’є з яловичим язиком"
     },
     "description": {
-      "en": "",
-      "ua": "Класичний улюблений салат у делікатному виконанні. Ніжний відварений яловичий язик поєднується з картоплею, морквою, зеленим горошком, яйцем і маринованими огірками під легким майонезним соусом. Має вишуканий смак, ніжну текстуру й апетитний аромат — страва, що поєднує традицію, святковість і витонченість"
+      "en": "A beloved classic salad in a delicate version. Tender boiled beef tongue is combined with potatoes, carrots, green peas, egg and pickled cucumbers in a light mayonnaise dressing. A refined taste, tender texture and appetizing aroma — a dish that brings together tradition, festivity and elegance.",
+      "ua": "Класичний улюблений салат у делікатному виконанні. Ніжний відварний яловичий язик поєднується з картоплею, морквою, зеленим горошком, яйцем і маринованими огірками під легким майонезним соусом. Має вишуканий смак, ніжну текстуру й апетитний аромат — страва, що поєднує традицію, святковість і витонченість"
     },
     "price": {
       "qr": [
@@ -153,11 +153,11 @@
       "full": ["132b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Caesar salad with lightly salted Norwegian salmon",
       "ua": "Цезар зі слабо солоним норвезьким лососем"
     },
     "description": {
-      "en": "",
+      "en": "A refined variation on the classic. Tender lightly salted salmon meets a fresh mix of greens, cherry tomatoes, crunchy croutons and grated Parmesan. A light Caesar dressing with creamy notes, garlic and anchovies highlights the delicate flavor of the fish. An elegant, balanced and fresh salad with a refined sea accent.",
       "ua": "Вишукана варіація класичної страви. Ніжний слабосолений лосось поєднується зі свіжим міксом салатів, чері томатами, хрусткими грінками та тертим пармезаном. Легкий соус «Цезар» з вершковими нотками, часником і анчоусами підкреслює делікатний смак риби. Елегантний, збалансований і свіжий салат із витонченим морським акцентом."
     },
     "price": {
@@ -183,11 +183,11 @@
       "full": ["133b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Seafood and avocado salad",
       "ua": "Салат з морепродуктів та авокадо"
     },
     "description": {
-      "en": "",
+      "en": "A delicate, fresh salad with a seafood mix, ripe avocado, juicy tomatoes, bell pepper, lettuce and arugula. Red onion adds a light piquancy, while an olive oil and lemon juice dressing brings out the sea aroma and freshness of the ingredients. A light, balanced and refined salad for true gourmets.",
       "ua": "Ніжний і свіжий салат із міксом морепродуктів, стиглого авокадо, соковитих томатів, болгарського перцю, листя салату та руколі. Червона цибуля додає легкої пікантності, а заправка з оливкової олії та лимонного соку підкреслює морський аромат і свіжість інгредієнтів. Легкий, збалансований і витончений салат для справжніх гурманів"
     },
     "price": {
@@ -210,12 +210,12 @@
     "categories": [13],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Salmon and avocado salad",
       "ua": "Салат з Лососем та авокадо"
     },
     "description": {
-      "en": "",
-      "ua": "слабо солоний норвезький лосось, авокадо, помідори, болгарський перець, листя салату, рукола, оливкова олія, лимон та червона цибуля"
+      "en": "Lightly salted Norwegian salmon, avocado, tomatoes, bell pepper, lettuce, arugula, olive oil, lemon and red onion",
+      "ua": "Слабо солоний норвезький лосось, авокадо, помідори, болгарський перець, листя салату, рукола, оливкова олія, лимон та червона цибуля"
     },
     "price": {
       "qr": [
@@ -231,11 +231,11 @@
     "categories": [13],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Philadelphia salad",
       "ua": "Салат Філадельфія"
     },
     "description": {
-      "en": "",
+      "en": "A salad mix with lightly salted Norwegian salmon, balls of Philadelphia cheese in sesame, fresh cucumbers and cherry tomatoes. Finished with Parmesan and a light orange and honey dressing. Tender, bright and refined in taste.",
       "ua": "Салатний мікс із слабо солоним норвезьким лососем, кульками сиру «Філадельфія» в кунжуті, свіжими огірками та чері. Завершений пармезаном і легкою апельсиново-медовою заправкою. Ніжний, яскравий та вишуканий у смаку."
     },
     "price": {
@@ -258,11 +258,11 @@
     "categories": [13],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Shuba (layered herring salad) with lightly salted Norwegian salmon",
       "ua": "Шуба зі слабо солоним норвезьким лососем"
     },
     "description": {
-      "en": "",
+      "en": "A modern take on the classic dish. Layers of tender lightly salted salmon and herring are combined with boiled beetroot, carrots, potatoes, egg and green onion. A light mayonnaise dressing adds tenderness and brings all the ingredients together. A bright, hearty and refined dish where tradition meets the delicate taste of the North.",
       "ua": "Сучасна інтерпретація класичної страви. Шари ніжного слабосолоного лосося та оселедця поєднуються з вареним буряком, морквою, картоплею, курячим яйцем і зеленою цибулею. Легкий майонезний соус додає ніжності та гармонійно поєднує всі інгредієнти. Яскрава, ситна й вишукана страва, у якій традиція зустрічається з делікатним смаком Півночі."
     },
     "price": {
@@ -285,11 +285,11 @@
     "categories": [13],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Caesar salad with dry-cured smoked duck fillet",
       "ua": "Цезар з сирокопченим філе качки"
     },
     "description": {
-      "en": "",
+      "en": "An original take on the classic salad with a noble meaty accent. Tender dry-cured smoked duck fillet is combined with a fresh mix of greens, cherry tomatoes, crunchy croutons and Parmesan. Our signature Caesar dressing adds creamy tenderness and a light spicy aftertaste. A refined, fragrant and balanced salad for true gourmets.",
       "ua": "Оригінальна інтерпретація класичного салату з благородним м’ясним акцентом. Ніжне сирокопчене філе качки поєднується зі свіжим міксом салатів, чері томатами, хрусткими грінками та пармезаном. Фірмовий соус «Цезар» додає вершкової ніжності та легкого пряного післясмаку. Вишуканий, ароматний і збалансований салат для справжніх гурманів."
     },
     "price": {
@@ -312,11 +312,11 @@
     "categories": [13],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Salad with prosciutto, arugula, cherry tomatoes and mini mozzarella",
       "ua": "Салат з прошутто, руколою, томатами чері та моцарелою міні"
     },
     "description": {
-      "en": "",
+      "en": "A light, elegant Italian-style dish. Soft mozzarella, sweet cherry tomatoes, fragrant arugula and thinly sliced prosciutto create a harmony of taste and aroma. Dressed with olive oil and a light balsamic sauce — a salad that radiates freshness, lightness and Mediterranean elegance.",
       "ua": "Легка й витончена страва в італійському стилі. Поєднання ніжної моцарели, солодких томатів чері, ароматної руколи та тонко нарізаного прошуто створює гармонію смаку та аромату. Заправлений оливковою олією й легким бальзамічним соусом — салат, що випромінює свіжість, легкість і середземноморську елегантність."
     },
     "price": {
@@ -342,12 +342,12 @@
       "full": ["135b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Mixed salad with duck breast",
       "ua": "Мікс салат з качиною грудкою"
     },
     "description": {
-      "en": "",
-      "ua": "карамелізованої грушою, сиром дорблю, руколой, виноградом, кедровими горішками під медово гірчичним соусом"
+      "en": "With caramelized pear, Dor Blue cheese, arugula, grapes and pine nuts, with honey mustard dressing",
+      "ua": "З карамелізованою грушею, сиром дорблю, руколою, виноградом, кедровими горішками під медово-гірчичним соусом"
     },
     "price": {
       "qr": [
@@ -369,12 +369,12 @@
     "categories": [14],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Mixed salad with grilled salmon",
       "ua": "Мікс салат з Лососем гриль"
     },
     "description": {
-      "en": "",
-      "ua": "Груша, авокадо, в’ялені томати та пармезан, кедровими горішками під медово гірчичним соусом"
+      "en": "Pear, avocado, sun-dried tomatoes, Parmesan and pine nuts, with honey mustard dressing",
+      "ua": "Груша, авокадо, в’ялені томати та пармезан, кедрові горішки під медово-гірчичним соусом"
     },
     "price": {
       "qr": [
@@ -393,12 +393,12 @@
       "full": ["136b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Spicy salad with charcoal-grilled pork",
       "ua": "Гострий салат зі свинини з мангала"
     },
     "description": {
-      "en": "",
-      "ua": "з міксом свіжих овочів та зелені , з часникова оливковою заправкою, під картоплею пай"
+      "en": "With a mix of fresh vegetables and herbs and a garlic olive oil dressing, topped with potato straws",
+      "ua": "З міксом свіжих овочів та зелені, з часниково-оливковою заправкою, під картоплею пай"
     },
     "price": {
       "qr": [
@@ -420,12 +420,12 @@
     "categories": [14],
     "image": "1.jpg",
     "name": {
-      "en": "Hachapuri Adjarski with cheese",
-      "ua": "Мікс салат з карамелізованої курячої печінки"
+      "en": "Mixed salad with caramelized chicken liver",
+      "ua": "Мікс салат з карамелізованою курячою печінкою"
     },
     "description": {
-      "en": "",
-      "ua": "під медово-гірчичним соусом"
+      "en": "With honey mustard dressing",
+      "ua": "Під медово-гірчичним соусом"
     },
     "price": {
       "qr": [
@@ -450,7 +450,7 @@
       "full": ["137b.webp"]
     },
     "name": {
-      "en": "Hachapuri Adjarski with cheese",
+      "en": "Caesar salad with grilled chicken",
       "ua": "Цезар з куркою гриль"
     },
     "description": {
@@ -480,7 +480,7 @@
       "full": ["138b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Caesar salad with grilled prawns",
       "ua": "Цезар з креветками гриль"
     },
     "description": {
@@ -507,7 +507,7 @@
     "categories": [14],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Crispy eggplant salad",
       "ua": "Салат з хрусткими баклажанами"
     },
     "description": {
@@ -537,12 +537,12 @@
       "full": ["139b.webp", "139b1.webp", "139b2.webp", "139b3.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Salad with veal steak and sun-dried tomatoes",
       "ua": "Салат з телячим стейком та в’яленими томатами"
     },
     "description": {
-      "en": "",
-      "ua": "Перець каппі, печериці, оливкова-лимонна  заправка, мікс салатного листя"
+      "en": "Kapia pepper, mushrooms, olive oil and lemon dressing, mixed salad leaves",
+      "ua": "Перець каппі, печериці, оливково-лимонна заправка, мікс салатного листя"
     },
     "price": {
       "qr": [
@@ -567,7 +567,7 @@
       "full": ["140b.jpg", "140b1.jpg", "140b2.jpg"]
     },
     "name": {
-      "en": "Hachapuri Adjarski with cheese",
+      "en": "Grilled vegetable sauté",
       "ua": "Соте з овочів гриль"
     },
     "description": {

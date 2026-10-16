@@ -6,7 +6,7 @@
       "full": ["71a.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Red borscht with beans, pampushky buns and garlic",
       "ua": "Борщ червоний з квасолею з пампушками та часником"
     },
     "description": {
@@ -36,7 +36,7 @@
       "full": ["x71.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Green borscht with mushrooms",
       "ua": "Борщ зелений з печерицями"
     },
     "description": {
@@ -66,8 +66,8 @@
       "full": ["x71a.jpg"]
     },
     "name": {
-      "en": "Hachapuri Adjarski with cheese",
-      "ua": "Том Ям з креветкой"
+      "en": "Tom Yum with prawns",
+      "ua": "Том Ям з креветкою"
     },
     "description": {
       "en": "",
@@ -93,7 +93,7 @@
     "categories": [71],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Kharcho",
       "ua": "Харчо"
     },
     "description": {
@@ -123,8 +123,8 @@
       "full": ["x71n_th.jpg"]
     },
     "name": {
-      "en": "",
-      "ua": "Юшка грибная з булгуром"
+      "en": "Mushroom soup with bulgur",
+      "ua": "Юшка грибна з булгуром"
     },
     "description": {
       "en": "",
@@ -150,7 +150,7 @@
     "categories": [71],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Minestrone vegetable soup",
       "ua": "Юшка овочева Мінестроне"
     },
     "description": {
@@ -180,7 +180,7 @@
       "full": ["x71b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Lentil purée soup",
       "ua": "Суп пюре з сочевиці"
     },
     "description": {
@@ -207,8 +207,8 @@
     "categories": [71],
     "image": null,
     "name": {
-      "en": "",
-      "ua": "Крем суп грибной"
+      "en": "Cream of mushroom soup",
+      "ua": "Крем-суп грибний"
     },
     "description": {
       "en": "",
@@ -237,7 +237,7 @@
       "full": ["x71c.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Lobiani (bean-filled bread)",
       "ua": "Лобіані"
     },
     "description": {
@@ -267,7 +267,7 @@
       "full": ["x71d.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Braised cabbage with mushrooms",
       "ua": "Тушкована капуста з грибами"
     },
     "description": {
@@ -297,7 +297,7 @@
       "full": ["x71e.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Eggplant in adjika with bulgur",
       "ua": "Баклажани в аджиці з булгуром"
     },
     "description": {
@@ -327,12 +327,12 @@
       "full": ["x71f.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Dolma with oriental filling",
       "ua": "Долма зі східною начинкою"
     },
     "description": {
-      "en": "",
-      "ua": "та соусом Баже"
+      "en": "With bazhe sauce",
+      "ua": "З соусом Баже"
     },
     "price": {
       "qr": [
@@ -357,12 +357,12 @@
       "full": ["x71g.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato zrazy with mushrooms",
       "ua": "Зрази картопляні з грибами"
     },
     "description": {
-      "en": "",
-      "ua": "з майонезом"
+      "en": "With mayonnaise",
+      "ua": "З майонезом"
     },
     "price": {
       "qr": [
@@ -387,12 +387,12 @@
       "full": ["x71h.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato zrazy with lobio (beans)",
       "ua": "Зрази картопляні з лобіо"
     },
     "description": {
-      "en": "",
-      "ua": "з соусом Баже"
+      "en": "With bazhe sauce",
+      "ua": "З соусом Баже"
     },
     "price": {
       "qr": [
@@ -417,12 +417,12 @@
       "full": ["x71i.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato zrazy with sauerkraut",
       "ua": "Зрази картопляні з Квашеною капустою"
     },
     "description": {
-      "en": "",
-      "ua": "з соусом Сацібелі"
+      "en": "With satsebeli sauce",
+      "ua": "З соусом Сацебелі"
     },
     "price": {
       "qr": [
@@ -444,7 +444,7 @@
     "categories": [73],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Ojakhuri with mushrooms",
       "ua": "Оджахурі з грибами"
     },
     "description": {
@@ -471,12 +471,12 @@
     "categories": [73],
     "image": null,
     "name": {
-      "en": "",
+      "en": "“Yerevan” side dish in adjika",
       "ua": "Гарнір «Єреван» в аджиці"
     },
     "description": {
-      "en": "",
-      "ua": "спаржева квасоля, болгарський перець з помідорами"
+      "en": "Green beans, bell pepper and tomatoes",
+      "ua": "Спаржева квасоля, болгарський перець з помідорами"
     },
     "price": {
       "qr": [
@@ -498,7 +498,7 @@
     "categories": [73],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Couscous with seafood",
       "ua": "Кус кус з морепродуктами"
     },
     "description": {
@@ -528,7 +528,7 @@
       "full": ["x71k.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Mushrooms in bazhe sauce",
       "ua": "Печериці під соусом Баже"
     },
     "description": {
@@ -555,12 +555,12 @@
     "categories": [72],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Lobio rolls",
       "ua": "Роли з Лобіо"
     },
     "description": {
-      "en": "",
-      "ua": "лобіо з волоськими горіхами в лаваші"
+      "en": "Lobio with walnuts in lavash",
+      "ua": "Лобіо з волоськими горіхами в лаваші"
     },
     "price": {
       "qr": [
@@ -582,7 +582,7 @@
     "categories": [72],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Badrijani pkhali with bazhe sauce and pomegranate",
       "ua": "Пхалі бадріджані з соусом Баже та гранатом"
     },
     "description": {
@@ -609,7 +609,7 @@
     "categories": [72],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Pkhali with spinach / beetroot / beans / carrot",
       "ua": "Пхалі зі шпинату/ буряка / лобіо/ моркви"
     },
     "description": {
@@ -639,7 +639,7 @@
       "full": ["x71l.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato pancakes with mushrooms",
       "ua": "Деруни з грибами"
     },
     "description": {
@@ -669,7 +669,7 @@
       "full": ["x71m.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato pancakes with spinach",
       "ua": "Деруни зі шпинатом"
     },
     "description": {
@@ -699,7 +699,7 @@
       "full": ["x71n.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Potato pancakes with tiger prawn tails",
       "ua": "Деруни з хвостами Тигрових креветок"
     },
     "description": {
@@ -726,7 +726,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With coconut cheese",
       "ua": "З Кокосовим сиром"
     },
     "description": {
@@ -761,7 +761,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With coconut cheese and mushrooms",
       "ua": "З Кокосовим сиром та грибами"
     },
     "description": {
@@ -796,7 +796,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With vegetables",
       "ua": "З Овочами"
     },
     "description": {
@@ -831,7 +831,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With lobio (beans)",
       "ua": "З Лобіо"
     },
     "description": {
@@ -866,7 +866,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With sauté: eggplant, sweet pepper, tomatoes",
       "ua": "З Соте Баклажани, солодкий перець, томати"
     },
     "description": {
@@ -901,7 +901,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With spinach",
       "ua": "З Шпинатом"
     },
     "description": {
@@ -936,7 +936,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With spinach and mushrooms",
       "ua": "З Шпинатом та грибами"
     },
     "description": {
@@ -971,7 +971,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With potatoes and mushrooms",
       "ua": "З Картоплею та грибами"
     },
     "description": {
@@ -1006,7 +1006,7 @@
     "categories": [75],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With tiger prawns, eggplant and sweet pepper",
       "ua": "З Тигровими креветками, Баклажанами та солодким перцем"
     },
     "description": {
@@ -1041,7 +1041,7 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Vegetable",
       "ua": "Овочева"
     },
     "description": {
@@ -1076,7 +1076,7 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Lobio (beans)",
       "ua": "Лобіо"
     },
     "description": {
@@ -1111,7 +1111,7 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Sauté: eggplant, sweet pepper, tomatoes",
       "ua": "Соте Баклажани, солодкий перець, томати"
     },
     "description": {
@@ -1146,7 +1146,7 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Spinach",
       "ua": "Шпинат"
     },
     "description": {
@@ -1181,8 +1181,8 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
-      "ua": "Шпинатом та томатами"
+      "en": "Spinach and tomatoes",
+      "ua": "Шпинат та томати"
     },
     "description": {
       "en": "",
@@ -1216,7 +1216,7 @@
     "categories": [76],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Potatoes and mushrooms",
       "ua": "Картопля з грибами"
     },
     "description": {
@@ -1251,7 +1251,7 @@
     "categories": [77],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With coconut cheese",
       "ua": "З Кокосовим сиром"
     },
     "description": {
@@ -1286,7 +1286,7 @@
     "categories": [77],
     "image": null,
     "name": {
-      "en": "",
+      "en": "With coconut cheese and mushrooms",
       "ua": "З Кокосовим сиром та грибами"
     },
     "description": {
@@ -1321,7 +1321,7 @@
     "categories": [77],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Wheat basturma and cherry tomatoes",
       "ua": "Бастурма пшенична та томати Чері"
     },
     "description": {
@@ -1359,8 +1359,8 @@
       "full": ["16032025a.jpg"]
     },
     "name": {
-      "en": "",
-      "ua": "Шпинатом та томатами Чері"
+      "en": "Spinach and cherry tomatoes",
+      "ua": "Шпинат та томати Чері"
     },
     "description": {
       "en": "",
@@ -1394,12 +1394,12 @@
     "categories": [78],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Vegetable pizza on lavash",
       "ua": "Овочева на лаваші"
     },
     "description": {
-      "en": "",
-      "ua": "томати, болгарський перець, гриби, сир Веган моцарела, соус з томатів, соус песто"
+      "en": "Tomatoes, bell pepper, mushrooms, vegan mozzarella, tomato sauce, pesto",
+      "ua": "Томати, болгарський перець, гриби, сир Веган моцарела, соус з томатів, соус песто"
     },
     "price": {
       "qr": [
@@ -1421,12 +1421,12 @@
     "categories": [78],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Salami",
       "ua": "Салями"
     },
     "description": {
-      "en": "",
-      "ua": "Салями пшенична,томати, болгарський перець, сир Веган моцарела, соус з томатів, соус песто"
+      "en": "Wheat salami, tomatoes, bell pepper, vegan mozzarella, tomato sauce, pesto",
+      "ua": "Салями пшенична, томати, болгарський перець, сир Веган моцарела, соус з томатів, соус песто"
     },
     "price": {
       "qr": [
@@ -1448,12 +1448,12 @@
     "categories": [78],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Basturma",
       "ua": "Бастурма"
     },
     "description": {
-      "en": "",
-      "ua": "Бастурма пшенична,томати, болгарський перець, Веган моцарела, соус з томатів, соус песто"
+      "en": "Wheat basturma, tomatoes, bell pepper, vegan mozzarella, tomato sauce, pesto",
+      "ua": "Бастурма пшенична, томати, болгарський перець, Веган моцарела, соус з томатів, соус песто"
     },
     "price": {
       "qr": [
@@ -1475,7 +1475,7 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Caesar",
       "ua": "Цезар"
     },
     "description": {
@@ -1502,7 +1502,7 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Caesar salad with grilled prawns",
       "ua": "Цезар з креветками гриль"
     },
     "description": {
@@ -1529,7 +1529,7 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Greek salad",
       "ua": "Грецький салат"
     },
     "description": {
@@ -1559,7 +1559,7 @@
       "full": ["16032025.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Greek salad with grapes",
       "ua": "Грецький салат з виноградом"
     },
     "description": {
@@ -1586,7 +1586,7 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Olivier salad with mushrooms",
       "ua": "Олів’є з печерицями"
     },
     "description": {
@@ -1613,7 +1613,7 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Olivier salad with prawns and avocado",
       "ua": "Олів’є з креветками та авокадо"
     },
     "description": {
@@ -1640,12 +1640,12 @@
     "categories": [79],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Spicy vegetable salad",
       "ua": "Гострий овочевий салат"
     },
     "description": {
-      "en": "",
-      "ua": "з міксом свіжих овочів та зелені , з часникова оливковою заправкою, під картоплею пай"
+      "en": "With a mix of fresh vegetables and herbs and a garlic olive oil dressing, topped with potato straws",
+      "ua": "З міксом свіжих овочів та зелені, з часниково-оливковою заправкою, під картоплею пай"
     },
     "price": {
       "qr": [

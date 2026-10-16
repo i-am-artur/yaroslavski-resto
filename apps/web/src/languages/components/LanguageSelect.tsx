@@ -1,21 +1,20 @@
 'use client';
-import { usePathname } from 'next/navigation';
 import { Fragment, Suspense, useState } from 'react';
-import { css } from '../../../../styled-system/css';
+import { css } from '../../../styled-system/css';
 import { languages } from '../data';
-import { LanguageSelectT } from '../translation/instances/languages/components/languageSelect/ua';
+import { useLanguage } from '../LanguageContext';
 import LanguageList from './languageList/LanguageList';
-// import { createFFmpeg } from '@ffmpeg/ffmpeg';
 
-export default function LanguageSelect(props: { t: LanguageSelectT }) {
+export default function LanguageSelect() {
   const [openLanguageList, setOpenLanguageList] = useState(false);
-  const pathname = usePathname();
+  const { lang, t } = useLanguage();
 
   return (
     <Fragment>
       <select
-        aria-label='Language selection'
-        defaultValue={pathname.split('/')[1]}
+        aria-label={t.aria.languageSelect}
+        value={lang}
+        onChange={() => null}
         className={css({
           marginLeft: 'auto',
           width: 'fit-content',
@@ -33,13 +32,15 @@ export default function LanguageSelect(props: { t: LanguageSelectT }) {
           </option>
         ))}
       </select>
-      <Suspense>
-        <LanguageList
-          open={openLanguageList}
-          onClose={() => setOpenLanguageList(false)}
-          t={props.t}
-        />
-      </Suspense>
+      {/* Mount only while open: Modal pushes a history entry and listens to popstate. */}
+      {openLanguageList && (
+        <Suspense>
+          <LanguageList
+            open={openLanguageList}
+            onClose={() => setOpenLanguageList(false)}
+          />
+        </Suspense>
+      )}
     </Fragment>
   );
 }

@@ -1,7 +1,9 @@
 'use client';
 import { css } from '../../../styled-system/css';
+import { useLanguage } from '../../../src/languages/LanguageContext';
 
 export default function Announcemnt() {
+  const { t } = useLanguage();
   const curDate = new Date();
   // check if date is between 20/12 and 02/01
   const isChristmas =
@@ -32,7 +34,7 @@ export default function Announcemnt() {
             color: '#003a05',
           })}
         >
-          Дорогі любителі смаколиків!
+          {t.announcement.greeting}
         </p>
         <p
           className={css({
@@ -41,7 +43,7 @@ export default function Announcemnt() {
             fontSize: 22,
           })}
         >
-          Вітаємо вас із Новим роком та Різдвом!
+          {t.announcement.congrats}
         </p>
         <p
           className={css({
@@ -49,7 +51,7 @@ export default function Announcemnt() {
             fontSize: 14,
           })}
         >
-          Нехай олів’є завжди буде свіжим, а мандарини соковитими!
+          {t.announcement.wish}
         </p>
         <hr />
         <p>
@@ -91,7 +93,7 @@ export default function Announcemnt() {
             <path d='M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'></path>
           </svg>
           <br />
-          З гіркою у серці та шампанським у келиху повідомляємо:
+          {t.announcement.closedIntro}
           <br />
           <span
             className={css({
@@ -101,7 +103,7 @@ export default function Announcemnt() {
               fontWeight: 'bold',
             })}
           >
-            1 та 2 січня наш ресторан закритий!
+            {t.announcement.closedDates}
           </span>
           <br />
           <br />
@@ -111,9 +113,7 @@ export default function Announcemnt() {
               fontSize: 14,
             })}
           >
-            Чому? Тому що навіть кухарі заслуговують право на олів’є та серіали під
-            пледом. Ми щиро шкодуємо через ваш примусово голодний стан — це трагедія рівня
-            «забув купити мандарини»!
+            {t.announcement.why}
           </span>
         </p>
         <hr />
@@ -123,8 +123,7 @@ export default function Announcemnt() {
             color: '#003a05',
           })}
         >
-          Та не сумуйте! З 3 січня ми знову раді приймати вас із розкритими обіймами (і
-          повними тарелями).
+          {t.announcement.reopen}
           <br />
           <br />
           <span
@@ -133,8 +132,7 @@ export default function Announcemnt() {
               color: '#000000',
             })}
           >
-            Приходьте — пригостимо фірмовим салатом "Післясвятковий детокс" зі знижкою за
-            віру у наше повернення!
+            {t.announcement.offer}
           </span>
         </p>
         <p>
@@ -163,7 +161,7 @@ export default function Announcemnt() {
               fontStyle: 'italic',
             })}
           >
-            З любов’ю і апетитом,
+            {t.announcement.signOff}
           </span>
           <br />
           <br />{' '}
@@ -175,7 +173,7 @@ export default function Announcemnt() {
               fontSize: 18,
             })}
           >
-            Ваш ресторан "Ярославський"
+            {t.announcement.signature}
           </span>
         </p>
       </div>

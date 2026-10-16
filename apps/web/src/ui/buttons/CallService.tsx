@@ -2,15 +2,15 @@
 import { faBell, faHourglassStart } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useAppContext } from '../../app/context/AppContext';
+import { useLanguage } from '../../languages/LanguageContext';
 import { telegramMessage } from '../../services/service';
 import { css, cx } from '../../../styled-system/css';
 import { button } from '../../../styled-system/recipes';
-import { useRef, useState } from 'react';
-
-// TODO: add English to button
+import { useState } from 'react';
 
 export default function CallService() {
   const appCtx = useAppContext();
+  const { t } = useLanguage();
   const [isCallServiceEnabled, setIsCallServiceEnabled] = useState(true);
 
   return (
@@ -41,7 +41,7 @@ export default function CallService() {
         )}
       >
         <FontAwesomeIcon icon={faBell} />
-        Виклик Офіціанта
+        {t.callService.callWaiter}
         {!isCallServiceEnabled && <FontAwesomeIcon icon={faHourglassStart} spin={true} />}
       </button>
     )

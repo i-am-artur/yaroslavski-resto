@@ -2,16 +2,17 @@
 import dynamic from 'next/dynamic';
 import { Fragment, useState } from 'react';
 import Prices from './Prices';
-import { usePathname } from 'next/navigation';
 import Divider from '../../../../../../../src/ui/Divider';
 import { css } from '../../../../../../../styled-system/css';
 import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../src/languages/utils';
 // import FullView from './FullView';
 const FullView = dynamic(() => import('./FullView'));
 
 export default function Product(props: { value: any }) {
   const [fullViewOpen, setFullViewOpen] = useState(false);
-  const lang = usePathname().split('/')[1] ?? 'ua';
+  const { lang } = useLanguage();
   const appCtx = useAppContext();
 
   const qrPrice = props.value.price.qr;
@@ -46,10 +47,10 @@ export default function Product(props: { value: any }) {
                 setFullViewOpen(true);
               }}
             >
-              {props.value.name[lang]}
+              {localized(props.value.name, lang)}
             </div>
             <p className={css({ fontSize: '14px', color: '#808080' })}>
-              {props.value.description[lang]}
+              {localized(props.value.description, lang)}
             </p>
             <Prices value={props.value} />
           </div>
@@ -68,7 +69,7 @@ export default function Product(props: { value: any }) {
               borderRadius: 'std',
               // opacity: 0.3,
             })}
-            alt={props.value.description[lang]}
+            alt={localized(props.value.name, lang)}
             loading='lazy'
           />
         </div>
@@ -77,7 +78,6 @@ export default function Product(props: { value: any }) {
             open={fullViewOpen}
             onClose={() => setFullViewOpen(false)}
             product={props.value}
-            lang={lang}
           />
         )}
       </Fragment>

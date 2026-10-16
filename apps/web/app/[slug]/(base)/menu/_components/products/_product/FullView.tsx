@@ -2,17 +2,18 @@
 
 import CloseIconButton from '../../../../../../../src/ui/buttons/CloseIconButton';
 import Modal from '../../../../../../../src/ui/modals/Modal';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../src/languages/utils';
 import { css } from '../../../../../../../styled-system/css';
-import Options from '../../Options';
 import Prices from './Prices';
 
 export default function FullView(props: {
   open: boolean;
   onClose?: () => void;
   product: any;
-  lang: string;
 }) {
-  console.log(props.product);
+  const { lang } = useLanguage();
+
   return (
     <Modal open={props.open} onClose={props.onClose}>
       <div
@@ -52,10 +53,10 @@ export default function FullView(props: {
               fontWeight: 'bold',
             })}
           >
-            {props.product.name[props.lang]}
+            {localized(props.product.name, lang)}
             <CloseIconButton onClick={props.onClose} />
           </h2>
-          <p>{props.product.description[props.lang]}</p>
+          <p>{localized(props.product.description, lang)}</p>
           <div
             className={css({
               overflowX: 'auto',
@@ -83,7 +84,7 @@ export default function FullView(props: {
                         maxHeight: '320px',
                       })}
                       src={`${process.env.basePath}/assets/products/images/${el}`}
-                      alt={props.product.name[props.lang]}
+                      alt={localized(props.product.name, lang)}
                       loading='lazy'
                     />
                   </li>

@@ -9,7 +9,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang='ua' className={defaultFont.className}>
+    <html lang='uk' className={defaultFont.className}>
       <body>
         <StyledComponentsRegistry>
           <AppContext>{children}</AppContext>

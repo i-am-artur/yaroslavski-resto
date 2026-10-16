@@ -2,6 +2,7 @@
 import { Fragment } from 'react';
 import Options from '../(base)/menu/_components/Options';
 import Logo from '../../../src/app/logo/Logo';
+import LanguageSelect from '../../../src/languages/components/LanguageSelect';
 import { IndexT } from '../../../src/languages/translation/app/index/ua';
 import { css, cx } from '../../../styled-system/css';
 import { stack } from '../../../styled-system/recipes';
@@ -13,7 +14,6 @@ import Announcemnt from './Announcment';
 export default async function MenuPage(
   props: Readonly<{
     params: Promise<{ slug: string }>;
-    children: React.ReactNode;
   }>
 ) {
   const lang = (await props.params).slug;
@@ -64,16 +64,19 @@ export default async function MenuPage(
             css({ rowGap: 'inherit', sm: { paddingRight: 'side.h' } })
           )}
         >
+          <div className={css({ display: 'flex' })}>
+            <LanguageSelect />
+          </div>
           <div
             className={css({
-              marginTop: '70px',
+              marginTop: '10px',
               padding: 'item.h',
               textAlign: 'center',
               borderRadius: 'big',
               backgroundColor: 'white',
             })}
           >
-            <Logo lang='ua' className={css({ maxWidth: '100%' })} />
+            <Logo className={css({ maxWidth: '100%' })} />
             <h1 className={css({ fontSize: '1.3rem', fontWeight: 500 })}>{t.name}</h1>
             <address>{t.address}</address>
           </div>

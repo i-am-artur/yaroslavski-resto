@@ -1,5 +1,9 @@
 'use client';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../src/languages/utils';
 
 export default function CategoryItem({ category }: { category: any }) {
-  return <option value={category.id}>{category.name['ua']}</option>;
+  const { lang } = useLanguage();
+
+  return <option value={category.id}>{localized(category.name, lang)}</option>;
 }

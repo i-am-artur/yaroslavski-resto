@@ -2,6 +2,7 @@
 import { css } from '../../../../../styled-system/css';
 import { ClientContactsType } from './ClientPage';
 import NextLink from 'next/link';
+import { useLanguage } from '../../../../../src/languages/LanguageContext';
 
 const inputStyle = css({
   display: 'flex',
@@ -26,6 +27,8 @@ export default function ClientContacts({
     acceptConditions: boolean;
   };
 }) {
+  const { lang, t } = useLanguage();
+
   return (
     <div
       className={css({
@@ -37,7 +40,7 @@ export default function ClientContacts({
     >
       <label className={inputStyle}>
         <span>
-          ім'я: <span className={requiredStyle}>*</span>:
+          {t.contacts.name} <span className={requiredStyle}>*</span>:
         </span>
         <input
           type='text'
@@ -45,12 +48,12 @@ export default function ClientContacts({
           onChange={(e) => onChange({ ...newClientContacts, name: e.target.value })}
         />
         {contactError.name && (
-          <span className={requiredStyle}>Поле обов'язково для заповнення</span>
+          <span className={requiredStyle}>{t.contacts.fieldRequired}</span>
         )}
       </label>
       <label className={inputStyle}>
         <span>
-          Адрес: <span className={requiredStyle}>*</span>:
+          {t.contacts.address} <span className={requiredStyle}>*</span>:
         </span>
         <input
           type='text'
@@ -58,12 +61,12 @@ export default function ClientContacts({
           onChange={(e) => onChange({ ...newClientContacts, address: e.target.value })}
         />
         {contactError.address && (
-          <span className={requiredStyle}>Поле обов'язково для заповнення</span>
+          <span className={requiredStyle}>{t.contacts.fieldRequired}</span>
         )}
       </label>
       <label className={inputStyle}>
         <span>
-          Телефон <span className={requiredStyle}>*</span>:
+          {t.contacts.phone} <span className={requiredStyle}>*</span>:
         </span>
         <input
           type='text'
@@ -71,12 +74,12 @@ export default function ClientContacts({
           onChange={(e) => onChange({ ...newClientContacts, phone: e.target.value })}
         />
         {contactError.phone && (
-          <span className={requiredStyle}>Поле обов'язково для заповнення</span>
+          <span className={requiredStyle}>{t.contacts.fieldRequired}</span>
         )}
       </label>
       <label className={inputStyle}>
         <span>
-          Email: <span className={requiredStyle}>*</span>:
+          {t.contacts.email} <span className={requiredStyle}>*</span>:
         </span>
         <input
           type='text'
@@ -84,11 +87,11 @@ export default function ClientContacts({
           onChange={(e) => onChange({ ...newClientContacts, email: e.target.value })}
         />
         {contactError.email && (
-          <span className={requiredStyle}>Поле обов'язково для заповнення</span>
+          <span className={requiredStyle}>{t.contacts.fieldRequired}</span>
         )}
       </label>
       <label className={inputStyle}>
-        Коментар:
+        {t.contacts.comment}:
         <textarea
           rows={3}
           value={newClientContacts.comment}
@@ -96,17 +99,14 @@ export default function ClientContacts({
           // className={css}
         />
       </label>
-      <p>Оплата готівкою при доставці замовлення.</p>
+      <p>{t.contacts.cashOnDelivery}</p>
+      <p>{t.contacts.deliveryPrice}</p>
       <p>
-        Ціна доставки залежить від району міста та буде оголошена після підтвердження
-        замовлення.
-      </p>
-      <p>
-        Ваші особисті дані будуть використовуватися для обробки ваших замовлень,
-        розширення вашої роботи з сайтом та для інших цілей, описаних у нашій{' '}
-        <NextLink href='/ua/privacyPolicy' className={css({ color: 'blue' })}>
-          політиці конфіденційності
+        {t.contacts.personalData}{' '}
+        <NextLink href={`/${lang}/privacyPolicy`} className={css({ color: 'blue' })}>
+          {t.contacts.privacyPolicyLink}
         </NextLink>
+        .
       </p>
       <div>
         <label
@@ -128,12 +128,11 @@ export default function ClientContacts({
             }}
           />{' '}
           <span>
-            Я прочитав і погоджуюся з умовами веб-сайту{' '}
-            <span className={css({ color: 'red' })}>*</span>
+            {t.contacts.acceptTerms} <span className={css({ color: 'red' })}>*</span>
           </span>{' '}
         </label>
         {contactError.acceptConditions && (
-          <span className={requiredStyle}>Поле обов'язково</span>
+          <span className={requiredStyle}>{t.contacts.required}</span>
         )}
       </div>
     </div>

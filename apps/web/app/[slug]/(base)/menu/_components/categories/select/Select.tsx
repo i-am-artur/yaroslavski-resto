@@ -2,6 +2,7 @@
 import dynamic from 'next/dynamic';
 import { useState } from 'react';
 import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { MenuT } from '../../../../../../../src/languages/translation/app/menu/ua';
 import { css, cx } from '../../../../../../../styled-system/css';
 import { stack } from '../../../../../../../styled-system/recipes';
@@ -16,6 +17,7 @@ const SelectMainCategories = dynamic(
 export default function Select({ t }: { t: MenuT }) {
   const appCtx = useAppContext();
   const menuCtx = useMenuContext();
+  const { t: commonT } = useLanguage();
   const [showMainCategories, setShowMainCategories] = useState(false);
   // const categories = appCtx?.isDelivery
   //   ? appCtx?.categories.value.filter((cat) => !cat.delivery)
@@ -39,7 +41,7 @@ export default function Select({ t }: { t: MenuT }) {
       )}
     >
       <select
-        aria-label='Main category selection'
+        aria-label={commonT.aria.categorySelect}
         className={css({
           width: '100%',
         })}

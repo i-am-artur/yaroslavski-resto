@@ -1,8 +1,11 @@
 'use client';
 import { useEffect } from 'react';
+import { useLanguage } from '../../../../../src/languages/LanguageContext';
 import { css } from '../../../../../styled-system/css';
 
 export default function OrderError(props: { open: boolean; onClose?: () => void }) {
+  const { t } = useLanguage();
+
   useEffect(() => {
     if (props.open) {
       setTimeout(() => {
@@ -37,7 +40,7 @@ export default function OrderError(props: { open: boolean; onClose?: () => void 
         },
       })}
     >
-      <div className={css({ marginBottom: 'item.v' })}>Помилка! Спробуйте ще раз</div>
+      <div className={css({ marginBottom: 'item.v' })}>{t.basket.orderError}</div>
     </div>
   );
 }

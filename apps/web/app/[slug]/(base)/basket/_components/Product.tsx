@@ -1,5 +1,6 @@
 'use client';
 
+import { localized } from '../../../../../src/languages/utils';
 import { capacityUnit } from '../../../../../src/product/utils';
 import { css } from '../../../../../styled-system/css';
 import Delete from './Delete';
@@ -30,10 +31,10 @@ export default function Product({ item, lang }: { item: any; lang: string }) {
               fontWeight: 600,
             })}
           >
-            {item.name[lang]}.{' '}
+            {localized(item.name, lang)}.{' '}
           </span>
           <div>
-            {item.selectedPrice.capacity} {capacityUnit(item.capacityUnit, 'ua')} -{' '}
+            {item.selectedPrice.capacity} {capacityUnit(item.capacityUnit, lang)} -{' '}
             <span>{item.selectedPrice.value} &#8372;</span>
           </div>
         </div>

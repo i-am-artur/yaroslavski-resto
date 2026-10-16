@@ -3,11 +3,11 @@
     "categories": [62],
     "image": { "thumb": "64.jpg", "full": ["64b.jpg"] },
     "name": {
-      "en": "",
+      "en": "Boiled potatoes with dill",
       "ua": "Картопля відварна з кропом"
     },
     "description": {
-      "en": "",
+      "en": "A simple, beloved classic of home cooking. Young potatoes boiled until tender, sprinkled with fresh fragrant dill and lightly coated with butter. A natural taste, a light herbal aroma and homely comfort in every bite.",
       "ua": "Проста й улюблена класика домашньої кухні. Молоді картоплини, зварені до ніжності, посипані свіжим ароматним кропом і злегка змащені вершковим маслом. Має природний смак, легкий аромат зелені та домашній затишок у кожному шматочку."
     },
     "price": {
@@ -33,11 +33,11 @@
       "full": ["63b.webp", "63b1.jpg", "63b2.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Creole-style potatoes",
       "ua": "Картопля по-креольські"
     },
     "description": {
-      "en": "",
+      "en": "A fragrant dish of potatoes fried to a golden crust with spices, garlic and aromatic herbs. It has a rich taste with a light piquancy and an appetizing aroma. Served hot as a side or on its own — a bright combination of simplicity and spice.",
       "ua": "Ароматна страва з обсмаженої до золотистої скоринки картоплі з прянощами, часником та духмяними травами. Має насичений смак із легкою пікантністю та апетитний аромат. Подається гарячою як гарнір або самостійна страва — яскраве поєднання простоти й гостринки."
     },
     "price": {
@@ -60,11 +60,11 @@
     "categories": [62],
     "image": { "thumb": "61.jpg", "full": ["61b.jpg"] },
     "name": {
-      "en": "",
+      "en": "Homestyle fried potatoes with onion and mushrooms",
       "ua": "Картопля смажена по-домашньому з цибулею та грибами"
     },
     "description": {
-      "en": "",
+      "en": "A fragrant, hearty dish pan-fried to a golden crust. Tender potatoes, fried mushrooms and sweetish onion create a harmonious, rich taste. Served hot with herbs — a dish full of warmth, comfort and true homemade aroma.",
       "ua": "Ароматна, ситна страва, приготована на сковороді до золотистої скоринки. Поєднання ніжної картоплі, обсмажених грибів і солодкуватої цибулі створює гармонійний, насичений смак. Подається гарячою з зеленню — страва, що дарує тепло, затишок і справжній домашній аромат."
     },
     "price": {
@@ -87,11 +87,11 @@
     "categories": [62],
     "image": { "thumb": "62.jpg", "full": ["62b.jpg"] },
     "name": {
-      "en": "",
+      "en": "Mashed potatoes with cream",
       "ua": "Картопляне пюре з вершками"
     },
     "description": {
-      "en": "",
+      "en": "A smooth, velvety purée of choice potatoes and fresh cream. It has a light texture, a creamy taste and the gentle aroma of home cooking. Served hot — a classic side that adds warmth and comfort to any dish.",
       "ua": "Ніжне, оксамитове пюре, приготоване з відбірної картоплі та свіжих вершків. Має легку текстуру, вершковий смак і ніжний аромат домашньої страви. Подається гарячим — класичний гарнір, що додає тепла й затишку до будь-якої страви."
     },
     "price": {
@@ -114,11 +114,11 @@
     "categories": [62],
     "image": { "thumb": "65.webp", "full": ["65b.webp", "65b1.jpg"] },
     "name": {
-      "en": "",
+      "en": "French fries with ketchup",
       "ua": "Картопля фрі з кетчупом"
     },
     "description": {
-      "en": "",
+      "en": "Crispy potato slices fried to a golden crust. Appetizingly golden outside, soft and tender inside. Served hot with classic ketchup — a favorite for any mood.",
       "ua": "Хрусткі скибочки картоплі, обсмажені до золотистої скоринки. Зовні — апетитно рум’яні, всередині — ніжні й м’які. Подаються гарячими з класичним кетчупом — улюблена страва для будь-якого настрою."
     },
     "price": {
@@ -141,11 +141,11 @@
     "categories": [62],
     "image": { "thumb": "66.webp", "full": ["66b.webp", "66b1.jpg"] },
     "name": {
-      "en": "",
+      "en": "Bulgur with sautéed green onion, cheese and herbs",
       "ua": "Булгур з обсмаженою зеленою цибулею, сиром та зеленню"
     },
     "description": {
-      "en": "",
+      "en": "A fragrant dish of tender bulgur wheat sautéed with green onion for a light nutty taste. With soft cheese and fresh herbs, it has a harmonious flavor and a pleasant texture. A nourishing, fragrant and yet light dish that goes perfectly with meat or vegetables.",
       "ua": "Ароматна страва з ніжної пшеничної крупи, обсмаженої з зеленою цибулею до легкого горіхового присмаку. Доповнена м’яким сиром і свіжою зеленню, вона має гармонійний смак і приємну текстуру. Поживна, ароматна й водночас легка страва, що чудово пасує до м’яса або овочів"
     },
     "price": {
@@ -168,11 +168,11 @@
     "categories": [62],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Bulgur with tomatoes",
       "ua": "Булгур з томатами"
     },
     "description": {
-      "en": "",
+      "en": "A fragrant dish of aromatic bulgur wheat stewed with juicy tomatoes and spices. It has a tender texture, a light tang and the rich taste of summer. Served hot with herbs — a simple yet refined side for meat, fish or vegetables.",
       "ua": "Ароматна страва зі запашної пшеничної крупи, тушкованої з соковитими томатами та спеціями. Має ніжну текстуру, легку кислинку й насичений смак літа. Подається гарячою з зеленню — простий і водночас вишуканий гарнір до м’яса, риби чи овочів."
     },
     "price": {
@@ -198,11 +198,11 @@
       "full": ["67b.jpg", "67b1.jpg", "67b2.jpg", "67b3.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "“Yerevan” side dish (green beans with tomatoes and egg)",
       "ua": "Гарнір \"Єреван\" (спаржева квасоля з помідорами та яйцем)"
     },
     "description": {
-      "en": "",
+      "en": "A light, fragrant Caucasian-style dish. Juicy green beans are combined with fried tomatoes and tender egg for a harmonious, rich taste. Served hot, with a pleasant aroma of spices and freshness — an ideal side for meat or fish.",
       "ua": "Легка, ароматна страва в кавказькому стилі. Соковита спаржева квасоля поєднується з обсмаженими помідорами та ніжним яйцем, утворюючи гармонійний, насичений смак. Подається гарячою, має приємний аромат спецій і свіжості — ідеальний гарнір до м’яса чи риби."
     },
     "price": {
@@ -225,11 +225,11 @@
     "categories": [62],
     "image": { "thumb": "68.webp", "full": ["68b.jpg", "68b1.jpg"] },
     "name": {
-      "en": "",
+      "en": "Braised spinach with onion",
       "ua": "Припущений шпинат з цибулею"
     },
     "description": {
-      "en": "",
+      "en": "A delicate side of young spinach lightly sautéed with fragrant onion in butter. It has a delicate taste, a rich color and a pleasant aroma. Served hot — a light, healthy and refined dish that complements meat, fish or eggs.",
       "ua": "Ніжний гарнір із молодого шпинату, легко обсмаженого з ароматною цибулею у вершковому маслі. Має делікатний смак, насичений колір і приємний аромат. Подається гарячим — легка, корисна й витончена страва, що чудово доповнює м’ясо, рибу чи яйця."
     },
     "price": {
@@ -252,11 +252,11 @@
     "categories": [62],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Mushrooms with spinach in cream",
       "ua": "Печериці з шпинатом у вершках"
     },
     "description": {
-      "en": "",
+      "en": "A delicate dish of fried champignons and fresh spinach stewed in cream sauce until perfectly tender. It has a rich aroma, a velvety texture and a balanced taste with a light nutty note. Served hot — a dish that combines simplicity, refinement and true gastronomic comfort.",
       "ua": "Ніжна страва з обсмажених печериць і свіжого шпинату, тушкованих у вершковому соусі до ідеальної ніжності. Має насичений аромат, оксамитову текстуру та збалансований смак із легкою горіховою ноткою. Подається гарячою — страва, що поєднує простоту, витонченість і справжній гастрономічний комфорт."
     },
     "price": {
@@ -282,11 +282,11 @@
       "full": ["69b.jpg", "69b1.jpg", "69b2.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Wok vegetables",
       "ua": "Овочі ВОК"
     },
     "description": {
-      "en": "",
+      "en": "A bright mix of cherry tomatoes, sweet pepper, champignons and green beans stir-fried over high heat in soy sauce with fragrant garlic. The vegetables keep their juiciness, color and crunch, creating a harmony of oriental-style flavors. A light, appetizing and healthy dish that goes with any meat or works as a side on its own.",
       "ua": "Яскраве поєднання чері томатів, солодкого перцю, шампіньйонів і спаржевої квасолі, обсмажених на високій температурі у соєвому соусі з ароматним часником. Овочі зберігають свою соковитість, колір і хрусткість, створюючи гармонію смаків у східному стилі. Легка, апетитна та корисна страва, що пасує до будь-якого м’яса чи подається як самостійний гарнір."
     },
     "price": {

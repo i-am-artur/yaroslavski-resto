@@ -1,6 +1,8 @@
 'use client';
 import { Dispatch, SetStateAction, useState } from 'react';
 import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../src/languages/utils';
 import { css, cx } from '../../../../../../../styled-system/css';
 import { button } from '../../../../../../../styled-system/recipes';
 import { useMenuContext } from '../../context/Context';
@@ -14,6 +16,7 @@ export default function Sidebar() {
   const pathname = usePathname();
   const [selectedCategories, setSelectedCategories] = useState<any[]>([]);
   const router = useRouter();
+  const { lang } = useLanguage();
 
   return (
     menuCtx?.appSearchParams?.value && (
@@ -32,7 +35,8 @@ export default function Sidebar() {
           setSelectedCategories,
           pathname,
           menuCtx?.appSearchParams,
-          router
+          router,
+          lang
         )}
       </div>
     )
@@ -47,7 +51,8 @@ function parseCategories(
   setSelectedCategories: Dispatch<SetStateAction<any[]>>,
   pathname: string,
   appSearchParams: any,
-  router: AppRouterInstance
+  router: AppRouterInstance,
+  lang: string
 ) {
   const subCategories = categories.filter((el) => el.parentId === parentCategoryId);
   if (subCategories.length === 0) return '';
@@ -102,7 +107,7 @@ function parseCategories(
                   })
                 )}
               >
-                {subCategory.name['ua']}
+                {localized(subCategory.name, lang)}
               </span>
             </button>
             {selected &&
@@ -114,7 +119,8 @@ function parseCategories(
                 setSelectedCategories,
                 pathname,
                 appSearchParams,
-                router
+                router,
+                lang
               )}
           </li>
         );

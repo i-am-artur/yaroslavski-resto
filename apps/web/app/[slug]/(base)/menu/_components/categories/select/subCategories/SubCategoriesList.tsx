@@ -1,6 +1,8 @@
 'use client';
 import { useLayoutEffect, useState } from 'react';
 import { useAppContext } from '../../../../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../../src/languages/utils';
 import { css, cx } from '../../../../../../../../styled-system/css';
 import { button, stack } from '../../../../../../../../styled-system/recipes';
 
@@ -10,6 +12,7 @@ export default function SubCategoriesList(props: {
   onSelect?: (categoryId: number) => void;
 }) {
   const appCtx = useAppContext();
+  const { lang } = useLanguage();
   const [clicked, setClicked] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const categories = appCtx?.categories.value ?? [];
@@ -40,7 +43,7 @@ export default function SubCategoriesList(props: {
           css({ overflowX: 'scroll', scrollbarWidth: 'none' })
         )}
       >
-        {filteredCategories.map((el: any ) => {
+        {filteredCategories.map((el: any) => {
           return (
             <li key={el.id}>
               <button
@@ -57,7 +60,7 @@ export default function SubCategoriesList(props: {
                   css({ whiteSpace: 'nowrap' })
                 )}
               >
-                {el.name['ua']}
+                {localized(el.name, lang)}
               </button>
             </li>
           );

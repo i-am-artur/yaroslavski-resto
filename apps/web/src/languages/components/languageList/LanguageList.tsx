@@ -1,23 +1,19 @@
 'use client';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { css } from '../../../../../styled-system/css';
+import { css } from '../../../../styled-system/css';
+import { lsSaveLanguage } from '../../../localStorage/language';
 import CloseIconButton from '../../../ui/buttons/CloseIconButton';
+import Arrows from '../../../ui/icons/Arrows';
 import Modal from '../../../ui/modals/Modal';
 import { languages } from '../../data';
+import { useLanguage } from '../../LanguageContext';
 import './index.css';
-import Arrows from '../../../ui/icons/Arrows';
-import useCloseModalOnHistoryPop from '../../../../hooks/useCloseModalOnHistoryPop';
 
-export default function LanguageList(props: {
-  open: boolean;
-  onClose?: () => void;
-  t: { chooseLanguage: string };
-}) {
-  // props.onClose && useCloseModalOnHistoryPop({ action: props.onClose });
+export default function LanguageList(props: { open: boolean; onClose?: () => void }) {
   const router = useRouter();
   const pathname = usePathname();
-  // const pageCtx = useContext(pageContext);
   const searchParams = useSearchParams();
+  const { lang, t } = useLanguage();
 
   return (
     <Modal open={props.open} onClose={props.onClose}>
@@ -55,7 +51,7 @@ export default function LanguageList(props: {
               alignItems: 'center',
             })}
           >
-            {props.t.chooseLanguage}
+            {t.chooseLanguage}
             <CloseIconButton onClick={props.onClose} />
           </legend>
 
@@ -70,16 +66,17 @@ export default function LanguageList(props: {
               >
                 <input
                   type='radio'
+                  name='language'
                   value={language.id}
+                  checked={language.id === lang}
                   onChange={() => {
-                    const newLocation = (() => {
-                      const pathNameSplit = pathname.split('/');
-                      pathNameSplit[1] = language.id;
-                      // const searchParams = pageCtx.searchParams;
-                      return `${pathNameSplit.join('/')}${searchParams ? `?${searchParams.toString()}` : ''} `;
-                    })();
-                    router.push(newLocation);
+                    const pathNameSplit = pathname.split('/');
+                    pathNameSplit[1] = language.id;
+                    const query = searchParams.toString();
+
+                    lsSaveLanguage(language.id);
                     props.onClose?.();
+                    router.push(`${pathNameSplit.join('/')}${query ? `?${query}` : ''}`);
                   }}
                   className={css({ visibility: 'hidden', height: 0 })}
                 />{' '}
@@ -88,6 +85,7 @@ export default function LanguageList(props: {
                     width: '100%',
                     display: 'flex',
                     justifyContent: 'space-between',
+                    fontWeight: language.id === lang ? 'bold' : 'normal',
                   })}
                 >
                   {language.fullName} <Arrows />

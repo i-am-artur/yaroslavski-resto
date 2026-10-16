@@ -1,10 +1,13 @@
 'use client';
+import { useLanguage } from '../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../src/languages/utils';
 import { css } from '../../../../../../styled-system/css';
 import { useMenuContext } from '../context/Context';
 import Product from './_product/Product';
 
 export default function Products() {
   const menuCtx = useMenuContext();
+  const { lang, t } = useLanguage();
 
   return menuCtx?.structuredData && menuCtx?.structuredData?.length > 0 ? (
     <div
@@ -14,14 +17,14 @@ export default function Products() {
         sm: { paddingRight: 'side.h', overflowY: 'scroll', height: '87vh' },
       })}
     >
-      {parseCategoriesAndProducts(menuCtx?.structuredData ?? [])}
+      {parseCategoriesAndProducts(menuCtx?.structuredData ?? [], lang)}
     </div>
   ) : (
-    'loading'
+    t.product.loading
   );
 }
 
-function parseCategoriesAndProducts(structuredData: any[]) {
+function parseCategoriesAndProducts(structuredData: any[], lang: string) {
   if (structuredData.length === 0) return '';
 
   return (
@@ -35,7 +38,7 @@ function parseCategoriesAndProducts(structuredData: any[]) {
           >
             {data.products?.length > 0 && (
               <>
-                <h2>{data.category.name['ua']}</h2>
+                <h2>{localized(data.category.name, lang)}</h2>
                 {data.products?.length > 0 && (
                   <ul>
                     {data.products.map((product: any, i: number) => (
@@ -50,7 +53,7 @@ function parseCategoriesAndProducts(structuredData: any[]) {
                 )}
               </>
             )}
-            {parseCategoriesAndProducts(data.subCategories)}
+            {parseCategoriesAndProducts(data.subCategories, lang)}
           </li>
         );
       })}

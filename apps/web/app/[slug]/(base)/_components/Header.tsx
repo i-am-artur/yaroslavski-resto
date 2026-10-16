@@ -2,13 +2,11 @@
 import { cx } from '@repo/shared/styled-system/css';
 import { ReactNode } from 'react';
 import Logo from '../../../../src/app/logo/Logo';
+import LanguageSelect from '../../../../src/languages/components/LanguageSelect';
 import { css } from '../../../../styled-system/css';
 import { stack } from '../../../../styled-system/recipes';
-import { useAppContext } from '../../../../src/app/context/AppContext';
 
 export default function Header({ children }: { children?: ReactNode }) {
-  const appCtx = useAppContext();
-
   return (
     <>
       <header
@@ -20,7 +18,16 @@ export default function Header({ children }: { children?: ReactNode }) {
           })
         )}
       >
-        <Logo lang={'ua'} className={css({ maxWidth: 200 })} />
+        <div
+          className={css({
+            display: 'flex',
+            alignItems: 'center',
+            columnGap: 'item.h',
+          })}
+        >
+          <Logo className={css({ maxWidth: 200 })} />
+          <LanguageSelect />
+        </div>
         {/* {appCtx?.table && (
         <div
           className={cx(

@@ -1,12 +1,11 @@
 import { languageSelect } from '../../instances/languages/components/languageSelect/ua';
 
 export const indexT = {
-  name: 'Ресторан Ярославський',
-  address: 'вул. Ярославьска, 17, Харків',
+  name: 'Ресторан «Ярославський»',
+  address: 'вул. Ярославська, 17, Харків',
   about: 'Про заклад',
-  workingHours: 'Робочі години',
-  mn: 'Пн',
-  su: 'Нд',
+  workingHours: 'Години роботи',
+  workingDays: 'Пн–Нд',
   phones: 'Телефони',
   ...languageSelect,
 };

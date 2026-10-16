@@ -3,8 +3,8 @@ import { button } from '@repo/shared/styled-system/recipes';
 import { css, cx } from '../../../../../styled-system/css';
 import { useCart, useCartDispatch } from '../../_components/CartContext';
 import { useAppContext } from '../../../../../src/app/context/AppContext';
+import { useLanguage } from '../../../../../src/languages/LanguageContext';
 import { capacityUnit } from '../../../../../src/product/utils';
-import { usePathname } from 'next/navigation';
 import { telegramMessage } from '../../../../../src/services/service';
 import { Fragment, useState } from 'react';
 import dynamic from 'next/dynamic';
@@ -20,9 +20,10 @@ export default function Order(props: {
   const cart = useCart();
   const cartDispatch = useCartDispatch();
   const appCtx = useAppContext();
-  const lang = usePathname().split('/')[1] ?? 'ua';
+  const { t } = useLanguage();
   const [orderError, setOrderError] = useState(false);
 
+  // The order message goes to restaurant staff, so it stays in Ukrainian for any UI language.
   const clientContacts = (() => {
     if (appCtx?.delivery?.isDelivery) {
       return (
@@ -68,7 +69,7 @@ export default function Order(props: {
               return {
                 value:
                   acc.value +
-                  `${acc.index + 1}. (${curr.category}) ${curr.name.ua} ${curr.selectedPrice.capacity}${capacityUnit(curr.capacityUnit, lang)}-${curr.selectedPrice.value}грн (${curr.quantity} шт.)\n`,
+                  `${acc.index + 1}. (${curr.category}) ${curr.name.ua} ${curr.selectedPrice.capacity}${capacityUnit(curr.capacityUnit, 'ua')}-${curr.selectedPrice.value}грн (${curr.quantity} шт.)\n`,
                 index: acc.index + 1,
               };
             },
@@ -117,7 +118,7 @@ export default function Order(props: {
           })
         )}
       >
-        Замовити
+        {t.basket.placeOrder}
       </button>
 
       {orderError && (

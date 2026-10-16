@@ -26,7 +26,7 @@ export default function Footer(props: { t: IndexT }) {
       <p className={s.contacts.box}>
         <span className={s.contacts.icon}>&#x1F551;</span>
         <span className={s.contacts.item}>
-          <span>{props.t.workingHours}</span> {props.t.mn}.- {props.t.su}.: 11:00 - 21:00
+          <span>{props.t.workingHours}</span> {props.t.workingDays}: 11:00–21:00
         </span>
       </p>
       <p className={s.contacts.box}>

@@ -1,9 +1,12 @@
 'use client';
 import { useEffect } from 'react';
+import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { css } from '../../../../../../../styled-system/css';
 import ShowBasket from './ShowBasket';
 
 export default function AddedOrder(props: { open: boolean; onClose?: () => void }) {
+  const { t } = useLanguage();
+
   useEffect(() => {
     if (props.open) {
       setTimeout(() => {
@@ -38,7 +41,7 @@ export default function AddedOrder(props: { open: boolean; onClose?: () => void 
         },
       })}
     >
-      <div className={css({ marginBottom: 'item.v' })}>Замовлення додано</div>
+      <div className={css({ marginBottom: 'item.v' })}>{t.product.addedToOrder}</div>
       <ShowBasket />
     </div>
   );

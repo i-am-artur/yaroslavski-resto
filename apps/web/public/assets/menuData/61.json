@@ -3,11 +3,11 @@
     "categories": [66],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Pear strudel",
       "ua": "Штрудель Грушевий"
     },
     "description": {
-      "en": "",
+      "en": "Delicate pastry with a fragrant filling of pears, walnuts, raisins and cinnamon. Served with a scoop of crème brûlée ice cream and flaked almonds. A warm, juicy and refined dessert.",
       "ua": "Ніжна випічка з ароматною начинкою з груш, волоських горіхів, родзинок і кориці. Подається з кулькою морозива крем-брюле та мигдальними пелюстками. Теплий, соковитий і вишуканий десерт."
     },
     "price": {
@@ -24,11 +24,11 @@
     "categories": [66],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Cherry strudel",
       "ua": "Штрудель з вишнею"
     },
     "description": {
-      "en": "",
+      "en": "Crispy pastry with a juicy cherry filling, walnuts, raisins and fragrant cinnamon. Served with a scoop of chocolate ice cream and flaked almonds. A bright, warm and rich dessert.",
       "ua": "Хрустке тісто з соковитою вишневою начинкою, доповненою волоськими горіхами, родзинками та ароматною корицею. Подається з кулькою шоколадного морозива та мигдальними пелюстками. Яскравий, теплий і насичений десерт."
     },
     "price": {
@@ -48,11 +48,11 @@
       "full": ["142b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Chocolate cheesecake",
       "ua": "Чизкейк Шоколадний"
     },
     "description": {
-      "en": "",
+      "en": "A refined dessert with a smooth cheese and chocolate texture on a crumbly shortbread base. It has the rich taste of dark chocolate with a light creamy note and a velvety consistency that melts in your mouth. The perfect balance of sweetness and depth — a dessert for true chocolate lovers.",
       "ua": "Вишуканий десерт із ніжною сирно-шоколадною текстурою на основі розсипчастого пісочного бісквіта. Має насичений смак темного шоколаду з легкою вершковою ноткою та оксамитову консистенцію, що тане в роті. Ідеальний баланс солодкості й глибини — десерт для справжніх поціновувачів шоколадної насолоди."
     },
     "price": {
@@ -78,11 +78,11 @@
       "full": ["143b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Caramel cheesecake",
       "ua": "Чизкейк Карамельний"
     },
     "description": {
-      "en": "",
+      "en": "A delicate dessert with a creamy cheese filling and a layer of fragrant salted caramel. The crispy shortbread base adds texture, and the caramel creates a refined balance of sweetness and soft creaminess. Melting, fragrant and temptingly soft — a dessert that brings true pleasure.",
       "ua": "Ніжний десерт із кремовою сирною начинкою та шаром ароматної солоної карамелі. Основа з хрусткого пісочного тіста додає текстурної гармонії, а карамель створює вишуканий баланс солодкості й ніжної вершковості. Танучий, ароматний і спокусливо м’який — десерт, що дарує справжню насолоду"
     },
     "price": {
@@ -108,11 +108,11 @@
       "full": ["144b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Pistachio “Baklava” cheesecake",
       "ua": "Чизкейк \"Пахлава\" Фісташковий"
     },
     "description": {
-      "en": "",
+      "en": "A lavish dessert that combines oriental sweetness and European tenderness. A base of crispy filo pastry or sponge is soaked in fragrant honey, and the soft cheese filling is complemented with pistachio cream and caramelized nuts. It has a rich nut and honey aroma and a velvety texture. A refined, fragrant and incredibly harmonious dessert, like a sweet oriental fairy tale.",
       "ua": "Розкішний десерт, у якому поєднуються східна солодкість і європейська ніжність. Основа з хрусткого тіста філо або бісквіта просочена ароматним медом, а ніжна сирна начинка доповнена фісташковим кремом і карамелізованими горішками. Має насичений горіхово-медовий аромат і оксамитову текстуру. Вишуканий, ароматний і неймовірно гармонійний десерт, що нагадує солодку казку Сходу"
     },
     "price": {
@@ -135,11 +135,11 @@
     "categories": [66],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Basque “San Sebastián” cheesecake",
       "ua": "Чизкейк Баскський \"Сан-Себастьян\""
     },
     "description": {
-      "en": "",
+      "en": "The legendary Spanish dessert with a caramelized crust and a soft, creamy center. Baked at a high temperature, it has a slightly burnt surface and a deep caramel aroma. Inside is a velvety texture with a delicate creamy taste and a light saltiness. A simple yet perfect dessert that melts in your mouth.",
       "ua": "Легендарний іспанський десерт із карамелізованою скоринкою та ніжною, кремовою серединкою. Випікається при високій температурі, завдяки чому має злегка підпалену поверхню та глибокий карамельний аромат. Усередині — оксамитова текстура з делікатним вершковим смаком і легкою солонуватістю. Простий, але досконалий десерт, який тане в роті."
     },
     "price": {
@@ -159,11 +159,11 @@
       "full": ["145b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Napoleon cake",
       "ua": "Наполеон"
     },
     "description": {
-      "en": "",
+      "en": "A classic that never loses its charm. Delicate, crispy layers of thin puff pastry with a light custard or cream filling that melts in your mouth. A balanced taste of sweetness and creamy tenderness with a light vanilla aroma. A traditional dessert that brings a festive feeling and homely comfort.",
       "ua": "Класика, що ніколи не втрачає своєї чарівності. Ніжні, хрусткі шари тонкого листкового тіста поєднані з легким заварним або вершковим кремом, який тане в роті. Має збалансований смак солодкості та вершкової ніжності, з легким ароматом ванілі. Традиційний десерт, який дарує відчуття свята та домашнього затишку"
     },
     "price": {
@@ -189,11 +189,11 @@
       "full": ["146b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Napoleon cake with cherry and coconut",
       "ua": "Наполеон з Вишнею та кокосом"
     },
     "description": {
-      "en": "",
+      "en": "Airy layers of pastry with a delicate cream, complemented with juicy cherries and light coconut notes. A refined dessert with a bright taste and aroma.",
       "ua": "Повітряні шарові коржі з делікатним кремом, доповнені соковитою вишнею та легкими кокосовими нотами. Вишуканий десерт із яскравим смаком та ароматом."
     },
     "price": {
@@ -219,11 +219,11 @@
       "full": ["147b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Raspberry Napoleon cake",
       "ua": "Наполеон Малиновий"
     },
     "description": {
-      "en": "",
+      "en": "Delicate puff pastry layers with a light cream and a layer of juicy raspberries. A bright, fragrant and refreshing dessert with a pronounced berry taste.",
       "ua": "Ніжні листкові коржі з легким вершковим кремом, доповнені шаром соковитої малини. Яскравий, ароматний та освіжаючий десерт із вираженим ягідним смаком."
     },
     "price": {
@@ -246,11 +246,11 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
-      "ua": "Тарт Дубайський з Кадаіф та фисташками"
+      "en": "Dubai tart with kataifi and pistachios",
+      "ua": "Тарт Дубайський з Кадаіфом та фісташками"
     },
     "description": {
-      "en": "",
+      "en": "A refined dessert inspired by oriental flavors and European elegance. Crispy kataifi pastry forms a delicate golden base filled with pistachio cream and a layer of fragrant chocolate. A balanced taste of nutty richness, chocolate depth and light caramel sweetness. An elegant, textured and temptingly fragrant dessert that captures the spirit of Dubai.",
       "ua": "Вишуканий десерт, створений на основі східних смаків і європейської елегантності. Хрустке тісто катаїфі утворює ніжну золотисту основу, всередині якої поєднуються фісташковий крем і шар ароматного шоколаду. Має збалансований смак — поєднання горіхової насиченості, шоколадної глибини та легкої карамельної солодкості. Елегантний, текстурний і спокусливо ароматний десерт, що втілює дух Дубаю."
     },
     "price": {
@@ -273,11 +273,11 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Raspberry tart",
       "ua": "Тарт з малиною"
     },
     "description": {
-      "en": "",
+      "en": "A delicate dessert with a crumbly shortbread base, filled with smooth cream and topped with fresh raspberries. A balanced taste — the sweetness of the cream and the light tang of the berries. A refined, fragrant and bright tart that delights with every bite.",
       "ua": "Ніжний десерт із розсипчастою пісочною основою, наповнений делікатним вершковим кремом і прикрашений свіжою малиною. Має збалансований смак — поєднання солодкості крему та легкої кислинки ягід. Вишуканий, ароматний і яскравий тарт, який дарує насолоду кожним шматочком"
     },
     "price": {
@@ -300,11 +300,11 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Blueberry tart",
       "ua": "Тарт з лохиною"
     },
     "description": {
-      "en": "",
+      "en": "A delicate dessert with a crumbly shortbread base, filled with smooth cream and fresh blueberries. The light berry tang pairs beautifully with the mild sweetness of the cream. A refined, fragrant and well-balanced tart that brings summer freshness to every bite.",
       "ua": "Ніжний десерт із розсипчастою пісочною основою, наповнений делікатним вершковим кремом і свіжою лохиною. Має легку ягідну кислинку, що чудово поєднується з м’якою солодкістю крему. Вишуканий, ароматний і збалансований за смаком тарт, який дарує відчуття літньої свіжості в кожному шматочку"
     },
     "price": {
@@ -330,11 +330,11 @@
       "full": ["148b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Esterházy cake with walnuts",
       "ua": "Торт Естерхайзі з волоськими горіхами"
     },
     "description": {
-      "en": "",
+      "en": "A classic European dessert with a refined nutty flavor. Delicate ground-walnut layers are combined with a light custard cream and a caramel glaze with its signature pattern. A balanced taste of sweetness, nutty richness and creamy tenderness. A noble, fragrant and festive cake for true gourmets.",
       "ua": "Класичний європейський десерт із вишуканим горіховим смаком. Ніжні коржі на основі подрібнених волоських горіхів поєднуються з легким вершково-заварним кремом і карамельною глазур’ю з характерним візерунком. Має збалансований смак солодкості, горіхової насиченості та вершкової ніжності. Благородний, ароматний і святковий торт для справжніх гурманів."
     },
     "price": {
@@ -360,11 +360,11 @@
       "full": ["149b.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Pistachio cake",
       "ua": "Торт Фісташковий"
     },
     "description": {
-      "en": "",
+      "en": "A delicate, fragrant dessert with a rich nutty flavor. Airy sponge layers made with pistachio flour are soaked with a light cream and decorated with chopped pistachios. It has a velvety texture, a pleasant sweetness and the noble aroma of nuts. A refined, elegant and harmonious cake that wins you over from the first bite.",
       "ua": "Ніжний і ароматний десерт із насиченим горіховим смаком. Повітряні бісквітні коржі з фісташковим борошном просочені легким вершковим кремом і прикрашені подрібненими фісташками. Має оксамитову текстуру, приємну солодкість і благородний аромат горіхів. Вишуканий, витончений і гармонійний торт, що підкорює з першого шматочка"
     },
     "price": {
@@ -390,11 +390,11 @@
       "full": ["151b.webp", "151b.webp", "151b1.jpg"]
     },
     "name": {
-      "en": "",
+      "en": "Red Velvet cake",
       "ua": "Торт \"Червоний Оксамит\""
     },
     "description": {
-      "en": "",
+      "en": "An iconic dessert with soft, moist, bright red sponge layers and a light cream. It has a velvety texture, a delicate vanilla and cocoa taste and an elegant look. Each layer combines softness, sweetness and creamy tenderness — a cake that wins over both the eyes and the heart.",
       "ua": "Культовий десерт із ніжними вологими бісквітами яскраво-червоного кольору та легким вершковим кремом. Має оксамитову текстуру, делікатний ванільно-какаовий смак і вишуканий вигляд. Кожен шар гармонійно поєднує м’якість, солодкість і кремову ніжність — торт, який підкорює одночасно очі й серце"
     },
     "price": {
@@ -420,11 +420,11 @@
       "full": ["156b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Chocolate cake",
       "ua": "Торт Шоколадний"
     },
     "description": {
-      "en": "",
+      "en": "A rich dessert with the deep taste of dark chocolate and a pleasant nutty note. Soft chocolate and walnut sponge layers are soaked with a light cream that gives the cake a velvety texture. A harmonious balance of sweetness, cocoa bitterness and nutty aroma. A refined, fragrant and homely dessert for true chocolate lovers.",
       "ua": "Насичений десерт із глибоким смаком темного шоколаду та приємною горіховою ноткою. Ніжні шоколадно-горіхові бісквіти з подрібненими волоськими горіхами просочені легким кремом, що надає торту оксамитової текстури. Має гармонійний баланс солодкості, гірчинки какао й аромату горіхів. Вишуканий, ароматний і по-домашньому теплий десерт для справжніх поціновувачів шоколаду."
     },
     "price": {
@@ -450,11 +450,11 @@
       "full": ["152b.jpg", "152b1.jpg"]
     },
     "name": {
-      "en": "",
-      "ua": "Пахлава по Вірменськи"
+      "en": "Armenian-style baklava",
+      "ua": "Пахлава по-вірменськи"
     },
     "description": {
-      "en": "",
+      "en": "A traditional oriental dessert of thin layers of pastry soaked in fragrant honey syrup and filled with chopped nuts. It has a rich taste, a crispy texture and a honey and nut aroma with a light hint of spice. The golden crust and gentle sweetness make this baklava a true embodiment of Armenian hospitality and warmth.",
       "ua": "Традиційний східний десерт, приготовлений із тонких шарів тіста, просочених ароматним медовим сиропом і начинених подрібненими горіхами. Має насичений смак, хрустку текстуру та медово-горіховий аромат із легкою ноткою прянощів. Золота скоринка та ніжна солодкість роблять цю пахлаву справжнім втіленням вірменської гостинності й тепла."
     },
     "price": {
@@ -477,11 +477,11 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Éclairs",
       "ua": "Еклери"
     },
     "description": {
-      "en": "",
+      "en": "Delicate choux pastries with an airy texture, filled with smooth cream. A light, elegant and beloved dessert.",
       "ua": "Ніжні заварні тістечка з повітряною текстурою, наповнені делікатним кремом. Легкий, елегантний та улюблений десерт."
     },
     "price": {
@@ -504,7 +504,7 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Tiramisu",
       "ua": "Тірамісу"
     },
     "description": {
@@ -525,7 +525,7 @@
     "categories": [66],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Choux tiramisu",
       "ua": "Тірамісу ШУ"
     },
     "description": {
@@ -549,11 +549,11 @@
       "full": ["153b.webp"]
     },
     "name": {
-      "en": "",
+      "en": "Meringue",
       "ua": "Безе"
     },
     "description": {
-      "en": "",
+      "en": "A light, delicate dessert of whipped egg whites and sugar, baked to a crispy shell with an airy center. It has a delicate texture and melts in your mouth, leaving a pleasant sweetness. Served on its own or as part of more elaborate desserts — an elegant blend of simplicity and refinement.",
       "ua": "Легкий і ніжний десерт, створений із збитих яєчних білків і цукру, запечених до хрусткої скоринки та повітряної серединки. Має делікатну текстуру, тане в роті, залишаючи приємну солодкість. Подається самостійно або як частина складних десертів — елегантне поєднання простоти та витонченості."
     },
     "price": {
@@ -576,12 +576,12 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Nut",
       "ua": "Горіхове"
     },
     "description": {
-      "en": "",
-      "ua": "морозиво вершкове, шоколадне, крем-брюле, тертий шоколад, мигдальні пелюстки, топінг карамель та шоколад, горіхи фундук та  мигдаль, вершки"
+      "en": "Cream, chocolate and crème brûlée ice cream, grated chocolate, flaked almonds, caramel and chocolate topping, hazelnuts and almonds, whipped cream",
+      "ua": "Морозиво вершкове, шоколадне, крем-брюле, тертий шоколад, мигдальні пелюстки, топінг карамель та шоколад, горіхи фундук та мигдаль, вершки"
     },
     "price": {
       "qr": [
@@ -597,12 +597,12 @@
     "categories": [63],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Cherry",
       "ua": "Вишневе"
     },
     "description": {
-      "en": "",
-      "ua": "вершкове морозиво, вишневий соус"
+      "en": "Cream ice cream, cherry sauce",
+      "ua": "Вершкове морозиво, вишневий соус"
     },
     "price": {
       "qr": [
@@ -618,12 +618,12 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Raffaello",
       "ua": "Рафаелло"
     },
     "description": {
-      "en": "",
-      "ua": "фісташкове, вершкове і полуничне морозиво, кокосові чіпси згущене молоко, вершки, мигдаль, мигдальні пелюстки, тертий білий шоколад, свіжа м`ята, цукерки Рафаелло"
+      "en": "Pistachio, cream and strawberry ice cream, coconut chips, condensed milk, whipped cream, almonds, flaked almonds, grated white chocolate, fresh mint, Raffaello sweets",
+      "ua": "Фісташкове, вершкове і полуничне морозиво, кокосові чіпси, згущене молоко, вершки, мигдаль, мигдальні пелюстки, тертий білий шоколад, свіжа м’ята, цукерки Рафаелло"
     },
     "price": {
       "qr": [
@@ -639,12 +639,12 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Snickers",
       "ua": "Снікерс"
     },
     "description": {
-      "en": "",
-      "ua": "морозиво вершкове, шоколадне та крем-брюле, згущене молоко іриска, вершки, карамель, арахіс солоний, батончик Снікерс"
+      "en": "Cream, chocolate and crème brûlée ice cream, toffee condensed milk, whipped cream, caramel, salted peanuts, a Snickers bar",
+      "ua": "Морозиво вершкове, шоколадне та крем-брюле, згущене молоко іриска, вершки, карамель, арахіс солоний, батончик Снікерс"
     },
     "price": {
       "qr": [
@@ -660,12 +660,12 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Boozy",
       "ua": "Алкогольне"
     },
     "description": {
-      "en": "",
-      "ua": "морозиво вершкове, крем-брюле та шоколадне вірменський коньяк, лікер Бейліс, вершки, волоський горіх та фундук, карамель, тертий чорний шоколад, мигдальні пелюстки"
+      "en": "Cream, crème brûlée and chocolate ice cream, Armenian brandy, Baileys liqueur, whipped cream, walnuts and hazelnuts, caramel, grated dark chocolate, flaked almonds",
+      "ua": "Морозиво вершкове, крем-брюле та шоколадне, вірменський коньяк, лікер Бейліс, вершки, волоський горіх та фундук, карамель, тертий чорний шоколад, мигдальні пелюстки"
     },
     "price": {
       "qr": [
@@ -681,12 +681,12 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Kids’",
       "ua": "Дитяче"
     },
     "description": {
-      "en": "",
-      "ua": "1 кулька морозива баблгам, вершки, M&M`s, маршмеллоу желейні ведмедики, кольорова присипка, міні безе, вафельна трубочка"
+      "en": "1 scoop of bubblegum ice cream, whipped cream, M&M’s, marshmallows, gummy bears, colored sprinkles, mini meringues, wafer roll",
+      "ua": "1 кулька морозива баблгам, вершки, M&M’s, маршмеллоу, желейні ведмедики, кольорова присипка, міні безе, вафельна трубочка"
     },
     "price": {
       "qr": [
@@ -702,7 +702,7 @@
     "categories": [63],
     "image": "1.jpg",
     "name": {
-      "en": "",
+      "en": "Assorted ice cream",
       "ua": "Морозиво в асортименті"
     },
     "description": {
@@ -723,7 +723,7 @@
     "categories": [63],
     "image": null,
     "name": {
-      "en": "",
+      "en": "Jam / honey",
       "ua": "Варення/Мед"
     },
     "description": {

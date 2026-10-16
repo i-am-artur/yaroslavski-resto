@@ -1,6 +1,8 @@
 'use client';
 import NextLink from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useLanguage } from '../../../../../../../../src/languages/LanguageContext';
+import { localized } from '../../../../../../../../src/languages/utils';
 import Arrows from '../../../../../../../../src/ui/icons/Arrows';
 import { css } from '../../../../../../../../styled-system/css';
 import { useMenuContext } from '../../../context/Context';
@@ -11,7 +13,7 @@ export default function MainCategories(props: {
 }) {
   const menuCtx = useMenuContext();
   const pathname = usePathname();
-  const lang = pathname.split('/')[1] ?? 'ua';
+  const { lang } = useLanguage();
   const searchParams = new URLSearchParams(
     Array.from(menuCtx?.appSearchParams?.value.entries() as URLSearchParams)
   );
@@ -38,7 +40,7 @@ export default function MainCategories(props: {
             fontSize: '1.3rem',
           })}
         >
-          {category.name[lang]} <Arrows />
+          {localized(category.name, lang)} <Arrows />
         </NextLink>
       </li>
     ));

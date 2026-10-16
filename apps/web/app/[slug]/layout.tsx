@@ -1,10 +1,13 @@
 import { css } from '../../styled-system/css';
+import { languages, LanguageId } from '../../src/languages/data';
+import LanguageProvider from '../../src/languages/LanguageContext';
+import { CommonT } from '../../src/languages/translation/app/common/ua';
 import CartContext from './(base)/_components/CartContext';
 import HtmlLang from './_components/HtmlLang';
 
 export async function generateStaticParams() {
-  return ['ua', 'en'].map((lang) => ({
-    slug: lang,
+  return languages.map((language) => ({
+    slug: language.id,
   }));
 }
 
@@ -14,6 +17,12 @@ export default async function SlugLayout(
     children: React.ReactNode;
   }>
 ) {
+  const lang = (await props.params).slug as LanguageId;
+  const language = languages.find((el) => el.id === lang) ?? languages[0];
+  const t = (await import(`../../src/languages/translation/app/common/${lang}`).then(
+    (module) => module.default
+  )) as CommonT;
+
   return (
     <div
       className={css({
@@ -23,8 +32,10 @@ export default async function SlugLayout(
         },
       })}
     >
-      <HtmlLang lang={(await props.params).slug} />
-      <CartContext>{props.children}</CartContext>
+      <HtmlLang lang={language.htmlLang} />
+      <LanguageProvider lang={language.id} t={t}>
+        <CartContext>{props.children}</CartContext>
+      </LanguageProvider>
     </div>
   );
 }
