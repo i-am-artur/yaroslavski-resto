@@ -5,6 +5,7 @@ import CallService from '../../../../../src/ui/buttons/CallService';
 import { stack } from '../../../../../styled-system/recipes';
 import ShowBasket from '../_components/products/_product/ShowBasket';
 import { css } from '../../../../../styled-system/css';
+import LanguageSelect from '../../../../../src/languages/components/LanguageSelect';
 
 const announcementStyle = css({ color: 'red' });
 
@@ -16,16 +17,30 @@ export default function Options() {
   const isChristmas = curDate.getMonth() === 0 && curDate.getDate() <= 2;
 
   return (
-    (appCtx?.table?.id || appCtx?.delivery?.isDelivery) && (
+    <div
+      className={css({
+        padding: '{spacing.unit.v} 0',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'flex-end',
+      })}
+    >
+      {(appCtx?.table?.id || appCtx?.delivery?.isDelivery) && (
+        <div
+          className={cx(
+            stack({ dir: 'row', cGap: 'unit' }),
+            css({ margin: '{spacing.unit.v} 0', justifyContent: 'flex-end' })
+          )}
+        >
+          <CallService />
+          {isChristmas && appCtx?.delivery?.isDelivery ? '' : <ShowBasket />}
+        </div>
+      )}
       <div
-        className={cx(
-          stack({ dir: 'row', cGap: 'unit' }),
-          css({ margin: '{spacing.unit.v} 0', justifyContent: 'flex-end' })
-        )}
+        className={css({ display: 'none', marginLeft: 'unit', sm: { display: 'block' } })}
       >
-        <CallService />
-        {isChristmas && appCtx?.delivery?.isDelivery ? '' : <ShowBasket />}
+        <LanguageSelect />
       </div>
-    )
+    </div>
   );
 }

@@ -10,6 +10,7 @@ import Sidebar from './_components/categories/sidebar/SideBar';
 import MenuContext from './_components/context/Context';
 import Products from './_components/products/Products';
 import Options from './_components/Options';
+import LanguageSelect from '../../../../src/languages/components/LanguageSelect';
 
 export default async function MenuPage(
   props: Readonly<{

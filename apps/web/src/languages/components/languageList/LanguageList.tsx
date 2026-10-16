@@ -23,7 +23,7 @@ export default function LanguageList(props: { open: boolean; onClose?: () => voi
           right: 0,
           left: 0,
           bottom: 0,
-          padding: 'radius.xl',
+          padding: '16px',
           backgroundColor: 'white',
           borderTopLeftRadius: 'xl',
           borderTopRightRadius: 'xl',

@@ -16,8 +16,9 @@ export default function LanguageSelect() {
         value={lang}
         onChange={() => null}
         className={css({
-          marginLeft: 'auto',
+          marginLeft: 8,
           width: 'fit-content',
+          padding: 4,
         })}
         onClick={(e) => {
           e.preventDefault();

@@ -23,10 +23,13 @@ export default function Header({ children }: { children?: ReactNode }) {
             display: 'flex',
             alignItems: 'center',
             columnGap: 'item.h',
+            justifyContent: 'space-between',
           })}
         >
           <Logo className={css({ maxWidth: 200 })} />
-          <LanguageSelect />
+          <div className={css({ sm: { visibility: 'hidden' } })}>
+            <LanguageSelect />
+          </div>
         </div>
         {/* {appCtx?.table && (
         <div
