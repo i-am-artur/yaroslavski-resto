@@ -21,9 +21,7 @@ export default function Options() {
         </div>
       )}
 
-      <div>
-        <LanguageSelect />
-      </div>
+
     </>
   );
 }
