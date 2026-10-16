@@ -1,0 +1,47 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+QR-menu and ordering site for the restaurant "Ярославський". It is a pnpm + Turborepo monorepo. Nearly all work happens in `apps/web`. `apps/docs` is the untouched Turborepo starter. The root README is also the stock starter text (it mentions a `@repo/ui` package that doesn't exist), so don't rely on it.
+
+## Commands
+
+Run from the repo root unless noted. Package manager is pnpm (`pnpm@8.15.6`).
+
+- `pnpm install`: also runs `panda codegen` (the `prepare` script) to generate the git-ignored `styled-system/` dirs. If `styled-system` imports fail, run `pnpm --filter web prepare`.
+- `pnpm --filter web dev`: dev server (Turbopack). The site is served under the base path: `http://localhost:3000/assortment/`.
+- `pnpm build`: static export to `apps/web/out`.
+- `pnpm lint`: runs `next lint` in each app and `eslint` in `packages/shared`.
+- `pnpm --filter web check-types`: **the only type check.** `next.config.mjs` sets `typescript.ignoreBuildErrors: true`, so `pnpm build` passes with type errors.
+- `pnpm format`: Prettier on `**/*.{ts,tsx,md}`.
+- There is no test framework.
+
+## Architecture (apps/web)
+
+**Static export under a base path.** `next.config.mjs` uses `output: 'export'`, `basePath: '/assortment'` and `trailingSlash`. The base path is also exposed as `process.env.basePath`, and raw `fetch` calls prefix it by hand (`${process.env.basePath}/assets/...`). Do the same for any new fetch. The app has no server runtime, so no API routes or server-side data fetching at request time.
+
+**Entry and routing.** QR codes link to `/assortment/?tableId=N` (dine-in) or `/assortment/?isDelivery=1` (delivery). `app/(index)/page.tsx` stores that mode in `AppContext` and localStorage, then `router.replace`s to `/ua/categories`. Note that any parseable integer for `isDelivery`, including `0`, enables delivery mode. `app/[slug]/` (`slug` is `ua` or `en`, from `generateStaticParams`) holds `categories`, `(base)/menu`, `(base)/basket` and `(base)/privacyPolicy`. `(index)` and `[slug]/layout.tsx` each render their own `<html>`/`<body>`.
+
+**Client-side state (React contexts, persisted in localStorage).**
+- `src/app/context/AppContext.tsx` (root layout) holds the table, the delivery flag and the category list. In delivery mode, categories without `delivery: true` are filtered out. Persistence lives in `src/localStorage/*`; table info expires after 24h.
+- `app/[slug]/(base)/_components/CartContext.tsx` holds the cart. The localStorage key depends on mode (`deliveryCartItems` or `qrCartItems`), with a 7-day expiry.
+- `menu/_components/context/Context.tsx` holds the current `?cat1=` category. `useStructuredData` fetches that category's JSON and builds the category/sub-category tree.
+- Ordering is only possible when a table is set or delivery mode is on (`canOrder` in `Prices.tsx`).
+
+**Menu data is static JSON, not a backend.** This is where most changes land, such as price edits.
+- `public/assets/menuData/categories.json`: category tree (`id`, `parentId`, `delivery`, `name.{ua,en}`).
+- `public/assets/menuData/<topLevelCategoryId>.json`: the product array for that category, fetched client-side. A product has `categories[]` (ids), `name` and `description` as `{ua,en}`, `price.qr[]` plus optional `price.delivery[]` (each `{capacity, value}`), `capacityUnit` (`g|ml|ball|qty`, see `src/product/utils.ts`) and `image` (a file in `public/assets/products/images/`).
+- A product only appears if its `categories` ids match entries in `categories.json`. In delivery mode the `price.delivery` array is shown instead of `price.qr`, so a product with no `price.delivery` has no price for delivery.
+- The sibling `*.js` files and `categories copy.json` are not imported by app code. `public/assets/tables.json` maps `tableId` to a table name.
+
+**Order submission.** `basket/_components/Order.tsx` builds a plain-text (Ukrainian) message and POSTs it through `src/services/service.ts` to `${basePath}/test.php`. That PHP script is deployed next to the static export and relays the message to a Telegram chat. For local testing, `service.ts` has a commented-out switch to `http://localhost/assortment/test.php`.
+
+**Styling.** Panda CSS, with the shared config in `packages/shared/src/styles/panda/config.ts` (tokens, recipes `button`/`card`/`stack`, global CSS, breakpoints). Each app's `panda.config.ts` spreads it and sets its own `include` globs. Import `css`/`cx`/`stack`/`button` from the generated `styled-system` (the app's own, or `@repo/shared/styled-system/...`). Spacing tokens are `box|item|unit|side` with `.h` / `.v` (for example `columnGap: 'box.h'`). styled-components is also wired up (root layout registry, `compiler.styledComponents`) but is barely used.
+
+**i18n.** Only UI chrome is translated: `src/languages/translation/<area>/<lang>.ts`, loaded with a dynamic `import()` keyed on the `[slug]` param. Product and category names are rendered with a hard-coded `['ua']` in several places, and the order message is always Ukrainian, so the `en` locale is partial.
+
+## Conventions
+
+Prettier is configured in `.prettierrc`: single quotes (`jsxSingleQuote` too), semicolons, `printWidth` 90, `trailingComma: es5`, LF. Match it.
