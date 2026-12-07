@@ -4,10 +4,12 @@
     "image": null,
     "name": {
       "en": "Juicy fire-roasted vegetables",
+      "es": "Jugosas verduras asadas al fuego",
       "ua": "Соковиті овочі з вогню"
     },
     "description": {
       "en": "A vibrant mix of vegetables roasted over charcoal: eggplant, tomato, champignons, corn, potatoes with salo, sweet pepper and chili pepper. Each ingredient has its own character — from the tenderness of the eggplant to the heat of the chili. The aroma of smoke and a light taste of fire create a unique harmony of flavors. Served hot with herbs and sauce — a dish full of warmth, color and real pleasure.",
+      "es": "Una vibrante mezcla de verduras asadas a la brasa: berenjena, tomate, champiñones, maíz, patatas con salo, pimiento dulce y guindilla. Cada ingrediente tiene su propio carácter, desde la ternura de la berenjena hasta el picante de la guindilla. El aroma a humo y un ligero sabor a fuego crean una armonía de sabores única. Se sirve caliente con hierbas y salsa: un plato lleno de calidez, color y auténtico placer.",
       "ua": "Яскраве поєднання запечених на вугіллі овочів: баклажана, помідора, печериць, кукурудзи, картоплі з салом, солодкого перцю та перцю чилі. Кожен інгредієнт має власний характер — від ніжності баклажана до гостроти чилі. Аромат диму й легкий присмак вогню створюють неповторну гармонію смаків. Подається гарячим із зеленню та соусом — страва, що дарує тепло, колір і справжнє задоволення."
     },
     "price": {
@@ -28,10 +30,12 @@
     },
     "name": {
       "en": "Charcoal-grilled vegetable mix",
+      "es": "Mezcla de verduras a la brasa",
       "ua": "Овочевий Мікс на мангалі"
     },
     "description": {
       "en": "Juicy tomatoes, bell peppers and eggplant roasted over charcoal until lightly browned. Fragrant, slightly smoky and naturally sweet — an ideal light side.",
+      "es": "Jugosos tomates, pimientos y berenjenas asados a la brasa hasta dorarse ligeramente. Aromáticos, ligeramente ahumados y de dulzor natural: una guarnición ligera ideal.",
       "ua": "Соковиті помідори, болгарський перець і баклажани, запечені на мангалі до легкої рум’яності. Ароматні, підкопчені та природно солодкі — ідеальний легкий гарнір"
     },
     "price": {
@@ -58,10 +62,12 @@
     },
     "name": {
       "en": "Grilled pineapple with chili pepper",
+      "es": "Piña a la parrilla con guindilla",
       "ua": "Ананас гриль з перцем Чилі"
     },
     "description": {
       "en": "An exotic mix of sweet and spicy: ripe pineapple grilled to a caramel crust with a pinch of chili pepper for a kick. A fragrant, bright and refreshing dish that combines tropical tenderness with fiery spice.",
+      "es": "Una exótica mezcla de dulce y picante: piña madura asada a la parrilla hasta caramelizarse, con una pizca de guindilla para darle un toque. Un plato aromático, vivo y refrescante que combina la ternura tropical con un picante ardiente.",
       "ua": "Екзотичне поєднання солодкого та гострого: стиглий ананас, запечений на грилі до карамельної скоринки, та щіпка перцю чилі, що додає пікантності. Ароматна, яскрава й освіжна страва, яка поєднує тропічну ніжність і вогняну пряність"
     },
     "price": {
@@ -88,10 +94,12 @@
     },
     "name": {
       "en": "Eggplant",
+      "es": "Berenjena",
       "ua": "Баклажан"
     },
     "description": {
       "en": "A tender vegetable with a subtle smoky aroma, roasted over charcoal to a soft, creamy texture. It has a rich taste and a pleasant spiciness that go perfectly with sauce and herbs. Served hot — a dish that adds refinement and warmth to any grill platter.",
+      "es": "Una verdura tierna con un sutil aroma ahumado, asada a la brasa hasta lograr una textura suave y cremosa. Tiene un sabor intenso y un agradable punto especiado que combinan perfectamente con salsa y hierbas. Se sirve caliente: un plato que aporta refinamiento y calidez a cualquier parrillada.",
       "ua": "Ніжний овоч із тонким димним ароматом, запечений на вугіллі до м’якої, кремової текстури. Має насичений смак і приємну пряність, що чудово поєднується з соусом і зеленню. Подається гарячим — страва, яка додає вишуканості й тепла до будь-якого мангального асорті."
     },
     "price": {
@@ -115,10 +123,12 @@
     "image": null,
     "name": {
       "en": "Zucchini",
+      "es": "Calabacín",
       "ua": "Кабачок"
     },
     "description": {
       "en": "A tender, juicy vegetable roasted over charcoal to a light golden crust. It has a soft texture, natural sweetness and a subtle smoky aroma. Served hot with herbs and sauce — a light, fragrant and healthy dish that complements any meat or fish.",
+      "es": "Una verdura tierna y jugosa asada a la brasa hasta lograr una ligera costra dorada. Tiene una textura suave, un dulzor natural y un sutil aroma ahumado. Se sirve caliente con hierbas y salsa: un plato ligero, aromático y saludable que complementa cualquier carne o pescado.",
       "ua": "Ніжний, соковитий овоч, запечений на вугіллі до легкої золотистої скоринки. Має м’яку текстуру, природну солодкість і тонкий аромат диму. Подається гарячим із зеленню та соусом — легка, ароматна й корисна страва, що чудово доповнює будь-яке м’ясо чи рибу"
     },
     "price": {
@@ -142,10 +152,12 @@
     "image": null,
     "name": {
       "en": "Tomato",
+      "es": "Tomate",
       "ua": "Помідор"
     },
     "description": {
       "en": "A juicy ripe tomato roasted over charcoal to a light caramel crust. It has a tender texture, a rich, slightly sweet taste and a smoky aroma. Served hot with herbs and sauce — a simple yet perfect accent for meat and fish dishes.",
+      "es": "Un tomate maduro y jugoso asado a la brasa hasta lograr una ligera costra caramelizada. Tiene una textura tierna, un sabor intenso y ligeramente dulce y un aroma ahumado. Se sirve caliente con hierbas y salsa: un acompañamiento sencillo pero perfecto para platos de carne y pescado.",
       "ua": "Соковитий стиглий томат, запечений на вугіллі до легкої карамельної скоринки. Має ніжну текстуру, насичений солодкуватий смак і аромат диму. Подається гарячим із зеленню та соусом — простий, але досконалий акцент до м’ясних і рибних страв."
     },
     "price": {
@@ -172,10 +184,12 @@
     },
     "name": {
       "en": "Bell pepper",
+      "es": "Pimiento",
       "ua": "Перець Болгарський"
     },
     "description": {
       "en": "A juicy sweet pepper roasted over charcoal until soft and fragrant. It has a rich taste with a light smoky note and natural sweetness. Served hot with herbs and sauce — a bright, fragrant and healthy accent for any dish from the grill.",
+      "es": "Un jugoso pimiento dulce asado a la brasa hasta quedar suave y aromático. Tiene un sabor intenso con una ligera nota ahumada y un dulzor natural. Se sirve caliente con hierbas y salsa: un acompañamiento vivo, aromático y saludable para cualquier plato a la parrilla.",
       "ua": "Соковитий солодкий перець, запечений на вугіллі до м’якої, ароматної консистенції. Має насичений смак із легкою димною ноткою та природну солодкість. Подається гарячим із зеленню та соусом — яскравий, ароматний і корисний акцент до будь-якої страви з мангалу."
     },
     "price": {
@@ -202,10 +216,12 @@
     },
     "name": {
       "en": "Chili pepper",
+      "es": "Guindilla",
       "ua": "Перець Чилі"
     },
     "description": {
       "en": "Hot pepper roasted over charcoal to a light smoky crust. It keeps its fiery character but gains a softer texture and a deeper flavor with the aroma of fire. Served hot as a piquant accent to meat and vegetable dishes — a small but bright burst of flavor.",
+      "es": "Pimiento picante asado a la brasa hasta lograr una ligera costra ahumada. Conserva su carácter ardiente, pero adquiere una textura más suave y un sabor más profundo con aroma a fuego. Se sirve caliente como toque picante para platos de carne y verduras: una pequeña pero intensa explosión de sabor.",
       "ua": "Гострий перець, запечений на вугіллі до легкої димної скоринки. Зберігає свою пекучу характерність, але набуває м’якшої текстури та глибшого смаку з ароматом вогню. Подається гарячим як пікантний акцент до м’ясних та овочевих страв — маленький, але яскравий вибух смаку."
     },
     "price": {
@@ -232,10 +248,12 @@
     },
     "name": {
       "en": "Potatoes with pork belly salo",
+      "es": "Patatas con salo de panceta",
       "ua": "Картопля з салом підчеревина"
     },
     "description": {
       "en": "A fragrant homestyle dish of golden potatoes roasted together with juicy pieces of pork belly. It has an appetizing smoky aroma, a tender texture and a rich flavor. Served hot — a hearty, soulful dish with the true taste of a campfire.",
+      "es": "Un aromático plato casero de patatas doradas asadas junto con jugosos trozos de panceta de cerdo. Tiene un apetitoso aroma ahumado, una textura tierna y un sabor intenso. Se sirve caliente: un plato contundente y entrañable con el auténtico sabor de una hoguera.",
       "ua": "Ароматна страва домашнього стилю, де рум’яна картопля запікається разом із соковитими шматочками підчеревини. Має апетитний димний аромат, ніжну текстуру й насичений смак. Подається гарячою — ситна, душевна страва, що нагадує справжній смак вогнища."
     },
     "price": {
@@ -262,10 +280,12 @@
     },
     "name": {
       "en": "Charcoal-grilled mushrooms with sulguni cheese",
+      "es": "Setas a la brasa con queso suluguni",
       "ua": "Печериці з сиром сулугуні на мангалі"
     },
     "description": {
       "en": "Fragrant mushrooms roasted over charcoal with tender melted sulguni cheese. They have a rich taste, a smoky aroma and a pleasant creamy texture. Served hot — a dish that combines simplicity, refinement and the true taste of the grill.",
+      "es": "Aromáticas setas asadas a la brasa con tierno queso suluguni fundido. Tienen un sabor intenso, un aroma ahumado y una agradable textura cremosa. Se sirven calientes: un plato que combina sencillez, refinamiento y el auténtico sabor de la parrilla.",
       "ua": "Ароматні гриби, запечені на вугіллі з ніжним розтопленим сиром сулугуні. Мають насичений смак, димний аромат і приємну вершкову текстуру. Подаються гарячими — страва, що поєднує простоту, витонченість і справжній смак мангалу."
     },
     "price": {
@@ -292,10 +312,12 @@
     },
     "name": {
       "en": "Charcoal-grilled corn",
+      "es": "Maíz a la brasa",
       "ua": "Кукурудза на мангалі"
     },
     "description": {
       "en": "Sweet corn cobs roasted over charcoal to a golden crust. They keep their natural juiciness and take on a delicate smoky aroma. Served hot with butter and salt — a simple yet flawless dish with the true taste of summer.",
+      "es": "Mazorcas de maíz dulce asadas a la brasa hasta dorarse. Conservan su jugosidad natural y adquieren un delicado aroma ahumado. Se sirven calientes con mantequilla y sal: un plato sencillo pero impecable con el auténtico sabor del verano.",
       "ua": "Солодкі качани кукурудзи, запечені на вугіллі до золотистої скоринки. Зберігають природну соковитість і набувають ніжного димного аромату. Подаються гарячими з маслом і сіллю — проста, але бездоганна страва, що дарує справжній смак літа."
     },
     "price": {
@@ -319,10 +341,12 @@
     "image": null,
     "name": {
       "en": "Assorted vegetables",
+      "es": "Surtido de verduras",
       "ua": "Овочі асорті"
     },
     "description": {
       "en": "Eggplant, tomato, champignons, corn, potatoes with salo, sweet and chili peppers",
+      "es": "Berenjena, tomate, champiñones, maíz, patatas con salo, pimiento dulce y guindilla",
       "ua": "Баклажан, помідор, печериці, кукурудза, картопля з салом, перець солодкий та Чилі"
     },
     "price": {
@@ -349,10 +373,12 @@
     },
     "name": {
       "en": "Salmon steak",
+      "es": "Rodaja de salmón",
       "ua": "Стейк лосося"
     },
     "description": {
       "en": "Tender premium salmon fillet grilled to a golden crust. It has a juicy texture, a refined taste and a smoky aroma. Served with lemon — a dish that combines the benefits of seafood with the refinement of Scandinavian cuisine.",
+      "es": "Tierno filete de salmón premium asado a la parrilla hasta dorarse. Tiene una textura jugosa, un sabor refinado y un aroma ahumado. Se sirve con limón: un plato que combina los beneficios del pescado con el refinamiento de la cocina escandinava.",
       "ua": "Ніжне філе преміального лосося, обсмажене на грилі до золотистої скоринки. Має соковиту текстуру, витончений смак і аромат диму. Подається з лимоном — страва, що поєднує користь морепродуктів і витонченість скандинавської кухні"
     },
     "price": {
@@ -379,10 +405,12 @@
     },
     "name": {
       "en": "Salmon fillet",
+      "es": "Filete de salmón",
       "ua": "Філе Сьомгі"
     },
     "description": {
       "en": "Tender, juicy salmon fillet marinated in spices and grilled over charcoal to a golden crust. It has a delicate taste and a subtle smoky aroma, and keeps the fish naturally juicy. Served with lemon — a refined dish for true lovers of seafood.",
+      "es": "Tierno y jugoso filete de salmón marinado en especias y asado a la brasa hasta dorarse. Tiene un sabor delicado y un sutil aroma ahumado, y conserva la jugosidad natural del pescado. Se sirve con limón: un plato refinado para verdaderos amantes del pescado y el marisco.",
       "ua": "Ніжне, соковите філе сьомги, замариноване у спеціях і обсмажене на вугіллі до золотистої скоринки. Має делікатний смак, тонкий аромат диму та зберігає природну соковитість риби. Подається з лимоном — вишукана страва для справжніх поціновувачів морських смаків."
     },
     "price": {
@@ -409,10 +437,12 @@
     },
     "name": {
       "en": "Sturgeon fillet",
+      "es": "Filete de esturión",
       "ua": "Філе Осетра"
     },
     "description": {
       "en": "Tender sturgeon fillet marinated in spices and roasted over charcoal to perfection. It has a rich taste, a subtle smoky aroma and a pleasant buttery texture. Served hot with lemon and fresh herbs — a dish for true connoisseurs of seafood delicacies.",
+      "es": "Tierno filete de esturión marinado en especias y asado a la brasa a la perfección. Tiene un sabor intenso, un sutil aroma ahumado y una agradable textura mantecosa. Se sirve caliente con limón y hierbas frescas: un plato para verdaderos conocedores de las delicias del mar.",
       "ua": "Ніжне філе осетра, замариноване у спеціях і запечене на вугіллі до досконалості. Має насичений смак, тонкий аромат диму й приємну маслянисту текстуру. Подається гарячим із лимоном і свіжою зеленню — страва для справжніх гурманів морського делікатесу."
     },
     "price": {
@@ -439,10 +469,12 @@
     },
     "name": {
       "en": "Catfish fillet",
+      "es": "Filete de siluro",
       "ua": "Філе Сома"
     },
     "description": {
       "en": "Tender fish fillet marinated in spices and roasted over charcoal to a soft, juicy texture. It has a rich taste and a light smoky aroma. Served hot with lemon — a filling, fragrant dish for true lovers of fish.",
+      "es": "Tierno filete de pescado marinado en especias y asado a la brasa hasta lograr una textura suave y jugosa. Tiene un sabor intenso y un ligero aroma ahumado. Se sirve caliente con limón: un plato saciante y aromático para verdaderos amantes del pescado.",
       "ua": "Ніжне рибне філе, замариноване у спеціях і запечене на вугіллі до м’якої соковитої текстури. Має насичений смак і легкий аромат диму. Подається гарячим із лимоном — ситна, ароматна страва для справжніх поціновувачів риби."
     },
     "price": {
@@ -469,10 +501,12 @@
     },
     "name": {
       "en": "Dorado",
+      "es": "Dorada",
       "ua": "Дорадо"
     },
     "description": {
       "en": "A delicate Mediterranean fish roasted over charcoal to a golden crust. Its tender, juicy flesh has a subtle smoky aroma and a light taste of the sea. Served hot with lemon — a refined dish that combines simplicity and elegance.",
+      "es": "Un delicado pescado mediterráneo asado a la brasa hasta dorarse. Su carne tierna y jugosa tiene un sutil aroma ahumado y un ligero sabor a mar. Se sirve caliente con limón: un plato refinado que combina sencillez y elegancia.",
       "ua": "Ніжна середземноморська риба, запечена на вугіллі до золотої скоринки. Має делікатне, соковите м’ясо з тонким ароматом диму та легкий морський присмак. Подається гарячою з лимоном — вишукана страва, що поєднує простоту та елегантність."
     },
     "price": {
@@ -499,10 +533,12 @@
     },
     "name": {
       "en": "Mackerel",
+      "es": "Caballa",
       "ua": "Скумбрія"
     },
     "description": {
       "en": "A fragrant fish marinated in spices and roasted over charcoal to a golden-brown crust. It has juicy flesh, a rich taste and a pleasant smoky aroma. Served hot with lemon — a dish that combines simplicity, health and the taste of the sea.",
+      "es": "Un pescado aromático marinado en especias y asado a la brasa hasta lograr una costra dorada. Tiene una carne jugosa, un sabor intenso y un agradable aroma ahumado. Se sirve caliente con limón: un plato que combina sencillez, salud y el sabor del mar.",
       "ua": "Ароматна риба, замаринована у спеціях і запечена на вугіллі до рум’яної скоринки. Має соковите м’ясо, насичений смак і приємний аромат диму. Подається гарячою з лимоном — страва, що поєднує простоту, користь і смак моря"
     },
     "price": {
@@ -526,10 +562,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Pangasius lula kebab",
+      "es": "Lula kebab de panga",
       "ua": "Люля-кебаб з Пангасіуса"
     },
     "description": {
       "en": "A delicate fish lula made from pangasius fillet minced with fragrant spices and herbs. Grilled over charcoal, it has a juicy texture, a light smoky aroma and the delicate taste of white fish. A light, healthy and yet appetizing version of the classic lula kebab.",
+      "es": "Una delicada lula de pescado hecha con filete de panga picado con especias y hierbas aromáticas. Asada a la brasa, tiene una textura jugosa, un ligero aroma ahumado y el delicado sabor del pescado blanco. Una versión ligera, saludable y a la vez apetitosa del clásico lula kebab.",
       "ua": "Ніжний рибний люля, приготований із філе пангасіуса, подрібненого з ароматними спеціями та зеленню. Смажений на мангалі, він має соковиту текстуру, легкий димний аромат і делікатний смак білої риби. Легкий, корисний і водночас апетитний варіант класичного люля-кебабу."
     },
     "price": {
@@ -553,10 +591,12 @@
     "image": null,
     "name": {
       "en": "Tiger prawn lula kebab",
+      "es": "Lula kebab de langostino tigre",
       "ua": "Люля-кебаб з Тигрових Креветок"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -577,10 +617,12 @@
     },
     "name": {
       "en": "Assorted fish (mackerel, dorado, salmon steak, sturgeon, catfish)",
+      "es": "Surtido de pescados (caballa, dorada, rodaja de salmón, esturión, siluro)",
       "ua": "Рибне асорті (Скумбрія, Дорадо, стейк Лосося, Осетр, Сом)"
     },
     "description": {
       "en": "A refined dish for true gourmets and friendly gatherings. Different kinds of fish, marinated in spices and roasted over charcoal, bring together the tenderness of salmon, the richness of sturgeon, the aroma of dorado, the juiciness of catfish and the spiciness of mackerel. Served hot with lemon — perfect for a large group and a good mood.",
+      "es": "Un plato refinado para verdaderos gourmets y reuniones entre amigos. Distintos tipos de pescado, marinados en especias y asados a la brasa, reúnen la ternura del salmón, la riqueza del esturión, el aroma de la dorada, la jugosidad del siluro y el punto especiado de la caballa. Se sirve caliente con limón: perfecto para un grupo grande y un buen ambiente.",
       "ua": "Вишукана страва для справжніх гурманів і дружніх компаній. Різні види риби, замариновані у спеціях і запечені на вугіллі, поєднують ніжність лосося, насиченість осетра, аромат дорадо, соковитість сома та пряність скумбрії. Подається гарячим із лимоном — ідеальне поєднання для великої компанії та гарного настрою."
     },
     "price": {
@@ -607,10 +649,12 @@
     },
     "name": {
       "en": "Sweet pork ribs",
+      "es": "Costillas de cerdo dulces",
       "ua": "Солодкі свинячі реберця"
     },
     "description": {
       "en": "Sweet pork ribs caramelized in honey — juicy ribs baked to a golden-brown crust in a fragrant honey and spice glaze. The meat is tender and comes off the bone easily, and the sweet caramel taste is balanced by a light smoky note. Served hot with sauce and herbs — a dish that combines pleasure, aroma and the true tenderness of the grill.",
+      "es": "Costillas de cerdo dulces caramelizadas con miel: jugosas costillas horneadas hasta lograr una costra dorada en un aromático glaseado de miel y especias. La carne es tierna y se separa fácilmente del hueso, y el dulce sabor a caramelo se equilibra con una ligera nota ahumada. Se sirven calientes con salsa y hierbas: un plato que combina placer, aroma y la auténtica ternura de la parrilla.",
       "ua": "Солодкі свинячі реберця, карамелізовані в меду — соковиті ребра, запечені до рум’яної скоринки в ароматній медово-пряній глазурі. М’ясо ніжне, легко відділяється від кістки, а солодко-карамельний смак поєднується з легкою димною ноткою. Подаються гарячими з соусом і зеленню — страва, що поєднує насолоду, аромат і справжню ніжність мангалу."
     },
     "price": {
@@ -637,10 +681,12 @@
     },
     "name": {
       "en": "Pork neck",
+      "es": "Cuello de cerdo",
       "ua": "Свинячий ошийок"
     },
     "description": {
       "en": "Juicy, marbled meat marinated in spices and roasted over charcoal to perfect tenderness. It has a rich taste, a tender texture and an appetizing smoky aroma. Served hot with sauce, lavash and herbs — a dish that embodies the true spirit of the grill.",
+      "es": "Carne jugosa y veteada, marinada en especias y asada a la brasa hasta una ternura perfecta. Tiene un sabor intenso, una textura tierna y un apetitoso aroma ahumado. Se sirve caliente con salsa, lavash y hierbas: un plato que encarna el auténtico espíritu de la parrilla.",
       "ua": "Соковите, мармурове м’ясо, замариноване у спеціях і запечене на вугіллі до ідеальної м’якості. Має насичений смак, ніжну текстуру й апетитний аромат диму. Подається гарячим із соусом, лавашем і зеленню — страва, що втілює справжній дух мангалу"
     },
     "price": {
@@ -664,10 +710,12 @@
     "image": null,
     "name": {
       "en": "Spicy pork shashlik",
+      "es": "Shashlik de cerdo picante",
       "ua": "Гострий свинний шашлик"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -688,10 +736,12 @@
     },
     "name": {
       "en": "Pork ribs",
+      "es": "Costillas de cerdo",
       "ua": "Свинячі реберця"
     },
     "description": {
       "en": "Fragrant ribs marinated in spices and roasted over charcoal to a golden-brown crust. The meat is tender, juicy and comes off the bone easily, full of smoky aroma and rich spice. Served hot with sauce, lavash and herbs — a dish that combines heartiness, aroma and true pleasure.",
+      "es": "Aromáticas costillas marinadas en especias y asadas a la brasa hasta lograr una costra dorada. La carne es tierna, jugosa y se separa fácilmente del hueso, llena de aroma ahumado y especias. Se sirven calientes con salsa, lavash y hierbas: un plato que combina contundencia, aroma y auténtico placer.",
       "ua": "Ароматні реберця, замариновані у спеціях і запечені на вугіллі до рум’яної скоринки. М’ясо ніжне, соковите й легко відділяється від кістки, наповнене димним ароматом і насиченим смаком спецій. Подаються гарячими з соусом, лавашем і зеленню — страва, що поєднує ситність, аромат і справжню насолоду."
     },
     "price": {
@@ -715,10 +765,12 @@
     "image": "1.jpg",
     "name": {
       "en": "BBQ pork ribs",
+      "es": "Costillas de cerdo BBQ",
       "ua": "Свинячі реберця Барбекю"
     },
     "description": {
       "en": "Juicy ribs roasted over charcoal in our signature BBQ sauce. The meat caramelizes to a golden-brown crust, staying tender inside and taking on a rich smoky flavor. Served hot with lavash and herbs — a dish that combines a sweetish glaze, spices and the true aroma of the grill.",
+      "es": "Jugosas costillas asadas a la brasa en nuestra salsa BBQ de la casa. La carne se carameliza hasta lograr una costra dorada, sigue tierna por dentro y adquiere un intenso sabor ahumado. Se sirven calientes con lavash y hierbas: un plato que combina un glaseado dulzón, especias y el auténtico aroma de la parrilla.",
       "ua": "Соковиті реберця, запечені на вугіллі у фірмовому соусі BBQ. М’ясо карамелізується до рум’яної скоринки, зберігаючи ніжність усередині та набуваючи насиченого димного смаку. Подаються гарячими з лавашем і зеленню — страва, що поєднує солодкувату глазур, прянощі та справжній аромат грилю."
     },
     "price": {
@@ -745,10 +797,12 @@
     },
     "name": {
       "en": "Pork loin chalagach",
+      "es": "Chalagach de lomo de cerdo",
       "ua": "Чалагач зі свинячої корейки"
     },
     "description": {
       "en": "Juicy meat marinated in spices and roasted over charcoal to a golden crust. It has a tender texture, a rich taste and a subtle smoky aroma. Served hot with sauce, lavash and herbs — a dish that combines Caucasian character with the true taste of the grill.",
+      "es": "Carne jugosa marinada en especias y asada a la brasa hasta dorarse. Tiene una textura tierna, un sabor intenso y un sutil aroma ahumado. Se sirve caliente con salsa, lavash y hierbas: un plato que combina el carácter caucásico con el auténtico sabor de la parrilla.",
       "ua": "Соковите м’ясо, замариноване у спеціях і запечене на вугіллі до золотистої скоринки. Має ніжну текстуру, насичений смак і тонкий аромат диму. Подається гарячим із соусом, лавашем і зеленню — страва, що поєднує кавказький колорит і справжній смак мангалу."
     },
     "price": {
@@ -772,10 +826,12 @@
     "image": null,
     "name": {
       "en": "Pork belly rolls",
+      "es": "Rollitos de panceta de cerdo",
       "ua": "Вертуни з підчеревини"
     },
     "description": {
       "en": "Fragrant pork belly rolls marinated in spices and roasted over charcoal to a golden-brown crust. Inside is tender, juicy meat with a rich taste and a pleasant smoky note. Served hot with sauce and herbs — a dish that combines homely comfort with the true spirit of the grill.",
+      "es": "Aromáticos rollitos de panceta de cerdo marinados en especias y asados a la brasa hasta lograr una costra dorada. Por dentro, carne tierna y jugosa con un sabor intenso y una agradable nota ahumada. Se sirven calientes con salsa y hierbas: un plato que combina el confort casero con el auténtico espíritu de la parrilla.",
       "ua": "Ароматні рулетики зі свинячої підчеревини, замариновані у спеціях і запечені на вугіллі до рум’яної скоринки. Усередині — ніжне, соковите м’ясо з насиченим смаком і приємною димною ноткою. Подаються гарячими з соусом і зеленню — страва, що поєднує домашній затишок і справжній дух мангалу"
     },
     "price": {
@@ -799,10 +855,12 @@
     "image": null,
     "name": {
       "en": "Pork lula kebab",
+      "es": "Lula kebab de cerdo",
       "ua": "Люля-кебаб Свинина"
     },
     "description": {
       "en": "Juicy minced pork seasoned with spices, onion and herbs, grilled over charcoal to a golden-brown crust. It has a tender texture, a distinct smoky aroma and a rich meaty taste. Served hot with lavash, sauce and herbs — a dish that combines heartiness, aroma and the real joy of the grill.",
+      "es": "Jugosa carne de cerdo picada sazonada con especias, cebolla y hierbas, asada a la brasa hasta lograr una costra dorada. Tiene una textura tierna, un marcado aroma ahumado y un intenso sabor a carne. Se sirve caliente con lavash, salsa y hierbas: un plato que combina contundencia, aroma y la verdadera alegría de la parrilla.",
       "ua": "Соковитий фарш зі свинини, приправлений спеціями, цибулею та зеленню, обсмажений на вугіллі до рум’яної скоринки. Має ніжну текстуру, виразний аромат диму та насичений м’ясний смак. Подається гарячим із лавашем, соусом і зеленню — страва, що поєднує ситність, аромат і справжнє задоволення від мангалу"
     },
     "price": {
@@ -826,10 +884,12 @@
     "image": null,
     "name": {
       "en": "Duck fillet",
+      "es": "Filete de pato",
       "ua": "Качине філе"
     },
     "description": {
       "en": "Juicy duck meat marinated in spices and roasted over charcoal to a golden crust. It has a rich smoky aroma and a tender texture. Served hot with sauce and fresh herbs — a dish for lovers of deep, noble flavor.",
+      "es": "Jugosa carne de pato marinada en especias y asada a la brasa hasta dorarse. Tiene un intenso aroma ahumado y una textura tierna. Se sirve caliente con salsa y hierbas frescas: un plato para los amantes de un sabor profundo y noble.",
       "ua": "Соковите м’ясо качки, замариноване у спеціях та запечене на вугіллі до золотистої скоринки. Має насичений аромат диму та ніжну текстуру. Подається гарячим із соусом та свіжою зеленню — страва для поціновувачів глибокого, благородного смаку."
     },
     "price": {
@@ -853,10 +913,12 @@
     "image": null,
     "name": {
       "en": "Quail",
+      "es": "Codorniz",
       "ua": "Перепілка"
     },
     "description": {
       "en": "Tender quail meat marinated in spices and grilled over charcoal to a golden crust. It has a delicate taste and a subtle smoky aroma. Served hot — a dish for gourmets who value lightness and refinement.",
+      "es": "Tierna carne de codorniz marinada en especias y asada a la brasa hasta dorarse. Tiene un sabor delicado y un sutil aroma ahumado. Se sirve caliente: un plato para gourmets que valoran la ligereza y el refinamiento.",
       "ua": "Ніжне перепелине м’ясо, замариноване у спеціях та обсмажене на вугіллі до золотистої скоринки. Має делікатний смак і тонкий аромат диму. Подається гарячою — страва для гурманів, що цінують легкість і вишуканість."
     },
     "price": {
@@ -883,10 +945,12 @@
     },
     "name": {
       "en": "Chicken fillet",
+      "es": "Filete de pollo",
       "ua": "Куряче філе"
     },
     "description": {
       "en": "Juicy chicken marinated in spices and roasted over charcoal to a delicate golden crust. It has a smoky aroma and a balanced spice flavor. Served hot with sauce and fresh herbs — a light and nourishing dish for any season.",
+      "es": "Jugoso pollo marinado en especias y asado a la brasa hasta lograr una delicada costra dorada. Tiene un aroma ahumado y un sabor especiado equilibrado. Se sirve caliente con salsa y hierbas frescas: un plato ligero y nutritivo para cualquier estación.",
       "ua": "Соковите м’ясо курки, замариноване у спеціях і запечене на вугіллі до ніжної золотистої скоринки. Має аромат диму та збалансований смак спецій. Подається гарячим із соусом та свіжою зеленню — легка й поживна страва для будь-якої пори року."
     },
     "price": {
@@ -913,10 +977,12 @@
     },
     "name": {
       "en": "Chicken wings",
+      "es": "Alitas de pollo",
       "ua": "Курячі крильця"
     },
     "description": {
       "en": "Appetizing wings marinated in spices and roasted to a golden-brown crust. Crispy outside, juicy and tender inside. Served hot with barbecue or garlic sauce — a dish that combines spice, smoky aroma and real pleasure in every bite.",
+      "es": "Apetitosas alitas marinadas en especias y asadas hasta lograr una costra dorada. Crujientes por fuera, jugosas y tiernas por dentro. Se sirven calientes con salsa barbacoa o de ajo: un plato que combina especias, aroma ahumado y auténtico placer en cada bocado.",
       "ua": "Апетитні крильця, замариновані у спеціях і запечені до рум’яної скоринки. Зовні хрусткі, а всередині — соковиті та ніжні. Подаються гарячими з соусом барбекю або часниковим — страва, що поєднує гостроту, аромат диму й справжнє задоволення від кожного шматочка."
     },
     "price": {
@@ -943,10 +1009,12 @@
     },
     "name": {
       "en": "Honey-glazed chicken wings with sesame",
+      "es": "Alitas de pollo glaseadas con miel y sésamo",
       "ua": "Курячі крильця в медовій глазурі з кунжутом"
     },
     "description": {
       "en": "Juicy wings baked to a caramel crust in a fragrant mix of honey, soy sauce and spices. Sprinkled with golden sesame for a delicate nutty note. The perfect mix of sweet tenderness and light heat that melts in your mouth.",
+      "es": "Jugosas alitas horneadas hasta caramelizarse en una aromática mezcla de miel, salsa de soja y especias. Espolvoreadas con sésamo dorado para una delicada nota a nuez. La mezcla perfecta de dulce ternura y ligero picante que se deshace en la boca.",
       "ua": "Соковиті крильця, запечені до карамельної скоринки в ароматній суміші меду, соєвого соусу та спецій. Посипані золотистим кунжутом для ніжного горіхового присмаку. Ідеальне поєднання солодкої ніжності й легкої гостринки, що тане в роті."
     },
     "price": {
@@ -970,10 +1038,12 @@
     "image": null,
     "name": {
       "en": "Duck lula kebab",
+      "es": "Lula kebab de pato",
       "ua": "Люля-кебаб з Качки"
     },
     "description": {
       "en": "Juicy minced duck fillet with spices, onion and herbs, grilled over charcoal to an appetizing crust. It has a tender texture and a rich oriental aroma. Served hot with sauce and lavash — a dish that combines the refinement of duck with the spice of Caucasian cuisine.",
+      "es": "Jugoso filete de pato picado con especias, cebolla y hierbas, asado a la brasa hasta lograr una costra apetitosa. Tiene una textura tierna y un intenso aroma oriental. Se sirve caliente con salsa y lavash: un plato que combina el refinamiento del pato con las especias de la cocina caucásica.",
       "ua": "Соковитий фарш із качиного філе з додаванням спецій, цибулі та зелені, обсмажений на вугіллі до апетитної скоринки. Має ніжну структуру й насичений східний аромат. Подається гарячим із соусом та лавашем — страва, що поєднує вишуканість качиного м’яса і пряність кавказької кухні."
     },
     "price": {
@@ -997,10 +1067,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Duck lula kebab with Dor Blue cheese",
+      "es": "Lula kebab de pato con queso Dor Blue",
       "ua": "Люля-кебаб з Качки з сиром Дор Блю"
     },
     "description": {
       "en": "An original, rich-tasting lula made from tender duck meat mixed with fragrant spices and creamy Dor Blue cheese. As it cooks, the cheese adds a piquant saltiness and a distinct creamy, nutty aroma. Juicy, spiced and refined — a lula kebab with a bold character.",
+      "es": "Una lula original y de sabor intenso hecha con tierna carne de pato mezclada con especias aromáticas y cremoso queso Dor Blue. Al cocinarse, el queso aporta un punto salado y picante y un marcado aroma cremoso y a nuez. Jugoso, especiado y refinado: un lula kebab con carácter.",
       "ua": "Оригінальний та насичений за смаком люля, приготований із ніжного качиного м’яса, змішаного з ароматними спеціями та вершковим сиром Дор Блю. Під час запікання сир надає страві пікантної солонуватості та виразного вершково-горіхового аромату. Соковитий, пряний і вишуканий — люля-кебаб із яскравим смаковим характером."
     },
     "price": {
@@ -1021,10 +1093,12 @@
     },
     "name": {
       "en": "Chicken lula kebab",
+      "es": "Lula kebab de pollo",
       "ua": "Люля-кебаб з Курки"
     },
     "description": {
       "en": "Tender minced chicken with spices, onion and herbs, grilled over charcoal to a golden-brown crust. It has a light texture and a smoky aroma. Served hot with lavash and sauce — a dish that combines simplicity, juiciness and oriental piquancy.",
+      "es": "Tierna carne de pollo picada con especias, cebolla y hierbas, asada a la brasa hasta lograr una costra dorada. Tiene una textura ligera y un aroma ahumado. Se sirve caliente con lavash y salsa: un plato que combina sencillez, jugosidad y picante oriental.",
       "ua": "Ніжний курячий фарш із прянощами, цибулею та зеленню, обсмажений на вугіллі до рум’яної скоринки. Має легку текстуру та аромат диму. Подається гарячим із лавашем і соусом — страва, що поєднує простоту, соковитість і східну пікантність."
     },
     "price": {
@@ -1051,10 +1125,12 @@
     },
     "name": {
       "en": "Chicken lula kebab with cheese",
+      "es": "Lula kebab de pollo con queso",
       "ua": "Люля-кебаб з Курки та сиром"
     },
     "description": {
       "en": "Juicy minced chicken with soft cheese, which makes it especially tender and fragrant. Grilled over charcoal to a golden crust, it combines creamy softness with a light smoky aroma. Served hot with sauce and lavash — the perfect balance of heartiness and tenderness.",
+      "es": "Jugosa carne de pollo picada con queso tierno, que la hace especialmente suave y aromática. Asada a la brasa hasta dorarse, combina la suavidad cremosa con un ligero aroma ahumado. Se sirve caliente con salsa y lavash: el equilibrio perfecto entre contundencia y ternura.",
       "ua": "Соковитий курячий фарш із додаванням м’якого сиру, що робить страву особливо ніжною та ароматною. Обсмажений на вугіллі до золотистої скоринки, він поєднує вершкову м’якість і легкий аромат диму. Подається гарячим із соусом та лавашем — ідеальний баланс ситності й ніжності."
     },
     "price": {
@@ -1081,10 +1157,12 @@
     },
     "name": {
       "en": "Rack of lamb",
+      "es": "Costillar de cordero",
       "ua": "Баранина каре"
     },
     "description": {
       "en": "Refined young lamb ribs marinated in aromatic spices and roasted over charcoal to a golden crust. The meat comes out tender, juicy and fragrant, with a subtle smoky note. Served hot with sauce and herbs — a dish for true gourmets who appreciate the noble taste of meat.",
+      "es": "Refinadas costillas de cordero joven marinadas en especias aromáticas y asadas a la brasa hasta dorarse. La carne queda tierna, jugosa y aromática, con una sutil nota ahumada. Se sirven calientes con salsa y hierbas: un plato para verdaderos gourmets que aprecian el noble sabor de la carne.",
       "ua": "Вишукані реберця молодої баранини, замариновані у пряних спеціях і запечені на вугіллі до золотистої скоринки. М’ясо виходить ніжним, соковитим і ароматним, із тонким димним присмаком. Подається гарячим із соусом і зеленню — страва для справжніх гурманів, що цінують благородний смак м’яса."
     },
     "price": {
@@ -1108,10 +1186,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lamb ribs",
+      "es": "Costillas de cordero",
       "ua": "Баранячі реберця"
     },
     "description": {
       "en": "Juicy young lamb ribs marinated in spices and roasted to a golden-brown crust. Fragrant, tender and full of flavor — a dish for true gourmets.",
+      "es": "Jugosas costillas de cordero joven marinadas en especias y asadas hasta lograr una costra dorada. Aromáticas, tiernas y llenas de sabor: un plato para verdaderos gourmets.",
       "ua": "Соковиті реберця молодої баранини, мариновані у спеціях та запечені до рум’яної скоринки. Ароматні, м’які та насичені смаком — страва для справжніх гурманів."
     },
     "price": {
@@ -1129,10 +1209,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lamb lula kebab",
+      "es": "Lula kebab de cordero",
       "ua": "Люля-кебаб з баранини"
     },
     "description": {
       "en": "A juicy Caucasian dish of choice lamb with fragrant spices and fresh herbs. Shaped on a skewer and grilled over charcoal to a golden-brown crust, the lula has a rich smoky aroma and a tender texture. Served hot with sauce and fresh vegetables — a dish with bold character and the true taste of the East.",
+      "es": "Un jugoso plato caucásico de cordero selecto con especias aromáticas y hierbas frescas. Moldeada en una brocheta y asada a la brasa hasta lograr una costra dorada, la lula tiene un intenso aroma ahumado y una textura tierna. Se sirve caliente con salsa y verduras frescas: un plato con carácter y el auténtico sabor de Oriente.",
       "ua": "Соковита страва кавказької кухні, приготована з добірного м’яса баранини з додаванням ароматних спецій і свіжої зелені. Сформований на шампурі та обсмажений на вугіллі до рум’яної скоринки, люля має насичений аромат диму й ніжну текстуру. Подається гарячим із соусом і свіжими овочами — страва з яскравим характером і справжнім смаком Сходу."
     },
     "price": {
@@ -1153,10 +1235,12 @@
     },
     "name": {
       "en": "Veal steak",
+      "es": "Filete de ternera",
       "ua": "Стейк з телятини"
     },
     "description": {
       "en": "Juicy young veal grilled to perfect doneness. It has a tender texture, the natural sweetness of the meat and a refined smoky aroma. Served hot with sauce and herbs — a dish that combines strength, flavor and noble simplicity.",
+      "es": "Jugosa ternera joven asada a la parrilla al punto perfecto. Tiene una textura tierna, el dulzor natural de la carne y un refinado aroma ahumado. Se sirve caliente con salsa y hierbas: un plato que combina fuerza, sabor y noble sencillez.",
       "ua": "Соковите м’ясо молодої телятини, обсмажене на грилі до ідеального ступеня прожарювання. Має ніжну текстуру, природну солодкість м’яса та вишуканий аромат диму. Подається гарячим із соусом і зеленню — страва, що поєднує силу, смак і благородну простоту."
     },
     "price": {
@@ -1180,10 +1264,12 @@
     "image": null,
     "name": {
       "en": "Veal shashlik",
+      "es": "Shashlik de ternera",
       "ua": "Шашлик з телятини"
     },
     "description": {
       "en": "Tender young veal marinated in spices and roasted over charcoal to a golden crust. It has a juicy texture, a natural meaty aroma and a light smoky taste. Served hot with sauce, lavash and herbs — a grill classic for true meat lovers.",
+      "es": "Tierna ternera joven marinada en especias y asada a la brasa hasta dorarse. Tiene una textura jugosa, un aroma natural a carne y un ligero sabor ahumado. Se sirve caliente con salsa, lavash y hierbas: un clásico de la parrilla para verdaderos amantes de la carne.",
       "ua": "Ніжне м’ясо молодої телятини, замариноване у спеціях та запечене на вугіллі до золотистої скоринки. Має соковиту текстуру, природний м’ясний аромат і легкий присмак диму. Подається гарячим із соусом, лавашем і зеленню — класика мангалу для справжніх поціновувачів м’яса."
     },
     "price": {
@@ -1204,10 +1290,12 @@
     },
     "name": {
       "en": "Veal lula kebab",
+      "es": "Lula kebab de ternera",
       "ua": "Люля-кебаб Телятина"
     },
     "description": {
       "en": "A classic oriental dish of choice veal seasoned with spices, onion and herbs. Grilled over charcoal to a golden-brown crust, it has a juicy texture and a rich smoky aroma. Served hot with lavash, sauce and herbs — a dish that combines simplicity, tenderness and the true taste of the grill.",
+      "es": "Un plato oriental clásico de ternera selecta sazonada con especias, cebolla y hierbas. Asado a la brasa hasta lograr una costra dorada, tiene una textura jugosa y un intenso aroma ahumado. Se sirve caliente con lavash, salsa y hierbas: un plato que combina sencillez, ternura y el auténtico sabor de la parrilla.",
       "ua": "Класична східна страва з добірної телятини, приправленої спеціями, цибулею та зеленню. Обсмажений на вугіллі до рум’яної скоринки, він має соковиту текстуру й насичений аромат диму. Подається гарячим із лавашем, соусом і зеленню — страва, що поєднує простоту, ніжність і справжній смак мангалу."
     },
     "price": {
@@ -1234,10 +1322,12 @@
     },
     "name": {
       "en": "Veal lula kebab with cheese",
+      "es": "Lula kebab de ternera con queso",
       "ua": "Люля-кебаб Телятина з сиром"
     },
     "description": {
       "en": "Juicy minced choice veal with soft cheese for a mild creamy note. Grilled over charcoal to an appetizing crust, it combines a rich meaty taste with delicate cheesy tenderness. Served hot with lavash, sauce and fresh herbs — a dish that melts in your mouth.",
+      "es": "Jugosa ternera selecta picada con queso tierno para una suave nota cremosa. Asado a la brasa hasta lograr una costra apetitosa, combina un intenso sabor a carne con la delicada ternura del queso. Se sirve caliente con lavash, salsa y hierbas frescas: un plato que se deshace en la boca.",
       "ua": "Соковитий фарш із добірної телятини з додаванням ніжного сиру, що надає страві м’якої вершкової нотки. Обсмажений на вугіллі до апетитної скоринки, він поєднує насичений м’ясний смак і делікатну сирну ніжність. Подається гарячим із лавашем, соусом і свіжою зеленню — страва, що тане в роті."
     },
     "price": {
@@ -1264,10 +1354,12 @@
     },
     "name": {
       "en": "Lula kebab 50/50 (veal and chicken)",
+      "es": "Lula kebab 50/50 (ternera y pollo)",
       "ua": "Люля-кебаб 50/50 (телятина та курка)"
     },
     "description": {
       "en": "An original combination of two kinds of meat: tender chicken and juicy veal. Both are minced, marinated in spices and grilled over charcoal to an appetizing crust. The dish has a balanced taste — the softness of the chicken complements the richness of the veal. Served hot with lavash and sauce — an ideal choice for those who love variety.",
+      "es": "Una combinación original de dos tipos de carne: tierno pollo y jugosa ternera. Ambas se pican, se marinan en especias y se asan a la brasa hasta lograr una costra apetitosa. El plato tiene un sabor equilibrado: la suavidad del pollo complementa la intensidad de la ternera. Se sirve caliente con lavash y salsa: una elección ideal para quienes aman la variedad.",
       "ua": "Оригінальне поєднання двох видів м’яса: ніжної курки та соковитої телятини. Обидва фарші замариновані у спеціях і обсмажені на вугіллі до апетитної скоринки. Страва має збалансований смак — м’якість курки доповнює насиченість телятини. Подається гарячою з лавашем і соусом — ідеальний вибір для тих, хто любить різноманіття"
     },
     "price": {
@@ -1294,10 +1386,12 @@
     },
     "name": {
       "en": "Charcoal-grilled meat platter",
+      "es": "Parrillada de carnes a la brasa",
       "ua": "М’ясне асорті на мангалі"
     },
     "description": {
       "en": "A lavish sharing dish with the best meat from the fire: juicy pork neck, fragrant ribs, tender veal shashlik, chicken fillet and golden wings. Each piece has its own character — from spicy to delicate, from smoky to creamy. Served hot with sauces, lavash and herbs — a true feast for meat lovers.",
+      "es": "Un generoso plato para compartir con lo mejor de la carne al fuego: jugoso cuello de cerdo, aromáticas costillas, tierno shashlik de ternera, filete de pollo y alitas doradas. Cada pieza tiene su propio carácter, de picante a delicado, de ahumado a cremoso. Se sirve caliente con salsas, lavash y hierbas: un auténtico festín para los amantes de la carne.",
       "ua": "Розкішна страва для компанії, що поєднує найкраще м’ясо з вогню: соковитий свинячий ошийок, ароматні ребра, ніжний шашлик із телятини, куряче філе та рум’яні крильця. Кожен шматочок має свій характер — від пряного до делікатного, від димного до вершкового. Подається гарячим із соусами, лавашем і зеленню — справжнє свято для поціновувачів м’яса."
     },
     "price": {
@@ -1324,10 +1418,12 @@
     },
     "name": {
       "en": "Assorted lula kebab",
+      "es": "Surtido de lula kebab",
       "ua": "Люля кебаб асорті"
     },
     "description": {
       "en": "An appetizing mix of the best flavors: veal, pork, chicken, veal with cheese and chicken with cheese. Each kind of meat is marinated in spices and grilled over charcoal to a golden-brown crust. The dish offers a variety of textures and aromas — from tender chicken to juicy veal with creamy notes of cheese. Served hot with lavash, herbs and sauce — an ideal choice for a group that values variety and flavor.",
+      "es": "Una apetitosa mezcla de los mejores sabores: ternera, cerdo, pollo, ternera con queso y pollo con queso. Cada tipo de carne se marina en especias y se asa a la brasa hasta lograr una costra dorada. El plato ofrece variedad de texturas y aromas, desde el tierno pollo hasta la jugosa ternera con notas cremosas de queso. Se sirve caliente con lavash, hierbas y salsa: una elección ideal para un grupo que valora la variedad y el sabor.",
       "ua": "Апетитне поєднання найкращих смаків: телятина, свинина, курка, телятина з сиром і курка з сиром. Кожен вид м’яса замаринований у спеціях і обсмажений на вугіллі до рум’яної скоринки. Страва має різноманітні текстури й аромати — від ніжної курки до соковитої телятини з вершковими нотками сиру. Подається гарячою з лавашем, зеленню та соусом — ідеальний вибір для компанії, що цінує різноманіття та смак."
     },
     "price": {
@@ -1355,10 +1451,12 @@
     },
     "name": {
       "en": "Dor Blue",
+      "es": "Dor Blue",
       "ua": "Дорблю"
     },
     "description": {
       "en": "A delicate cream sauce with the piquant taste of noble blue mold. Made from Dorblu blue cheese and cream, with white wine and spices. Goes perfectly with meat, steaks, pasta, potatoes or vegetables, giving dishes a refined creamy, slightly salty taste.",
+      "es": "Una delicada salsa de nata con el sabor picante del noble moho azul. Elaborada con queso azul Dorblu y nata, con vino blanco y especias. Combina perfectamente con carne, filetes, pasta, patatas o verduras, y da a los platos un refinado sabor cremoso y ligeramente salado.",
       "ua": "Ніжний вершковий соус із пікантним смаком благородної плісняви. Готується з блакитного сиру Dorblu, вершків, з додаванням білого вина та спецій. Ідеально поєднується з м’ясом, стейками, пастою, картоплею чи овочами, надаючи стравам витонченого вершково-солонуватого смаку."
     },
     "price": {
@@ -1382,10 +1480,12 @@
     "image": null,
     "name": {
       "en": "Bazhe (walnut and garlic)",
+      "es": "Bazhe (nuez y ajo)",
       "ua": "Баже (горіхово-часниковий)"
     },
     "description": {
       "en": "A traditional Georgian sauce of ground walnuts, garlic and spices. Delicate, fragrant and rich, it complements meat, poultry and vegetables perfectly.",
+      "es": "Una salsa tradicional georgiana de nueces molidas, ajo y especias. Delicada, aromática y rica, complementa a la perfección carnes, aves y verduras.",
       "ua": "Традиційний грузинський соус з мелених волоських горіхів, часнику та спецій. Ніжний, ароматний і насичений, ідеально доповнює м’ясо, птицю та овочі."
     },
     "price": {
@@ -1412,10 +1512,12 @@
     },
     "name": {
       "en": "Guacamole",
+      "es": "Guacamole",
       "ua": "Гуакамоле"
     },
     "description": {
       "en": "A traditional Mexican sauce of soft ripe avocado and cream cheese with lime juice, garlic, cilantro and spices. It has a delicate creamy consistency, a fresh aroma and a light piquancy. Ideal with meat, fish, toast or as a dip on its own.",
+      "es": "Una salsa tradicional mexicana de aguacate maduro y suave con queso crema, zumo de lima, ajo, cilantro y especias. Tiene una delicada consistencia cremosa, un aroma fresco y un ligero toque picante. Ideal con carne, pescado, tostadas o para mojar.",
       "ua": "Традиційний мексиканський соус із м’якого стиглого авокадо, вершкового крем-сиру з додаванням лаймового соку, часнику, кінзи та спецій. Має ніжну кремову консистенцію, свіжий аромат і легку пікантність. Ідеально підходить до м’яса, риби, тостів або як самостійна закуска."
     },
     "price": {
@@ -1442,10 +1544,12 @@
     },
     "name": {
       "en": "Narsharab (pomegranate)",
+      "es": "Narsharab (granada)",
       "ua": "Наршараб"
     },
     "description": {
       "en": "A thick, fragrant pomegranate sauce made by reducing fresh pomegranate juice to a concentrated, sweet-and-sour consistency. It has a rich dark burgundy color and a bright taste with a light tang and fruity notes. Goes beautifully with meat, poultry, fish, cheeses and vegetables, adding a refined oriental aroma.",
+      "es": "Una salsa de granada espesa y aromática, elaborada reduciendo zumo fresco de granada hasta lograr una consistencia concentrada y agridulce. Tiene un intenso color burdeos oscuro y un sabor vivo con un ligero toque ácido y notas frutales. Combina de maravilla con carnes, aves, pescados, quesos y verduras, y aporta un refinado aroma oriental.",
       "ua": "Густий, ароматний гранатовий соус. Його готують шляхом уварювання свіжого гранатового соку до концентрованої, кисло-солодкої консистенції. Має насичений темно-бордовий колір, яскравий смак із легкою кислинкою та фруктовими нотками. Чудово поєднується з м’ясом, птицею, рибою, сирами та овочами, додаючи стравам вишуканого східного аромату"
     },
     "price": {
@@ -1472,10 +1576,12 @@
     },
     "name": {
       "en": "Honey mustard",
+      "es": "Miel y mostaza",
       "ua": "Медово-гірчичний"
     },
     "description": {
       "en": "A delicate yet piquant sauce that combines the sweetness of honey with the heat of mustard.\nIt has a pleasant aroma, a golden color and a balanced taste — sweet, spicy and slightly tangy at once.\nIdeal with meat, chicken, cheeses, salads or as a marinade for roasting.",
+      "es": "Una salsa delicada pero picante que combina el dulzor de la miel con el picor de la mostaza.\nTiene un aroma agradable, un color dorado y un sabor equilibrado: dulce, picante y ligeramente ácido a la vez.\nIdeal con carne, pollo, quesos, ensaladas o como marinada para asar.",
       "ua": "Ніжний і водночас пікантний соус, у якому поєднуються солодкість меду та гострота гірчиці.\nМає приємний аромат, золотистий колір і збалансований смак — одночасно солодкий, гострий і з легкою кислинкою.\nІдеально підходить до м’яса, курки, сирів, салатів або як маринад для запікання."
     },
     "price": {
@@ -1502,10 +1608,12 @@
     },
     "name": {
       "en": "Blueberry",
+      "es": "Arándanos",
       "ua": "Чорничний"
     },
     "description": {
       "en": "A fragrant fruit sauce of blueberries with sugar, dry red wine, a cinnamon stick and chili pepper. It has a rich dark purple color, a delicate texture and a pleasant sweet-and-sour taste with a light berry freshness. Goes well with meat, duck, cheese or steaks as well as with crêpes, desserts and ice cream, adding refinement and the bright aroma of summer.",
+      "es": "Una aromática salsa de arándanos con azúcar, vino tinto seco, una rama de canela y guindilla. Tiene un intenso color morado oscuro, una textura delicada y un agradable sabor agridulce con una ligera frescura de bayas. Combina bien con carne, pato, queso o filetes, así como con crepes, postres y helado, y aporta refinamiento y el vivo aroma del verano.",
       "ua": "Ароматний фруктовий соус із чорниці, з додаванням цукру, сухого червоного вина, палички кориці та перцю чилі. Має насичений темно-фіолетовий колір, ніжну текстуру та приємний солодко-кислий смак із легкою ягідною свіжістю. Чудово поєднується як із м’ясом, качкою, сиром чи стейками, так і з млинцями, десертами та морозивом, додаючи стравам витонченості й яскравого аромату літа."
     },
     "price": {
@@ -1532,10 +1640,12 @@
     },
     "name": {
       "en": "Satsebeli",
+      "es": "Satsebeli",
       "ua": "Сацебелі"
     },
     "description": {
       "en": "A traditional Georgian sauce with a rich aroma and a spicy taste. It is made from ripe tomatoes, garlic, cilantro, red pepper and spices. Satsebeli is served with meat, fish or vegetables — it adds piquancy and freshness and brings out their flavor.",
+      "es": "Una salsa tradicional georgiana de aroma intenso y sabor picante. Se elabora con tomates maduros, ajo, cilantro, pimiento rojo y especias. La satsebeli se sirve con carne, pescado o verduras: aporta picante y frescura y realza su sabor.",
       "ua": "Це традиційний грузинський соус із насиченим ароматом та пряним смаком. Його готують із стиглих помідорів, часнику, кінзи, червоного перцю та спецій. Сацебелі подають до м’яса, риби або овочів — він додає стравам пікантності та свіжості, підкреслюючи їхній смак."
     },
     "price": {
@@ -1562,10 +1672,12 @@
     },
     "name": {
       "en": "Creamy spinach",
+      "es": "Espinacas a la crema",
       "ua": "Вершково-шпинатний"
     },
     "description": {
       "en": "A delicate sauce of stewed spinach on a base of cream and garlic. It has a pleasant green hue, a creamy texture and a harmonious blend of mild creamy taste and the light freshness of spinach.\nGoes well with pasta, chicken, fish, potatoes or vegetables, adding a refined aroma and richness.",
+      "es": "Una delicada salsa de espinacas guisadas con base de nata y ajo. Tiene un agradable tono verde, una textura cremosa y una armoniosa mezcla de suave sabor cremoso y la ligera frescura de las espinacas.\nCombina bien con pasta, pollo, pescado, patatas o verduras, y aporta un aroma refinado y riqueza.",
       "ua": "Ніжний соус із тушкованого шпинату, приготований на основі вершків та часнику. Має приємний зелений відтінок, кремову текстуру та гармонійне поєднання м’якого вершкового смаку з легкою свіжістю шпинату.\nЧудово пасує до пасти, курки, риби, картоплі чи овочів, надаючи стравам витонченого аромату й насиченості."
     },
     "price": {
@@ -1592,10 +1704,12 @@
     },
     "name": {
       "en": "Cream",
+      "es": "Nata",
       "ua": "Вершковий"
     },
     "description": {
       "en": "A delicate, fragrant cream-based sauce with white wine and garlic. It has a soft creamy consistency, a pleasant creamy taste and a delicate aroma. Ideal with pasta, meat, fish, vegetables or potatoes, adding tenderness and richness.",
+      "es": "Una salsa delicada y aromática a base de nata con vino blanco y ajo. Tiene una consistencia suave y cremosa, un agradable sabor a nata y un aroma delicado. Ideal con pasta, carne, pescado, verduras o patatas, aporta ternura y riqueza.",
       "ua": "Ніжний і ароматний соус на основі вершків, з додаванням білого вина та часнику. Має м’яку кремову консистенцію, приємний вершковий смак і делікатний аромат. Ідеально поєднується з пастою, м’ясом, рибою, овочами або картоплею, додаючи стравам ніжності та насиченості"
     },
     "price": {
@@ -1622,10 +1736,12 @@
     },
     "name": {
       "en": "Cranberry",
+      "es": "Arándano rojo",
       "ua": "Журавлинний"
     },
     "description": {
       "en": "A fragrant sauce of fresh cranberries with sugar.\nIt has a bright ruby color, a pleasant sweet-and-sour taste and a light fruity aroma.\nIdeal with meat, especially turkey, duck or pork, as well as with cheese and desserts, adding a festive taste and refinement.",
+      "es": "Una aromática salsa de arándanos rojos frescos con azúcar.\nTiene un vivo color rubí, un agradable sabor agridulce y un ligero aroma frutal.\nIdeal con carne, sobre todo pavo, pato o cerdo, así como con queso y postres, aporta un sabor festivo y refinamiento.",
       "ua": "Ароматний соус із свіжої журавлини, з додаванням цукру.\nМає яскравий рубіновий колір, приємний кисло-солодкий смак і легкий фруктовий аромат.\nІдеально поєднується з м’ясом, особливо індичкою, качкою чи свининою, а також із сиром і десертами, надаючи стравам святкового смаку та витонченості."
     },
     "price": {
@@ -1652,10 +1768,12 @@
     },
     "name": {
       "en": "Adjika",
+      "es": "Adjika",
       "ua": "Аджика"
     },
     "description": {
       "en": "A traditional spicy Caucasian paste-sauce made from chili peppers, tomatoes, sweet peppers, garlic, salt, herbs and spices. It has a bright red color, a rich aroma and a hot, salty taste with distinct spice notes. Ideal with meat, fish, vegetables, bread and as a seasoning for soups, adding heat and the aroma of the Caucasus.",
+      "es": "Una tradicional pasta-salsa picante caucásica elaborada con guindillas, tomates, pimientos dulces, ajo, sal, hierbas y especias. Tiene un vivo color rojo, un aroma intenso y un sabor picante y salado con marcadas notas especiadas. Ideal con carne, pescado, verduras, pan y como condimento para sopas, aporta picante y el aroma del Cáucaso.",
       "ua": "Традиційна кавказька гостра паста-соус, приготована з перцю чилі, помідорів, солодкого перцю, часнику, солі, зелені та прянощів. Має яскраво-червоний колір, насичений аромат і пекучо-солоний смак із виразними нотами спецій. Ідеально підходить до м’яса, риби, овочів, хліба та як приправа до перших страв, надаючи їм гостроти й аромату Кавказу."
     },
     "price": {
@@ -1682,10 +1800,12 @@
     },
     "name": {
       "en": "Cheese and garlic",
+      "es": "Queso y ajo",
       "ua": "Сирно-часниковий"
     },
     "description": {
       "en": "A fragrant sauce of sulguni cheese, sour cream, matsoni and fresh garlic.\nIt has a thick creamy consistency, a rich cheesy taste and a pleasant garlicky kick.\nGoes well with meat, chicken, vegetables, potatoes, pasta or toast, adding tenderness and a distinct aroma.",
+      "es": "Una aromática salsa de queso suluguni, crema agria, matsoni y ajo fresco.\nTiene una consistencia espesa y cremosa, un intenso sabor a queso y un agradable toque de ajo.\nCombina bien con carne, pollo, verduras, patatas, pasta o tostadas, y aporta ternura y un aroma marcado.",
       "ua": "Ароматний соус із сиру сулугуні, сметани, мацоні та свіжого часнику.\nМає густу кремову консистенцію, насичений сирний смак і приємну часникову гостроту.\nЧудово поєднується з м’ясом, куркою, овочами, картоплею, пастою або тостами, додаючи стравам ніжності та виразного аромату."
     },
     "price": {
@@ -1712,10 +1832,12 @@
     },
     "name": {
       "en": "Tkemali",
+      "es": "Tkemali",
       "ua": "Ткемалі"
     },
     "description": {
       "en": "A traditional Georgian sauce of sour plums (tkemali), garlic, herbs, hot pepper and aromatic herbs, including cilantro, dill and mint.\nIt has a rich sour-and-spicy taste and a bright aroma; its color ranges from green to burgundy depending on the plum variety.\nIdeal with meat, shashlik, poultry, potatoes or bread, adding a distinct oriental piquancy.",
+      "es": "Una salsa tradicional georgiana de ciruelas ácidas (tkemali), ajo, hierbas, guindilla y hierbas aromáticas como cilantro, eneldo y menta.\nTiene un intenso sabor ácido y picante y un aroma vivo; su color va del verde al burdeos según la variedad de ciruela.\nIdeal con carne, shashlik, aves, patatas o pan, aporta un marcado toque picante oriental.",
       "ua": "Традиційний грузинський соус із кислих слив (ткемалі), часнику, зелені, гострого перцю та пряних трав, зокрема кінзи, кропу й м’яти.\nМає насичений кисло-гострий смак і яскравий аромат, колір варіюється від зеленого до бордового залежно від сорту слив.\nІдеально підходить до м’яса, шашлику, птиці, картоплі чи хліба, додаючи стравам виразної східної пікантності."
     },
     "price": {
@@ -1742,10 +1864,12 @@
     },
     "name": {
       "en": "Tomato with herbs",
+      "es": "Tomate con hierbas",
       "ua": "Томатний з зеленню"
     },
     "description": {
       "en": "A classic sauce of ripe tomatoes with garlic, onion and fresh herbs. It has a rich red color, a pleasant herbal aroma and a balanced sweet-and-sour taste. Goes well with meat, fish and vegetables.",
+      "es": "Una salsa clásica de tomates maduros con ajo, cebolla y hierbas frescas. Tiene un intenso color rojo, un agradable aroma a hierbas y un sabor agridulce equilibrado. Combina bien con carne, pescado y verduras.",
       "ua": "Класичний соус на основі стиглих помідорів, із додаванням часнику, цибулі та свіжої зелені. Має насичений червоний колір, приємний аромат трав і збалансований кисло-солодкий смак. Чудово підходить до м’яса, риби, овочів."
     },
     "price": {
@@ -1772,10 +1896,12 @@
     },
     "name": {
       "en": "White garlic",
+      "es": "Ajo blanca",
       "ua": "Білий часниковий"
     },
     "description": {
       "en": "A delicate sauce of sour cream, mayonnaise and matsoni with fresh garlic, lemon juice and salt. It has a light color, a thick consistency, a pleasant aroma and a balanced taste — fresh, creamy and piquant at once. Ideal with meat, poultry, potatoes, vegetables, pizza or seafood, bringing out the flavor of dishes with a light kick.",
+      "es": "Una delicada salsa de crema agria, mayonesa y matsoni con ajo fresco, zumo de limón y sal. Tiene un color claro, una consistencia espesa, un aroma agradable y un sabor equilibrado: fresco, cremoso y picante a la vez. Ideal con carne, aves, patatas, verduras, pizza o marisco, realza el sabor de los platos con un ligero toque.",
       "ua": "Ніжний соус на основі сметани, майонезу та мацоні з додаванням свіжого часнику, лимонного соку, солі. Має світлий колір, густу консистенцію, приємний аромат і збалансований смак — одночасно свіжий, вершковий і пікантний. Ідеально підходить до м’яса, птиці, картоплі, овочів, піци чи морепродуктів, підкреслюючи смак страв і додаючи легку гостроту."
     },
     "price": {

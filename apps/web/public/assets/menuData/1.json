@@ -4,10 +4,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ukrainian-style pickles",
+      "es": "Encurtidos a la ucraniana",
       "ua": "Соління по-українськи"
     },
     "description": {
       "en": "A traditional Ukrainian dish of assorted vegetables, salted or pickled the natural way: cucumbers, tomatoes and cabbage. They have a bold sour-and-salty taste and keep their crunch and herbal aroma. Pickles like these are served as a starter with meat, potatoes or at a festive table, embodying homely warmth and authentic Ukrainian tradition.",
+      "es": "Un plato tradicional ucraniano de verduras variadas, saladas o encurtidas de forma natural: pepinos, tomates y col. Tienen un intenso sabor ácido y salado y conservan su textura crujiente y el aroma de las hierbas. Estos encurtidos se sirven como entrante con carne, patatas o en la mesa festiva, y encarnan la calidez del hogar y la auténtica tradición ucraniana.",
       "ua": "Традиційна українська страва, що поєднує різноманітні овочі, засолені або мариновані природним способом. До складу входять огірки, помідори, капуста. Вони мають виразний кисло-солоний смак, зберігають хрусткість і аромат трав. Такі соління подають як закуску до м’яса, картоплі чи святкового столу, уособлюючи домашнє тепло й автентичні українські традиції."
     },
     "price": {
@@ -29,10 +31,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Caucasian-style pickles",
+      "es": "Encurtidos a la caucásica",
       "ua": "Соління по-кавказькі"
     },
     "description": {
       "en": "A fragrant, piquant starter of vegetables, herbs and spices typical of Caucasian cuisines. The pickle mix includes tomatoes, cucumbers, cabbage, hot pepper, garlic, carrots and wild garlic. It has a bold spicy-sour taste, a rich aroma of spices and herbs, and bright colors. These pickles go perfectly with meat dishes, shashlik and lavash, adding oriental spice and freshness.",
+      "es": "Un entrante aromático y picante de verduras, hierbas y especias, típico de las cocinas del Cáucaso. La mezcla incluye tomates, pepinos, col, guindilla, ajo, zanahoria y ajo de oso. Tiene un intenso sabor picante y ácido, un rico aroma a especias y hierbas y colores vivos. Estos encurtidos combinan perfectamente con platos de carne, shashlik y lavash, y aportan especias orientales y frescura.",
       "ua": "Ароматна й пікантна закуска, приготована з овочів, зелені та прянощів, характерна для кухонь Кавказу. Для засолювання використовують помідори, огірки, капусту, гострий перець, часник, моркву і черемшу. Страві властиві виразний гостро-кислуватий смак, насичений аромат спецій і зелені, а також яскраві кольори. Такі соління чудово поєднуються з м’ясними стравами, шашликом, лавашем, додаючи їм східної пряності й свіжості."
     },
     "price": {
@@ -57,10 +61,12 @@
     },
     "name": {
       "en": "Assorted vegetables with herbs",
+      "es": "Surtido de verduras con hierbas",
       "ua": "Овочеве асорті із зеленню"
     },
     "description": {
       "en": "A fresh, colorful plate of juicy seasonal vegetables: tomatoes, cucumbers, sweet and hot peppers, sweet onion and radishes. It comes with a generous mix of herbs — cilantro, dill, green onion and parsley. A light, fragrant and healthy starter that goes with any dish.",
+      "es": "Un plato fresco y colorido de jugosas verduras de temporada: tomates, pepinos, pimientos dulces y picantes, cebolla dulce y rábanos. Se acompaña de una generosa mezcla de hierbas: cilantro, eneldo, cebolleta y perejil. Un entrante ligero, aromático y saludable que va bien con cualquier plato.",
       "ua": "Свіжа та яскрава тарілка з соковитих сезонних овочів: помідорів, огірків, солодкого та гострого перцю, солодкої цибулі та редису. Асорті доповнене щедрим міксом зелені — кінзою, кропом, зеленою цибулею та петрушкою. Легка, ароматна й корисна закуска, що ідеально підходить до будь-якої страви."
     },
     "price": {
@@ -95,10 +101,12 @@
     },
     "name": {
       "en": "Vodka snack platter",
+      "es": "Tabla de aperitivos para el vodka",
       "ua": "Смаколики під горілку"
     },
     "description": {
       "en": "A traditional Ukrainian assorted platter made for hearty get-togethers. It includes herring with onion on crispy rye toast, tender beef tongue, homemade salo, pickled cucumbers, chili pepper, garlic and green onion, plus mustard and horseradish for a kick.\nBold in character, it combines salty, piquant and spicy notes — everything you need to go with vodka.",
+      "es": "Una tabla surtida tradicional ucraniana pensada para reuniones abundantes. Incluye arenque con cebolla sobre tostadas crujientes de pan de centeno, tierna lengua de ternera, salo casero, pepinillos encurtidos, guindilla, ajo y cebolleta, además de mostaza y rábano picante para darle un toque.\nDe carácter intenso, combina notas saladas, picantes y especiadas: todo lo necesario para acompañar el vodka.",
       "ua": "Традиційна українська закуска-асорті, створена спеціально для душевних застіль. У наборі: оселедець із цибулею на хрустких тостах із житнього хліба, ніжний яловичий язик, домашнє сало, солоні огірки, перець чилі, часник, зелена цибуля, а також гірчиця й хрін для гостроти.\nСтрава має виразний характер, поєднує солоні, пікантні та пряні нотки — усе, що потрібно для ідеальної компанії до горілки."
     },
     "price": {
@@ -125,10 +133,12 @@
     },
     "name": {
       "en": "Lightly salted Norwegian herring with potatoes and onion",
+      "es": "Arenque noruego ligeramente salado con patatas y cebolla",
       "ua": "Оселедець слабо солоний норвезький з картоплею та цибулею"
     },
     "description": {
       "en": "A delicacy of herring fillet lightly salted in the Scandinavian tradition. It has a tender, buttery texture, a moderately salty taste with a hint of sweetness and a clean sea aroma. Thanks to the high-quality fish and mild cure, this herring is perfect with potatoes, onion, egg, rye bread or a cream sauce, adding refinement and northern freshness.",
+      "es": "Una delicia de filete de arenque ligeramente salado según la tradición escandinava. Tiene una textura tierna y mantecosa, un sabor moderadamente salado con un toque dulce y un limpio aroma a mar. Gracias a la calidad del pescado y a su suave curado, este arenque es perfecto con patatas, cebolla, huevo, pan de centeno o salsa de nata, y aporta refinamiento y frescura nórdica.",
       "ua": "Делікатесна рибна страва з філе оселедця, яке проходить легке просолювання за скандинавською традицією. Має ніжну, маслянисту текстуру, помірно солоний смак із легкою солодкуватістю та чистим морським ароматом. Завдяки високій якості риби та м’якому засолу, цей оселедець ідеально смакує з картоплею, цибулею, яйцем, житнім хлібом чи вершковим соусом, додаючи стравам витонченості й північної свіжості."
     },
     "price": {
@@ -152,10 +162,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Stuffed pike-perch",
+      "es": "Lucioperca rellena",
       "ua": "Фарширований Судак"
     },
     "description": {
       "en": "Tender minced fish with spices and herbs, baked inside a whole pike-perch until golden and juicy. A classic dish with a delicate taste and elegant presentation.",
+      "es": "Tierno picadillo de pescado con especias y hierbas, horneado dentro de una lucioperca entera hasta quedar dorado y jugoso. Un plato clásico de sabor delicado y presentación elegante.",
       "ua": "Ніжний рибний фарш зі спеціями та зеленню, запечений у цілій тушці судака до золотистої соковитості. Класична страва з делікатним смаком і витонченою подачею."
     },
     "price": {
@@ -179,10 +191,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Stuffed pike",
+      "es": "Lucio relleno",
       "ua": "Фарширована Щука"
     },
     "description": {
       "en": "A classic dish of tender minced fish with spices and herbs, baked until golden and juicy. Refined taste, delicate texture and traditional presentation. An ideal choice for lovers of fish.",
+      "es": "Un plato clásico de tierno picadillo de pescado con especias y hierbas, horneado hasta quedar dorado y jugoso. Sabor refinado, textura delicada y presentación tradicional. Una elección ideal para los amantes del pescado.",
       "ua": "Класична страва з ніжного рибного фаршу, приготованого зі спецій та зелені, запечена до золотистої соковитості. Вишуканий смак, делікатна текстура та традиційна подача. Ідеальний вибір для поціновувачів рибної кухні."
     },
     "price": {
@@ -206,10 +220,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Chicken liver pâté with onion marmalade and rye toast",
+      "es": "Paté de hígado de pollo con mermelada de cebolla y tostadas de centeno",
       "ua": "Паштет із курячої печінки з цибулевим мармеладом та тостами з житнього хліба"
     },
     "description": {
       "en": "Smooth, velvety chicken liver pâté with light creamy notes, served with sweet onion marmalade. The deep flavor of the liver and the caramelized onion strike an elegant balance. Served with crispy rye toast that brings out the aroma and adds texture. An elegant, rich and well-balanced starter.",
+      "es": "Paté de hígado de pollo suave y aterciopelado con ligeras notas cremosas, servido con mermelada dulce de cebolla. El sabor profundo del hígado y la cebolla caramelizada logran un equilibrio elegante. Se sirve con tostadas crujientes de centeno que realzan el aroma y aportan textura. Un entrante elegante, rico y bien equilibrado.",
       "ua": "Ніжний, оксамитовий паштет із курячої печінки з легкими вершковими нотками, який подається разом із солодкуватим цибулевим мармеладом. Поєднання глибокого смаку печінки та карамелізованої цибулі створює вишуканий баланс. Подається з хрусткими тостами з житнього хліба, що підкреслюють аромат і додають текстури. Елегантна, насичена й дуже гармонійна закуска."
     },
     "price": {
@@ -236,10 +252,12 @@
     },
     "name": {
       "en": "Cheese plate",
+      "es": "Plato de quesos",
       "ua": "Сирна нарізка"
     },
     "description": {
       "en": "An appetizing selection of popular cheeses: fresh sulguni, aromatic smoked sulguni, soft brynza and creamy feta. The different textures and flavors blend harmoniously — from milky tenderness to light saltiness and a smoky aroma. A perfect snack with wine, salads or at a festive table.",
+      "es": "Una apetitosa selección de quesos populares: suluguni fresco, aromático suluguni ahumado, bryndza suave y feta cremoso. Las distintas texturas y sabores se combinan en armonía, desde la ternura láctea hasta un ligero punto salado y un aroma ahumado. Un aperitivo perfecto con vino, ensaladas o en la mesa festiva.",
       "ua": "Апетитне асорті з популярних сирів: свіжий сулугуні, ароматний копчений сулугуні, ніжна бринза та кремова фета. Різні текстури й смаки створюють гармонійне поєднання — від молочної ніжності до легкої солонуватості та димного аромату. Ідеальна закуска до вина, салатів або святкового столу"
     },
     "price": {
@@ -263,10 +281,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Cheese board",
+      "es": "Tabla de quesos",
       "ua": "Сирна дошка"
     },
     "description": {
       "en": "A refined selection of premium cheeses: piquant Dor Blue, aged Parmesan and soft Camembert. Served with honey, walnuts and juicy grapes, it strikes the perfect balance of sweet, salty and creamy-spicy notes. Elegant presentation and harmonious flavors make the cheese board an ideal choice for wine and unhurried conversation.",
+      "es": "Una refinada selección de quesos premium: picante Dor Blue, parmesano curado y suave camembert. Se sirve con miel, nueces y uvas jugosas, y logra el equilibrio perfecto entre notas dulces, saladas y cremoso-picantes. Su elegante presentación y sus sabores armoniosos hacen de la tabla de quesos la elección ideal para acompañar el vino y una conversación sin prisas.",
       "ua": "Вишукане асорті з преміальних сирів: пікантний дорблю, витриманий пармезан і ніжний камамбер. Доповнена медом, волоськими горіхами та соковитим виноградом, ця страва створює ідеальний баланс солодких, солоних і вершково-пряних нот. Елегантна подача та гармонія смаків роблять сирну дошку ідеальним вибором для вина та неспішних розмов."
     },
     "price": {
@@ -293,10 +313,12 @@
     },
     "name": {
       "en": "Cold cuts plate",
+      "es": "Plato de embutidos",
       "ua": "М’ясна нарізка"
     },
     "description": {
       "en": "A rich selection of fine cold cuts: aromatic basturma, spicy sujuk, classic cervelat, juicy baked pork and tender beef tongue. The different textures and flavors combine harmoniously — from spicy heat to mild delicacy. Perfect for sharing and for a festive table.",
+      "es": "Una rica selección de embutidos selectos: aromática basturma, picante sujuk, clásico cervelat, jugoso cerdo al horno y tierna lengua de ternera. Las distintas texturas y sabores se combinan en armonía, del picante intenso a la suave delicadeza. Perfecto para compartir y para la mesa festiva.",
       "ua": "Насичене асорті з добірних м’ясних делікатесів: ароматна бастурма, пікантний суджук, класичний сервелат, соковита буженина та ніжний яловичий язик. Різні текстури й смаки створюють гармонійне поєднання — від пряної гостринки до м’якої делікатності. Ідеальна страва для компанії та святкового столу."
     },
     "price": {
@@ -320,10 +342,12 @@
     "image": null,
     "name": {
       "en": "Meat board",
+      "es": "Tabla de carnes",
       "ua": "М’ясна дошка"
     },
     "description": {
       "en": "Dry-cured duck fillet, prosciutto, basturma, green and black olives",
+      "es": "Filete de pato curado, prosciutto, basturma, aceitunas verdes y negras",
       "ua": "С/к качине філе, прошутто, бастурма, оливки та маслини"
     },
     "price": {
@@ -344,10 +368,12 @@
     },
     "name": {
       "en": "Fish plate: lightly salted Norwegian salmon, escolar, marlin and cold-smoked tuna",
+      "es": "Plato de pescados: salmón noruego ligeramente salado, escolar, marlín y atún ahumado en frío",
       "ua": "Рибна нарізка: норвезький лосось с/с, есколар, марлин та тунець х/к"
     },
     "description": {
       "en": "A refined selection of premium fish delicacies: tender lightly salted Norwegian salmon, delicate escolar, juicy marlin and aromatic cold-smoked tuna. A rich bouquet of flavors — from light saltiness to a gentle smoky note. Elegant presentation and a harmony of textures make this plate a perfect starter with white wine or for a festive table.",
+      "es": "Una refinada selección de delicias de pescado premium: tierno salmón noruego ligeramente salado, delicado escolar, jugoso marlín y aromático atún ahumado en frío. Un rico abanico de sabores, desde un ligero punto salado hasta una suave nota ahumada. Su elegante presentación y la armonía de texturas hacen de este plato un entrante perfecto con vino blanco o para la mesa festiva.",
       "ua": "Вишукане асорті з преміальних рибних делікатесів: ніжний слабосолений норвезький лосось, делікатний есколар, соковитий марлін та ароматний тунець холодного копчення. Має багатий смаковий букет — від легкої солонуватості до ніжного димного присмаку. Елегантна подача й гармонія текстур роблять цю нарізку ідеальною закускою до білого вина чи святкового столу"
     },
     "price": {
@@ -374,10 +400,12 @@
     },
     "name": {
       "en": "Crêpes with cream cheese and lightly salted Norwegian salmon",
+      "es": "Crepes con queso crema y salmón noruego ligeramente salado",
       "ua": "Млинці з крем сиром та слабо солоним норвезьким лососем"
     },
     "description": {
       "en": "Thin crêpes filled with delicate cream cheese and juicy lightly salted salmon. Olives add a light Mediterranean note that complements the fish. An elegant dish with a pleasant creamy texture and a refined sea accent — a perfect starter for a festive table or a light breakfast.",
+      "es": "Crepes finas rellenas de delicado queso crema y jugoso salmón ligeramente salado. Las aceitunas aportan una ligera nota mediterránea que complementa el pescado. Un plato elegante con una agradable textura cremosa y un refinado toque marino: un entrante perfecto para la mesa festiva o un desayuno ligero.",
       "ua": "Ніжні налистники, наповнені делікатним крем-сиром та соковитим слабосоленим лососем. Маслини додають легкої середземноморської нотки, гармонійно підкреслюючи смак риби. Страва має елегантний вигляд, приємну вершкову текстуру та вишуканий морський акцент — ідеальна закуска для святкового столу або легкого сніданку."
     },
     "price": {
@@ -401,10 +429,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lavash rolls with lightly salted Norwegian salmon",
+      "es": "Rollitos de lavash con salmón noruego ligeramente salado",
       "ua": "Роли з лаваша з слабо солоним норвезьким лососем"
     },
     "description": {
       "en": "A delicate starter of thin Armenian lavash wrapped around juicy lightly salted salmon, olives, fresh herbs and a light cream cheese spread. A balanced flavor that combines the tenderness of the fish, the softness of the lavash and the freshness of the herbs. Light, neat and elegant rolls, perfect as a cold starter.",
+      "es": "Un delicado entrante de fino lavash armenio enrollado con jugoso salmón ligeramente salado, aceitunas, hierbas frescas y una ligera crema de queso. Un sabor equilibrado que combina la ternura del pescado, la suavidad del lavash y la frescura de las hierbas. Rollitos ligeros, pulcros y elegantes, perfectos como entrante frío.",
       "ua": "Ніжна закуска, у якій тонкий вірменський лаваш загортає соковитий слабосолений лосось, маслини, свіжу зелень і легку вершкову намазку. Має збалансований смак — поєднання морської ніжності, м’якості лаваша та свіжості зелені. Легкі, акуратні та вишукані роли, ідеальні як холодна закуска."
     },
     "price": {
@@ -428,10 +458,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lavash rolls with prosciutto and sun-dried tomatoes",
+      "es": "Rollitos de lavash con prosciutto y tomates secos",
       "ua": "Роли з лаваша з прошутто та в’яленими томатами"
     },
     "description": {
       "en": "A refined cold starter of thin lavash wrapped around aromatic prosciutto, juicy sun-dried tomatoes and soft cream cheese. A harmonious balance of saltiness, creaminess and Mediterranean tang. Light, appetizing and elegant rolls — ideal for a festive table or a light snack.",
+      "es": "Un refinado entrante frío de fino lavash enrollado con aromático prosciutto, jugosos tomates secos y suave queso crema. Un equilibrio armonioso de punto salado, cremosidad y sabor mediterráneo. Rollitos ligeros, apetitosos y elegantes, ideales para la mesa festiva o un aperitivo ligero.",
       "ua": "Вишукана холодна закуска, у якій тонкий лаваш огортає поєднання ароматного прошуто, соковитих в’ялених томатів і ніжного вершкового сиру. Має гармонійний баланс солонуватості, вершковості та середземноморської кислинки. Легкі, апетитні та елегантні роли — ідеальний варіант для святкового столу чи легкого перекусу."
     },
     "price": {
@@ -458,10 +490,12 @@
     },
     "name": {
       "en": "Badrijani pkhali (eggplant rolls) with tomatoes and walnuts",
+      "es": "Badrijani pkhali (rollitos de berenjena) con tomate y nueces",
       "ua": "Пхали бадріджані з помідорами та горіхами"
     },
     "description": {
       "en": "Delicate rolls of fried eggplant filled with an aromatic walnut and garlic paste with cilantro and spices. Inside is a juicy slice of tomato that adds freshness and a light tang. A rich nutty flavor, pleasant spiciness and bright Caucasian character. An appetizing, colorful and very fragrant cold starter.",
+      "es": "Delicados rollitos de berenjena frita rellenos de una aromática pasta de nueces y ajo con cilantro y especias. Dentro llevan una jugosa rodaja de tomate que aporta frescura y un ligero toque ácido. Un intenso sabor a nuez, un agradable picante y un vivo carácter caucásico. Un entrante frío apetitoso, colorido y muy aromático.",
       "ua": "Ніжні рулетики з обсмажених баклажанів, наповнені ароматною горіхово-часниковою пастою з кінзою та спеціями. Усередині — соковитий шматочок помідора, який додає свіжості та легкої кислинки. Страва має насичений горіховий смак, приємну пряність і яскравий кавказький характер. Апетитна, яскрава та дуже ароматна холодна закуска."
     },
     "price": {
@@ -485,10 +519,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green and black olives",
+      "es": "Aceitunas verdes y negras",
       "ua": "Оливки та Маслини"
     },
     "description": {
       "en": "A classic selection with a piquant Mediterranean flavor. Goes perfectly with any dish or drink.",
+      "es": "Una selección clásica de sabor mediterráneo y picante. Combina perfectamente con cualquier plato o bebida.",
       "ua": "Добірна класична закуска з пікантним середземноморським смаком. Ідеально доповнює будь-яку страву або напій."
     },
     "price": {
@@ -512,10 +548,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Pickled mushrooms",
+      "es": "Setas encurtidas",
       "ua": "Мариновані гриби"
     },
     "description": {
       "en": "Assorted pickled slippery jacks, honey mushrooms and champignons. Fragrant, crunchy and piquant — a perfect cold starter.",
+      "es": "Surtido de boletus, armillarias y champiñones encurtidos. Aromáticos, crujientes y sabrosos: un entrante frío perfecto.",
       "ua": "Асорті з маринованих маслюків, опеньків та шампіньйонів. Ароматні, хрусткі та пікантні — ідеальна холодна закуска."
     },
     "price": {
@@ -542,10 +580,12 @@
     },
     "name": {
       "en": "Fried sulguni cheese in sesame with cranberry sauce",
+      "es": "Queso suluguni frito con sésamo y salsa de arándano rojo",
       "ua": "Сулугуні смажений в кунжуті з журавлинним соусом"
     },
     "description": {
       "en": "An elegant dish of Georgian sulguni cheese fried to a golden crust in a coating of white and black sesame. The cheese stays soft and stretchy inside, while the sesame adds a nutty aroma and crunch. Served with cranberry sauce for a pleasant sweet-and-sour freshness that makes the combination especially harmonious and festive.",
+      "es": "Un plato elegante de queso georgiano suluguni frito hasta dorarse en un rebozado de sésamo blanco y negro. El queso queda suave y elástico por dentro, mientras que el sésamo aporta aroma a nuez y textura crujiente. Se sirve con salsa de arándano rojo para un agradable frescor agridulce que hace la combinación especialmente armoniosa y festiva.",
       "ua": "Витончена страва, у якій грузинський сир сулугуні обсмажується до золотистої скоринки в паніруванні з білого та чорного кунжуту. Сир залишається ніжним і тягучим усередині, а кунжут додає йому горіхового аромату та хрусткої текстури. Подається з журавлинним соусом, що надає страві приємної кисло-солодкої свіжості й робить смак поєднання особливо гармонійним та святковим."
     },
     "price": {
@@ -572,10 +612,12 @@
     },
     "name": {
       "en": "Fried sulguni cheese in black sesame with blueberry sauce",
+      "es": "Queso suluguni frito con sésamo negro y salsa de arándanos",
       "ua": "Сулугуні смажений в чорному кунжуті з чорничним соусом"
     },
     "description": {
       "en": "A refined dish of tender Georgian sulguni cheese fried to a crispy crust in black sesame. The cheese keeps its soft, stretchy center, and the sesame gives it a nutty aroma and an elegant look. Served with blueberry sauce that adds a light tang and fruity freshness, for a harmonious mix of salty, sweet and crunchy.",
+      "es": "Un plato refinado de tierno queso georgiano suluguni frito hasta lograr una costra crujiente de sésamo negro. El queso conserva su interior suave y elástico, y el sésamo le da aroma a nuez y un aspecto elegante. Se sirve con salsa de arándanos, que aporta un ligero toque ácido y frescura frutal, en una armoniosa mezcla de salado, dulce y crujiente.",
       "ua": "Вишукана страва, у якій ніжний грузинський сир сулугуні обсмажується до хрусткої скоринки в паніруванні з чорного кунжуту. Сир зберігає м’яку, тягучу серединку, а кунжут надає йому горіхового аромату та елегантного вигляду. Подається з чорничним соусом, що додає легку кислинку й фруктову свіжість, утворюючи гармонійне поєднання солоного, солодкого та хрусткого смаків."
     },
     "price": {
@@ -602,10 +644,12 @@
     },
     "name": {
       "en": "Breaded fried sulguni cheese with cranberry sauce",
+      "es": "Queso suluguni empanado y frito con salsa de arándano rojo",
       "ua": "Сулугуні смажений у сухарях з журавлинним соусом"
     },
     "description": {
       "en": "An appetizing dish of tender sulguni cheese fried in crispy breadcrumbs to a golden crust. The cheese keeps its soft, stretchy center while the crust adds a pleasant crunch. Served with cranberry sauce that brings out the saltiness of the sulguni with sweet-and-sour notes and a bright berry aroma.",
+      "es": "Un plato apetitoso de tierno queso suluguni frito en pan rallado crujiente hasta dorarse. El queso conserva su interior suave y elástico, mientras que la costra aporta un agradable crujido. Se sirve con salsa de arándano rojo, que realza el punto salado del suluguni con notas agridulces y un vivo aroma a bayas.",
       "ua": "Апетитна страва, у якій ніжний сир сулугуні обсмажується в паніруванні з хрустких сухарів до золотистої скоринки. Під час смаження сир зберігає м’яку, тягучу серединку, а скоринка додає йому приємної хрусткості. Подається з журавлинним соусом, що підкреслює солонуватий смак сулугуні, надаючи страві кисло-солодкої ніжності та яскравого аромату ягід."
     },
     "price": {
@@ -632,10 +676,12 @@
     },
     "name": {
       "en": "Charcoal-grilled sulguni cheese",
+      "es": "Queso suluguni a la brasa",
       "ua": "Сулугуні смажений на мангалі"
     },
     "description": {
       "en": "A fragrant Georgian dish of firm sulguni cheese grilled over charcoal to a golden crust.\nAs it cooks, the cheese picks up a light smoky aroma and turns soft and stretchy inside, with a crisp surface outside.\nServed hot — delicious with grilled vegetables, fresh herbs, lavash or sauces (tkemali, narsharab, adjika).\nA simple yet incredibly tasty and filling dish that captures the spirit of a Georgian feast.",
+      "es": "Un aromático plato georgiano de queso suluguni firme asado a la brasa hasta dorarse.\nAl cocinarse, el queso adquiere un ligero aroma ahumado y queda suave y elástico por dentro, con una superficie crujiente por fuera.\nSe sirve caliente: delicioso con verduras a la parrilla, hierbas frescas, lavash o salsas (tkemali, narsharab, adjika).\nUn plato sencillo pero increíblemente sabroso y saciante que captura el espíritu de un festín georgiano.",
       "ua": "Ароматна страва грузинської кухні з твердого сиру сулугуні, обсмаженого на вугіллі до золотистої скоринки.\nПід час приготування сир набуває легкого димного аромату, стає ніжним і тягучим усередині, з хрусткою поверхнею зовні.\nПодається гарячим — чудово смакує з овочами-гриль, свіжою зеленню, лавашем чи соусами (ткемалі, наршараб, аджика).\nЦе проста, але надзвичайно смачна й ситна страва, що передає дух грузинського застілля."
     },
     "price": {
@@ -662,10 +708,12 @@
     },
     "name": {
       "en": "Battered squid rings with cheese and garlic sauce",
+      "es": "Anillas de calamar rebozadas con salsa de queso y ajo",
       "ua": "Кільця кальмара в клярі з сирно-часниковим соусом"
     },
     "description": {
       "en": "Juicy squid rings fried in golden batter to a light, crispy crust. The squid keeps its delicate texture and sea aroma, while the batter adds appetizing softness. Served with cheese and garlic sauce for a rich, piquant and creamy finish. A perfect choice for lovers of seafood and light bites.",
+      "es": "Jugosas anillas de calamar fritas en un dorado rebozado hasta lograr una costra ligera y crujiente. El calamar conserva su textura delicada y su aroma a mar, mientras que el rebozado aporta una apetitosa suavidad. Se sirve con salsa de queso y ajo para un final rico, picante y cremoso. Una elección perfecta para los amantes del marisco y los bocados ligeros.",
       "ua": "Соковита страва з ніжних кілець кальмара, обсмажених у золотистому клярі до легкої хрусткої скоринки. М’яке м’ясо кальмара зберігає делікатну текстуру та морський аромат, а кляр додає йому апетитної ніжності. Подається з сирно-часниковим соусом, що надає страві насиченого смаку, пікантності та вершкової гармонійності. Ідеальне поєднання для поціновувачів морепродуктів і легких закусок."
     },
     "price": {
@@ -692,10 +740,12 @@
     },
     "name": {
       "en": "Breaded crêpes with chicken julienne",
+      "es": "Crepes empanadas con juliana de pollo",
       "ua": "Млинці з курячим жульєном в паніровці"
     },
     "description": {
       "en": "Thin crêpes generously filled with tender chicken julienne in cream sauce, fried to a crispy golden crust. A juicy filling and appetizing presentation. A perfect hot starter.",
+      "es": "Crepes finas generosamente rellenas de tierna juliana de pollo en salsa de nata, fritas hasta lograr una costra dorada y crujiente. Un relleno jugoso y una presentación apetitosa. Un entrante caliente perfecto.",
       "ua": "Тонкі млинці, щедро нафаршировані ніжним курячим жульєном у вершковому соусі, обсмажені до хрусткої золотистої скоринки. Соковита начинка та апетитна подача. Ідеальна гаряча закуска."
     },
     "price": {
@@ -719,10 +769,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lahmajo",
+      "es": "Lahmajo",
       "ua": "Ламаджо"
     },
     "description": {
       "en": "Thin Armenian flatbread with a juicy, spiced meat topping, baked until lightly browned. A fragrant, piquant and incredibly tasty oriental classic.",
+      "es": "Fina torta armenia con un jugoso relleno de carne especiada, horneada hasta dorarse ligeramente. Un clásico oriental aromático, picante e increíblemente sabroso.",
       "ua": "Тонкий вірменський лаваш із соковитою пряною м’ясною начинкою, запечений до легкої рум’яності. Ароматний, пікантний та надзвичайно смачний східний класик."
     },
     "price": {
@@ -749,10 +801,12 @@
     },
     "name": {
       "en": "Potato pancakes with tiger prawn tails in creamy spinach sauce",
+      "es": "Tortitas de patata con colas de langostino tigre en salsa cremosa de espinacas",
       "ua": "Деруни з хвостами тигрових креветок під вершково-шпинатним соусом"
     },
     "description": {
       "en": "Crispy golden potato pancakes served with juicy tiger prawn tails in a delicate spinach and cream sauce. A refined combination of seafood and homestyle classics.",
+      "es": "Tortitas de patata doradas y crujientes servidas con jugosas colas de langostino tigre en una delicada salsa de espinacas y nata. Una refinada combinación de marisco y clásicos caseros.",
       "ua": "Хрусткі золотисті деруни, подані з соковитими хвостами тигрових креветок у ніжному соусі зі шпинатом та вершками. Вишукана комбінація морського смаку та домашньої класики."
     },
     "price": {
@@ -779,10 +833,12 @@
     },
     "name": {
       "en": "Potato pancakes with lightly salted Norwegian salmon and cream cheese",
+      "es": "Tortitas de patata con salmón noruego ligeramente salado y queso crema",
       "ua": "Деруни зі слабо солоним норвезьким лососем та крем сиром"
     },
     "description": {
       "en": "Crispy golden potato pancakes served with smooth cream cheese and slices of lightly salted Norwegian salmon. Tenderness and rich flavor in one dish.",
+      "es": "Tortitas de patata doradas y crujientes servidas con suave queso crema y lonchas de salmón noruego ligeramente salado. Ternura y sabor intenso en un mismo plato.",
       "ua": "Хрусткі золотисті деруни, подані з ніжним крем-сиром та скибками слабо солоного норвезького лосося. Поєднання ніжності та насиченого смаку в одній страві."
     },
     "price": {
@@ -806,10 +862,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Potato pancakes with prosciutto, cream cheese and capers",
+      "es": "Tortitas de patata con prosciutto, queso crema y alcaparras",
       "ua": "Деруни з прошутто, крем сиром та каперсами"
     },
     "description": {
       "en": "Crispy golden potato pancakes served with smooth cream cheese, thin slices of prosciutto and piquant capers. A refined blend of salty and creamy notes in every bite.",
+      "es": "Tortitas de patata doradas y crujientes servidas con suave queso crema, finas lonchas de prosciutto y alcaparras. Una refinada mezcla de notas saladas y cremosas en cada bocado.",
       "ua": "Хрусткі золотисті деруни, подані з ніжним крем-сиром, тонкими скибками прошутто та пікантними каперсами. Вишукане поєднання солонуватих і вершкових нот у кожному шматочку."
     },
     "price": {
@@ -833,10 +891,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Potato pancakes with mushrooms in cream sauce",
+      "es": "Tortitas de patata con setas en salsa de nata",
       "ua": "Деруни з грибами у вершковому соусі"
     },
     "description": {
       "en": "Golden, crispy potato pancakes served with fragrant mushrooms in a delicate cream sauce. A hearty, warm and rich dish with a classic homemade taste.",
+      "es": "Tortitas de patata doradas y crujientes servidas con aromáticas setas en una delicada salsa de nata. Un plato contundente, cálido y rico con un clásico sabor casero.",
       "ua": "Золотисті хрусткі деруни, подані з ароматними грибами у ніжному вершковому соусі. Ситна, тепла та насичена страва з класичним домашнім смаком."
     },
     "price": {
@@ -860,10 +920,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Potato pancakes with sour cream",
+      "es": "Tortitas de patata con crema agria",
       "ua": "Деруни зі сметаною"
     },
     "description": {
       "en": "A classic Ukrainian dish of potato pancakes fried to a golden crust. Served with smooth sour cream that adds creaminess and brings out the natural taste of the potato. Simple, filling and homely — potato pancakes that bring warmth and comfort.",
+      "es": "Un plato clásico ucraniano de tortitas de patata fritas hasta dorarse. Se sirven con suave crema agria, que aporta cremosidad y realza el sabor natural de la patata. Sencillas, saciantes y caseras: tortitas de patata que transmiten calidez y confort.",
       "ua": "Класична українська страва з рум’яних картопляних дерунів, обсмажених до золотистої скоринки. Подаються з ніжною сметаною, яка додає кремовості та підкреслює натуральний смак картоплі. Прості, ситні й по-домашньому смачні — деруни, що дарують відчуття тепла та затишку."
     },
     "price": {
@@ -887,10 +949,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Chicken nuggets",
+      "es": "Nuggets de pollo",
       "ua": "Курячі нагетси"
     },
     "description": {
       "en": "Juicy pieces of chicken fillet in a crispy golden coating. Light, tasty and loved by adults and kids alike. A perfect hot starter.",
+      "es": "Jugosos trozos de filete de pollo en un rebozado dorado y crujiente. Ligeros, sabrosos y queridos por mayores y pequeños. Un entrante caliente perfecto.",
       "ua": "Соковиті шматочки курячого філе в хрусткій золотистій паніровці. Легкі, ароматні та улюблені дорослими й дітьми. Ідеальна гаряча закуска."
     },
     "price": {
@@ -914,10 +978,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Grilled tiger prawn tails",
+      "es": "Colas de langostino tigre a la parrilla",
       "ua": "Хвости тигрових креветок гриль"
     },
     "description": {
       "en": "Juicy, tender and fragrant prawns grilled to a perfect golden color. A light sea flavor with a smoky accent — an elegant hot starter.",
+      "es": "Langostinos jugosos, tiernos y aromáticos, asados a la parrilla hasta un dorado perfecto. Un ligero sabor a mar con un toque ahumado: un entrante caliente elegante.",
       "ua": "Соковиті, ніжні та ароматні креветки, обсмажені на грилі до ідеальної рум’яності. Легкий морський смак із димним акцентом — елегантна гаряча закуска."
     },
     "price": {
@@ -944,10 +1010,12 @@
     },
     "name": {
       "en": "Lavash rolls with lightly salted Norwegian salmon",
+      "es": "Rollitos de lavash con salmón noruego ligeramente salado",
       "ua": "Роли з лаваша з слабо солоним норвезьким лососем"
     },
     "description": {
       "en": "With cream cheese, dill and olives",
+      "es": "Con queso crema, eneldo y aceitunas",
       "ua": "Вершковим крем-сиром, кропом та маслинами"
     },
     "price": {
@@ -971,10 +1039,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Lavash rolls with prosciutto and sun-dried tomatoes",
+      "es": "Rollitos de lavash con prosciutto y tomates secos",
       "ua": "Роли з лаваша з прошутто та в’яленими томатами"
     },
     "description": {
       "en": "Ricotta, olives, capers and garlic",
+      "es": "Ricotta, aceitunas, alcaparras y ajo",
       "ua": "Сир рікотта, оливки, каперси та часник"
     },
     "price": {
@@ -1001,10 +1071,12 @@
     },
     "name": {
       "en": "Khurjin (lavash pouch) with beef tongue and mushrooms",
+      "es": "Khurjin (saquito de lavash) con lengua de ternera y setas",
       "ua": "Хурджин з Язиком та печерицями"
     },
     "description": {
       "en": "A lavash pouch with beef tongue and mushrooms in cream sauce — a refined hot starter in which thin lavash forms an appetizing pouch filled with tender beef tongue and fragrant mushrooms. The filling is stewed in a delicate cream sauce and baked under melted sulguni cheese. A rich flavor, creamy texture and the light smoky aroma of lavash. A dish that impresses with both its looks and its depth of flavor.",
+      "es": "Un saquito de lavash con lengua de ternera y setas en salsa de nata: un refinado entrante caliente en el que el fino lavash forma un apetitoso saquito relleno de tierna lengua de ternera y aromáticas setas. El relleno se guisa en una delicada salsa de nata y se gratina bajo queso suluguni fundido. Un sabor intenso, una textura cremosa y el ligero aroma ahumado del lavash. Un plato que impresiona tanto por su aspecto como por la profundidad de su sabor.",
       "ua": "Мішечок із лаваша з яловичим язиком і печерицями у вершковому соусі — вишукана гаряча закуска, де тонкий лаваш формує апетитний мішечок, заповнений ніжним яловичим язиком та ароматними печерицями. Начинка тушкується у делікатному вершковому соусі, а зверху запікається під розтопленим сиром сулугуні. Має насичений смак, кремову текстуру та легкий димний аромат лаваша. Страва, що вражає і виглядом, і смаковою глибиною."
     },
     "price": {
@@ -1031,10 +1103,12 @@
     },
     "name": {
       "en": "Khurjin (lavash pouch) with salmon",
+      "es": "Khurjin (saquito de lavash) con salmón",
       "ua": "Хурджин з Сьомгою"
     },
     "description": {
       "en": "A tender pouch of thin lavash filled with juicy Norwegian salmon stewed in a delicate cream sauce. It is baked under stretchy sulguni cheese for an appetizing golden crust and rich flavor. A refined, fragrant and very tender starter with a bright sea accent.",
+      "es": "Un tierno saquito de fino lavash relleno de jugoso salmón noruego guisado en una delicada salsa de nata. Se gratina bajo elástico queso suluguni para lograr una apetitosa costra dorada y un sabor intenso. Un entrante refinado, aromático y muy tierno con un vivo toque marino.",
       "ua": "Ніжний мішечок із тонкого лаваша, заповнений соковитим норвезьким лососем, тушкованим у делікатному вершковому соусі. Зверху страва запікається під тягучим сиром сулугуні, що надає апетитної золотистої скоринки та насиченого смаку. Вишукана, ароматна й дуже ніжна закуска з яскравим морським акцентом"
     },
     "price": {
@@ -1058,10 +1132,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Khurjin (lavash pouch) with seafood, zucchini and sweet pepper",
+      "es": "Khurjin (saquito de lavash) con marisco, calabacín y pimiento dulce",
       "ua": "Хурджин з Морепродуктами кабачком та солодким перцем"
     },
     "description": {
       "en": "A fragrant dish in which thin lavash forms a tender pouch filled with a seafood mix stewed with zucchini and bell pepper in cream sauce. The pouch is baked under melted sulguni cheese for a rich flavor and an appetizing crust. A tender, juicy and refined starter with a bright Mediterranean character.",
+      "es": "Un plato aromático en el que el fino lavash forma un tierno saquito relleno de una mezcla de marisco guisada con calabacín y pimiento en salsa de nata. El saquito se gratina bajo queso suluguni fundido para un sabor intenso y una costra apetitosa. Un entrante tierno, jugoso y refinado con un vivo carácter mediterráneo.",
       "ua": "Ароматна страва, у якій тонкий лаваш утворює ніжний мішечок, заповнений міксом морепродуктів, тушкованих із кабачком і болгарським перцем у вершковому соусі. Зверху мішечок запікається під розтопленим сиром сулугуні, що додає страві насиченого смаку та апетитної скоринки. Ніжна, соковита та вишукана закуска з яскравим середземноморським характером."
     },
     "price": {
@@ -1088,10 +1164,12 @@
     },
     "name": {
       "en": "Veal lavash burger with cheddar and mozzarella",
+      "es": "Hamburguesa de ternera en lavash con cheddar y mozzarella",
       "ua": "Лавашбургер Телячий з сиром Чедер та Моцарелою"
     },
     "description": {
       "en": "A juicy veal patty wrapped in soft lavash with melted cheddar and mozzarella. With fresh tomatoes and pickled cucumber, it has a rich taste and pleasant texture. Fragrant, filling and very juicy — a modern, Caucasian-style take on the burger.",
+      "es": "Una jugosa hamburguesa de ternera envuelta en lavash suave con cheddar y mozzarella fundidos. Con tomate fresco y pepinillo encurtido, tiene un sabor intenso y una textura agradable. Aromática, saciante y muy jugosa: una versión moderna y caucásica de la hamburguesa.",
       "ua": "Соковита теляча котлета, загорнута в м’який лаваш із розтопленими сирами Чедер і Моцарела. Доповнений свіжими помідорами та маринованим огірком, він має насичений смак і приємну текстуру. Ароматний, ситний і дуже соковитий — сучасна інтерпретація бургера в кавказькому стилі."
     },
     "price": {
@@ -1115,10 +1193,12 @@
     "image": null,
     "name": {
       "en": "Prawn lavash burger with cheddar",
+      "es": "Hamburguesa de langostinos en lavash con cheddar",
       "ua": "Лавашбургер з Креветкою з сиром Чедер"
     },
     "description": {
       "en": "Tiger prawn patty, tiger prawns, mozzarella, tomatoes, cucumber, iceberg lettuce, avocado, red onion",
+      "es": "Hamburguesa de langostino tigre, langostinos tigre, mozzarella, tomate, pepino, lechuga iceberg, aguacate, cebolla morada",
       "ua": "Котлета з креветки тигрової, креветка тигрова, моцарела, помідори, огірок, салат айсберг, авокадо, червона цибуля"
     },
     "price": {
@@ -1145,10 +1225,12 @@
     },
     "name": {
       "en": "Brtuch (grilled lavash wrap) with grilled meat",
+      "es": "Brtuch (wrap de lavash a la parrilla) con carne a la parrilla",
       "ua": "Бртуч з лаваша з м’ясом гриль"
     },
     "description": {
       "en": "A hearty Caucasian dish of thin lavash filled with juicy grilled pork or chicken, fresh tomatoes, soft sulguni cheese and a fragrant sauce. A mix of herbs adds freshness and a bright aroma. Appetizing, juicy and well balanced — ideal for meat lovers who appreciate the lightness of lavash.",
+      "es": "Un contundente plato caucásico de fino lavash relleno de jugoso cerdo o pollo a la parrilla, tomate fresco, suave queso suluguni y una salsa aromática. Una mezcla de hierbas aporta frescura y un vivo aroma. Apetitoso, jugoso y bien equilibrado: ideal para los amantes de la carne que aprecian la ligereza del lavash.",
       "ua": "Ситна кавказька страва, у якій тонкий лаваш наповнюється соковитою свининою або куркою-гриль, свіжими томатами, м’яким сиром сулугуні та ароматним соусом. Мікс зелені додає страві свіжості та яскравого аромату. Апетитний, соковитий і гармонійний — ідеальний вибір для любителів м’яса в поєднанні з легкістю лаваша."
     },
     "price": {
@@ -1175,10 +1257,12 @@
     },
     "name": {
       "en": "Brtuch (grilled lavash wrap) with sulguni cheese and herbs",
+      "es": "Brtuch (wrap de lavash a la parrilla) con queso suluguni y hierbas",
       "ua": "Бртуч з лаваша з сиром сулугуні та зеленню"
     },
     "description": {
       "en": "Soft lavash generously filled with melted sulguni cheese and fragrant fresh herbs. Grilling gives it a light smoky aroma and a crispy golden crust. A simple, appetizing and very fragrant brtuch — perfect as a light starter or a hot snack.",
+      "es": "Lavash suave generosamente relleno de queso suluguni fundido y aromáticas hierbas frescas. La parrilla le da un ligero aroma ahumado y una costra dorada y crujiente. Un brtuch sencillo, apetitoso y muy aromático: perfecto como entrante ligero o aperitivo caliente.",
       "ua": "Ніжний лаваш, щедро наповнений розтопленим сиром сулугуні та ароматною свіжою зеленню. Після обсмаження на грилі страва отримує легкий димний аромат і хрустку золотисту скоринку. Простий, апетитний та дуже ароматний бртуч, що ідеально пасує як легка закуска або гарячий перекус."
     },
     "price": {
@@ -1205,10 +1289,12 @@
     },
     "name": {
       "en": "Brtuch (grilled lavash wrap) “Vegetables and herbs”",
+      "es": "Brtuch (wrap de lavash a la parrilla) «Verduras y hierbas»",
       "ua": "Бртуч з лаваша \"Овочі та зелень\""
     },
     "description": {
       "en": "Juicy lavash grilled over charcoal, filled with tomatoes, bell pepper, a mix of fresh herbs and melted sulguni cheese. Light, fragrant and very appetizing.",
+      "es": "Jugoso lavash asado a la brasa, relleno de tomate, pimiento, una mezcla de hierbas frescas y queso suluguni fundido. Ligero, aromático y muy apetitoso.",
       "ua": "Соковитий лаваш, смажений на мангалі, наповнений томатами, болгарським перцем, міксом свіжої зелені та розтопленим сиром сулугуні. Легкий, ароматний і дуже апетитний."
     },
     "price": {

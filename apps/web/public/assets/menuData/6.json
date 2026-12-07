@@ -4,10 +4,12 @@
     "image": null,
     "name": {
       "en": "Classic acharuli",
+      "es": "Acharuli clásico",
       "ua": "Класичний Ачарулі"
     },
     "description": {
       "en": "A classic boat of soft yeast dough baked to a golden crust and filled with melted sulguni cheese. In the center are a fresh egg yolk and a piece of butter that give the dish a velvety tenderness. Served hot — a symbol of hospitality and the true pride of Georgian cuisine.",
+      "es": "Una clásica barquita de masa de levadura suave horneada hasta dorarse y rellena de queso suluguni fundido. En el centro, una yema de huevo fresca y un trozo de mantequilla que dan al plato una ternura aterciopelada. Se sirve caliente: un símbolo de hospitalidad y verdadero orgullo de la cocina georgiana.",
       "ua": "Класичний човник із ніжного дріжджового тіста, запечений до золотистої скоринки та наповнений розтопленим сиром сулугуні. У центрі — жовток свіжого яйця та шматочок вершкового масла, що надають страві оксамитової ніжності. Подається гарячим — символ гостинності та справжня гордість грузинської кухні."
     },
     "price": {
@@ -39,10 +41,12 @@
     "image": null,
     "name": {
       "en": "Titan acharuli for sharing",
+      "es": "Acharuli Titán para compartir",
       "ua": "Титан Ачарулі для компанії"
     },
     "description": {
       "en": "A large boat of baked dough filled with a generous amount of melted cheeses and butter. Made for groups of friends: hearty, fragrant and incredibly tasty, for sharing and enjoying together.",
+      "es": "Una gran barquita de masa horneada rellena de abundantes quesos fundidos y mantequilla. Pensada para grupos de amigos: contundente, aromática e increíblemente sabrosa, para compartir y disfrutar juntos.",
       "ua": "Великий човник із запеченого тіста, наповнений щедрою кількістю розтоплених сирів та вершкового масла. Створений для дружніх компаній: ситний, ароматний і неймовірно смачний, щоб ділитися та насолоджуватися разом."
     },
     "price": {
@@ -69,10 +73,12 @@
     },
     "name": {
       "en": "Adjarian “Four cheeses” with sesame",
+      "es": "Adjariano «Cuatro quesos» con sésamo",
       "ua": "Аджарець Чотири сири з кунжутом"
     },
     "description": {
       "en": "A lavish boat of golden dough filled with a blend of four cheeses: sulguni, Parmesan, mozzarella and brynza. The melted cheeses create a tender, stretchy texture with a harmony of salty and creamy notes. Sprinkled with fragrant sesame, this khachapuri is a true celebration for cheese lovers.",
+      "es": "Una generosa barquita de masa dorada rellena de una mezcla de cuatro quesos: suluguni, parmesano, mozzarella y bryndza. Los quesos fundidos crean una textura tierna y elástica con una armonía de notas saladas y cremosas. Espolvoreado con aromático sésamo, este jachapuri es una auténtica fiesta para los amantes del queso.",
       "ua": "Розкішний човник із рум’яного тіста, наповнений поєднанням чотирьох сирів: сулугуні, пармезану, моцарели та бринзи. Розтоплені сири створюють ніжну, тягучу текстуру з гармонією солонуватих і вершкових відтінків. Посипаний ароматним кунжутом, цей хачапурі — справжнє свято смаку для поціновувачів сиру."
     },
     "price": {
@@ -104,10 +110,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Adjarian “from Ukraine” with pork cracklings",
+      "es": "Adjariano «de Ucrania» con chicharrones de cerdo",
       "ua": "Аджарець з України зі шкварками"
     },
     "description": {
       "en": "A hearty, soulful dish that brings together Georgian tradition and Ukrainian character. A golden dough boat filled with tender cheese, butter and crispy, fragrant pork cracklings. A hot, juicy and appetizing combination of homely warmth and the true taste of fire.",
+      "es": "Un plato contundente y entrañable que une la tradición georgiana y el carácter ucraniano. Una barquita de masa dorada rellena de queso tierno, mantequilla y crujientes y aromáticos chicharrones de cerdo. Una combinación caliente, jugosa y apetitosa de calidez hogareña y el auténtico sabor del fuego.",
       "ua": "Ситна й душевна страва, що поєднує грузинську традицію та український колорит. Рум’яне човникове тісто, наповнене ніжним сиром, вершковим маслом і хрусткими ароматними шкварками. Гаряче, соковите й апетитне поєднання домашнього тепла й справжнього смаку вогню."
     },
     "price": {
@@ -139,10 +147,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Adjarian “from France” with julienne",
+      "es": "Adjariano «de Francia» con juliana",
       "ua": "Аджарець із Франції з жульєном"
     },
     "description": {
       "en": "A refined boat of soft dough filled with a fragrant mix of champignons, cream cheese, sulguni and delicate cream. It has a velvety texture, a rich cheesy taste and a delicate mushroom aroma. Served hot — a dish that combines French elegance with Caucasian warmth.",
+      "es": "Una refinada barquita de masa suave rellena de una aromática mezcla de champiñones, queso crema, suluguni y delicada nata. Tiene una textura aterciopelada, un intenso sabor a queso y un delicado aroma a setas. Se sirve caliente: un plato que combina la elegancia francesa con la calidez caucásica.",
       "ua": "Вишуканий човник із ніжного тіста, наповнений ароматною сумішшю печериць, вершкового сиру, сулугуні та ніжних вершків. Має оксамитову текстуру, насичений сирний смак і делікатний грибний аромат. Подається гарячим — страва, що поєднує французьку елегантність і кавказьку душевність"
     },
     "price": {
@@ -174,10 +184,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Adjarian “from Italy” with sun-dried tomatoes",
+      "es": "Adjariano «de Italia» con tomates secos",
       "ua": "Аджарець з Італії з в’яленими томатами"
     },
     "description": {
       "en": "A fragrant boat of crispy dough filled with soft cream cheese and juicy sun-dried tomatoes. It has a distinct Mediterranean character — creamy tenderness, a light tang and a spicy aroma. Served hot — a dish that unites Caucasian tradition and Italian refinement.",
+      "es": "Una aromática barquita de masa crujiente rellena de suave queso crema y jugosos tomates secos. Tiene un marcado carácter mediterráneo: ternura cremosa, un ligero toque ácido y un aroma especiado. Se sirve caliente: un plato que une la tradición caucásica y el refinamiento italiano.",
       "ua": "Ароматний човник із хрусткого тіста, наповнений ніжним вершковим сиром і соковитими в’яленими томатами. Має виразний середземноморський характер — поєднання вершкової ніжності, легкої кислинки та пряного аромату. Подається гарячим — страва, що об’єднує кавказьку традицію та італійську витонченість."
     },
     "price": {
@@ -209,10 +221,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Spicy Adjarian “from Armenia” with basturma",
+      "es": "Adjariano picante «de Armenia» con basturma",
       "ua": "Аджарець Гострий з Вірменії з Бастурмою"
     },
     "description": {
       "en": "A fragrant boat of crispy dough filled with melted sulguni cheese, hot chili pepper and spiced basturma. It has a rich taste with a piquant note and the refined aroma of Armenian spices. Served hot — a dish that combines cheesy tenderness, bold meat and oriental heat.",
+      "es": "Una aromática barquita de masa crujiente rellena de queso suluguni fundido, guindilla picante y basturma especiada. Tiene un sabor intenso con una nota picante y el refinado aroma de las especias armenias. Se sirve caliente: un plato que combina la ternura del queso, una carne intensa y el picante oriental.",
       "ua": "Ароматний човник із хрусткого тіста, наповнений розтопленим сиром сулугуні, гострим перцем чилі та пряною бастурмою. Має насичений смак із пікантною ноткою та витонченим ароматом вірменських спецій. Подається гарячим — страва, що поєднує сирну ніжність, м’ясну виразність і гостроту східного характеру"
     },
     "price": {
@@ -243,10 +257,12 @@
     },
     "name": {
       "en": "Adjarian “from Chile” with meat, cherry tomatoes and chili pepper",
+      "es": "Adjariano «de Chile» con carne, tomates cherry y guindilla",
       "ua": "Аджарець з Чилі з м’ясом помідорами Черрі та перцем Чилі"
     },
     "description": {
       "en": "A spicy boat of golden dough filled with juicy meat, sweet cherry tomatoes and hot chili pepper. The tender filling, light heat and aroma of baked dough create a true explosion of flavor. Served hot — a dish with a bright character and the fiery soul of Latin America.",
+      "es": "Una picante barquita de masa dorada rellena de carne jugosa, dulces tomates cherry y guindilla picante. El tierno relleno, el ligero picante y el aroma de la masa horneada crean una auténtica explosión de sabor. Se sirve caliente: un plato de carácter vivo y con el alma ardiente de Latinoamérica.",
       "ua": "Пряний човник із золотистого тіста, наповнений соковитим м’ясом, солодкими помідорами чері та гострим перцем чилі. Поєднання ніжної начинки, легкої гостринки та аромату випеченого тіста створює справжній вибух смаку. Подається гарячим — страва з яскравим характером і вогняною душею Латинської Америки."
     },
     "price": {
@@ -274,10 +290,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Adjarian “from Norway” with salmon, cream cheese and green onion",
+      "es": "Adjariano «de Noruega» con salmón, queso crema y cebolleta",
       "ua": "Аджарець з Норвегії з лососем, вершковим сиром та зеленою цибулею"
     },
     "description": {
       "en": "A refined boat of golden dough filled with soft cream cheese and pieces of juicy Norwegian salmon. A pinch of green onion adds freshness and aroma, for a harmonious mix of the taste of the sea and homely warmth. Served hot — a dish that combines Caucasian tradition with northern elegance.",
+      "es": "Una refinada barquita de masa dorada rellena de suave queso crema y trozos de jugoso salmón noruego. Una pizca de cebolleta aporta frescura y aroma, en una armoniosa mezcla del sabor del mar y la calidez del hogar. Se sirve caliente: un plato que combina la tradición caucásica con la elegancia nórdica.",
       "ua": "Вишуканий човник із рум’яного тіста, наповнений ніжним вершковим сиром і шматочками соковитого норвезького лосося. Дрібка зеленої цибулі додає свіжості та аромату, створюючи гармонійне поєднання смаку моря й домашнього тепла. Подається гарячим — страва, що поєднує традиції Кавказу та північну елегантність."
     },
     "price": {
@@ -312,10 +330,12 @@
     },
     "name": {
       "en": "Adjarian “from Spain” with tiger prawn tails and cream cheese",
+      "es": "Adjariano «de España» con colas de langostino tigre y queso crema",
       "ua": "Аджарець з Іспанії з хвостами тигрових Креветок та вершковим сиром"
     },
     "description": {
       "en": "An original Mediterranean-style variation on Adjarian khachapuri. A golden dough boat filled with soft cream cheese and topped with juicy tiger prawn tails. Hot, fragrant and refined — a dish that combines Caucasian warmth with Spanish elegance.",
+      "es": "Una original variación de estilo mediterráneo del jachapuri adjariano. Una barquita de masa dorada rellena de suave queso crema y coronada con jugosas colas de langostino tigre. Caliente, aromático y refinado: un plato que combina la calidez caucásica con la elegancia española.",
       "ua": "Оригінальна варіація на тему аджарського хачапурі у середземноморському стилі. Рум’яне тісто-човник, наповнене ніжним вершковим сиром, прикрашене соковитими хвостами тигрових креветок. Гарячий, ароматний і витончений — страва, що поєднує кавказьку душевність і іспанську вишуканість."
     },
     "price": {
@@ -343,10 +363,12 @@
     "image": null,
     "name": {
       "en": "Adjarian “from Italy” with mini mozzarella and cherry tomatoes",
+      "es": "Adjariano «de Italia» con mini mozzarella y tomates cherry",
       "ua": "Аджарець з Італії з моцарелою міні та томатами чері"
     },
     "description": {
       "en": "A fragrant boat of golden dough filled with sulguni cheese, balls of soft mozzarella and juicy cherry tomatoes. With fresh basil and pesto, it combines creamy softness, a light tang and a Mediterranean aroma. Served hot — a dish that radiates the warmth of sunny Italy.",
+      "es": "Una aromática barquita de masa dorada rellena de queso suluguni, bolitas de suave mozzarella y jugosos tomates cherry. Con albahaca fresca y pesto, combina suavidad cremosa, un ligero toque ácido y aroma mediterráneo. Se sirve caliente: un plato que irradia la calidez de la soleada Italia.",
       "ua": "Ароматний човник із золотистого тіста, наповнений сиром сулугуні, кульками ніжної моцарели та соковитими чері томатами. Доповнений свіжим базиліком і соусом песто, він поєднує вершкову м’якість, легку кислинку та середземноморський аромат. Подається гарячим — страва, що випромінює тепло сонячної Італії."
     },
     "price": {
@@ -371,10 +393,12 @@
     },
     "name": {
       "en": "Adjarian “from Hawaii” with chicken and pineapple",
+      "es": "Adjariano «de Hawái» con pollo y piña",
       "ua": "Аджарець з Гаваїв з куркою та Ананасом"
     },
     "description": {
       "en": "An original boat of golden dough filled with melted sulguni cheese, pieces of juicy grilled chicken, pineapple and delicate cream. The mix of creamy softness, light sweetness and smoky aroma creates a bright, tropical taste. Served hot — a dish that brings a feeling of summer and an exotic mood.",
+      "es": "Una original barquita de masa dorada rellena de queso suluguni fundido, trozos de jugoso pollo a la parrilla, piña y delicada nata. La mezcla de suavidad cremosa, ligero dulzor y aroma ahumado crea un sabor vivo y tropical. Se sirve caliente: un plato que transmite sensación de verano y un ambiente exótico.",
       "ua": "Оригінальний човник із рум’яного тіста, наповнений розтопленим сиром сулугуні, шматочками соковитої курки-гриль, ананасом і ніжними вершками. Поєднання вершкової м’якості, легкої солодкості та димного аромату створює яскравий, тропічний смак. Подається гарячим — страва, що дарує відчуття літа та екзотичного настрою."
     },
     "price": {
@@ -402,10 +426,12 @@
     "image": null,
     "name": {
       "en": "Megrelian with cheese",
+      "es": "Megreliano con queso",
       "ua": "Мегрельський з сиром"
     },
     "description": {
       "en": "A traditional Georgian dish of dough generously filled with sulguni cheese inside and sprinkled with it on top. As it bakes, the cheese melts into a golden crust with a soft, stretchy center. It has a rich cheesy aroma and a perfect balance of saltiness and creaminess — a true classic of Megrelian cuisine.",
+      "es": "Un plato tradicional georgiano de masa generosamente rellena de queso suluguni por dentro y espolvoreada con él por encima. Al hornearse, el queso se funde en una costra dorada con un centro suave y elástico. Tiene un intenso aroma a queso y un equilibrio perfecto entre punto salado y cremosidad: un auténtico clásico de la cocina megreliana.",
       "ua": "Традиційна грузинська страва з тіста, щедро наповненого сиром сулугуні всередині та посипаного зверху. Під час випікання сир розплавляється, утворюючи золотисту скоринку з ніжною тягучою серединкою. Має насичений сирний аромат і досконалий баланс солонуватості та вершковості — справжня класика мегрельської кухні."
     },
     "price": {
@@ -437,10 +463,12 @@
     "image": null,
     "name": {
       "en": "Megrelian with cheese and vegetables",
+      "es": "Megreliano con queso y verduras",
       "ua": "Мегрельський з сиром та овочами"
     },
     "description": {
       "en": "An appetizing variation on classic Megrelian khachapuri, generously filled with melted sulguni cheese and a fragrant mix of stewed vegetables. Soft dough, a golden crust and a tender vegetable and cheese filling create a harmonious, rich flavor. Served hot — a dish that combines tradition, heartiness and homely comfort.",
+      "es": "Una apetitosa variación del clásico jachapuri megreliano, generosamente rellena de queso suluguni fundido y una aromática mezcla de verduras guisadas. La masa suave, la costra dorada y el tierno relleno de verduras y queso crean un sabor armonioso e intenso. Se sirve caliente: un plato que combina tradición, contundencia y confort hogareño.",
       "ua": "Апетитна варіація класичного мегрельського хачапурі, щедро наповненого розтопленим сиром сулугуні та ароматною сумішшю тушкованих овочів. Ніжне тісто, золотиста скоринка й м’яка овочево-сирна начинка створюють гармонійний, насичений смак. Подається гарячим — страва, що поєднує традицію, ситність і домашній затишок."
     },
     "price": {
@@ -472,10 +500,12 @@
     "image": null,
     "name": {
       "en": "Megrelian with cheese and mushrooms",
+      "es": "Megreliano con queso y setas",
       "ua": "Мегрельський з сиром та грибами"
     },
     "description": {
       "en": "A variation on classic Megrelian khachapuri with a fragrant filling of fresh champignons and melted sulguni cheese. Fluffy dough, stretchy cheese and a rich mushroom aroma create a perfect balance of flavor. Served hot — a dish that combines Georgian tradition and refined simplicity.",
+      "es": "Una variación del clásico jachapuri megreliano con un aromático relleno de champiñones frescos y queso suluguni fundido. La masa esponjosa, el queso elástico y el intenso aroma a setas crean un equilibrio de sabor perfecto. Se sirve caliente: un plato que combina la tradición georgiana y una refinada sencillez.",
       "ua": "Варіація класичного мегрельського хачапурі з ароматною начинкою зі свіжих печериць і розтопленого сиру сулугуні. Пишне тісто, ніжна сирна тягучість і насичений грибний аромат створюють досконалий баланс смаку. Подається гарячим — страва, що поєднує грузинську традицію та витончену простоту"
     },
     "price": {
@@ -510,10 +540,12 @@
     },
     "name": {
       "en": "Megrelian with meat and cheese",
+      "es": "Megreliano con carne y queso",
       "ua": "Мегрельський з м’ясом та сиром"
     },
     "description": {
       "en": "A hearty take on classic Megrelian khachapuri. Inside is a juicy filling of seared meat and melted sulguni cheese, with a golden cheese crust on top. It has a rich taste, the aroma of spices and a tender dough. Served hot — a dish that combines tradition, strength and true homely generosity.",
+      "es": "Una versión contundente del clásico jachapuri megreliano. Por dentro, un jugoso relleno de carne sellada y queso suluguni fundido, con una costra dorada de queso por encima. Tiene un sabor intenso, aroma a especias y una masa tierna. Se sirve caliente: un plato que combina tradición, fuerza y auténtica generosidad hogareña.",
       "ua": "Ситна інтерпретація класичного мегрельського хачапурі. Усередині — соковита начинка з обсмаженого м’яса та розтопленого сиру сулугуні, зверху — рум’яна сирна скоринка. Має насичений смак, аромат спецій і ніжну текстуру тіста. Подається гарячим — страва, що поєднує традицію, силу та справжню домашню щедрість."
     },
     "price": {
@@ -548,10 +580,12 @@
     },
     "name": {
       "en": "Megrelian with spinach and cream cheese",
+      "es": "Megreliano con espinacas y queso crema",
       "ua": "Мегрельський з шпинатом і крем сиром"
     },
     "description": {
       "en": "A delicate variation on classic Megrelian khachapuri, filled with melted sulguni cheese, fresh spinach and soft cream cheese. It has a velvety texture, a delicate creamy taste and the bright aroma of greens. Served hot — a dish that combines lightness, tenderness and true Georgian generosity.",
+      "es": "Una delicada variación del clásico jachapuri megreliano, rellena de queso suluguni fundido, espinacas frescas y suave queso crema. Tiene una textura aterciopelada, un delicado sabor cremoso y el vivo aroma de las hojas verdes. Se sirve caliente: un plato que combina ligereza, ternura y la auténtica generosidad georgiana.",
       "ua": "Ніжна варіація класичного мегрельського хачапурі, наповнена поєднанням розтопленого сиру сулугуні, свіжого шпинату та м’якого крем-сиру. Має оксамитову текстуру, делікатний вершковий смак і яскравий аромат зелені. Подається гарячим — страва, що поєднує легкість, ніжність і справжню грузинську щедрість."
     },
     "price": {
@@ -586,10 +620,12 @@
     },
     "name": {
       "en": "Megrelian “Four cheeses”",
+      "es": "Megreliano «Cuatro quesos»",
       "ua": "Мегрельський \"Чотири сири\""
     },
     "description": {
       "en": "A lavish variation on classic Megrelian khachapuri with four cheeses: Dor Blue, mozzarella, feta and sulguni. Fluffy dough, a golden crust and a stretchy cheese filling create a harmony of salty and creamy notes. Served hot — a dish that melts in your mouth and fills the air with the aroma of real cheese.",
+      "es": "Una generosa variación del clásico jachapuri megreliano con cuatro quesos: Dor Blue, mozzarella, feta y suluguni. La masa esponjosa, la costra dorada y el relleno elástico de queso crean una armonía de notas saladas y cremosas. Se sirve caliente: un plato que se deshace en la boca y llena el aire con el aroma del auténtico queso.",
       "ua": "Розкішна варіація класичного мегрельського хачапурі з поєднанням чотирьох сирів: дорблю, моцарела, фета, сулугуні. Пишне тісто, золотиста скоринка та тягуча сирна начинка створюють гармонію солонуватих і вершкових відтінків. Подається гарячим — страва, що тане в роті й наповнює ароматом справжнього сиру."
     },
     "price": {
@@ -624,10 +660,12 @@
     },
     "name": {
       "en": "Megrelian with basturma and tomatoes",
+      "es": "Megreliano con basturma y tomate",
       "ua": "Мегрельський з Бастурмою та помідорами"
     },
     "description": {
       "en": "A hearty, fragrant variation on classic Megrelian khachapuri. The filling of melted sulguni cheese, juicy tomatoes and spiced basturma creates a harmonious mix of tenderness and piquancy. On top is a golden cheese crust that gives the dish an appetizing look and a rich flavor. Served hot — a true gastronomic delight with Caucasian character.",
+      "es": "Una variación contundente y aromática del clásico jachapuri megreliano. El relleno de queso suluguni fundido, jugosos tomates y basturma especiada crea una armoniosa mezcla de ternura y picante. Por encima, una costra dorada de queso que da al plato un aspecto apetitoso y un sabor intenso. Se sirve caliente: un auténtico placer gastronómico con carácter caucásico.",
       "ua": "Ситна й ароматна варіація класичного мегрельського хачапурі. Начинка з розтопленого сиру сулугуні, соковитих томатів і пряної бастурми створює гармонійне поєднання ніжності та пікантності. Зверху — золотиста сирна скоринка, що надає страві апетитного вигляду й насиченого смаку. Подається гарячим — справжня гастрономічна насолода з кавказьким характером."
     },
     "price": {
@@ -662,10 +700,12 @@
     },
     "name": {
       "en": "Megrelian pear khachapuri",
+      "es": "Jachapuri megreliano de pera",
       "ua": "Мегрельський Груша-Хачапурі"
     },
     "description": {
       "en": "A refined signature take on classic Megrelian khachapuri. Inside is a delicate combination of caramelized pear and Dor Blue cheese melting into hot sulguni. On top are toasted pine nuts and fresh arugula that add nutty richness and lightness. Fluffy dough, a golden crust and a harmony of sweet and salty notes make a true gastronomic delight.",
+      "es": "Una refinada versión de autor del clásico jachapuri megreliano. Por dentro, una delicada combinación de pera caramelizada y queso Dor Blue que se funde en el suluguni caliente. Por encima, piñones tostados y rúcula fresca que aportan riqueza a nuez y ligereza. La masa esponjosa, la costra dorada y la armonía de notas dulces y saladas hacen de él un verdadero placer gastronómico.",
       "ua": "Витончена авторська інтерпретація класичного мегрельського хачапурі. Усередині — ніжне поєднання карамелізованої груші та сиру Дорблю, яке тане всередині розтопленого сулугуні. Зверху — обсмажені кедрові горіхи та свіжа рукола, що додають горіхової насиченості й легкості. Пишне тісто, золотиста скоринка та гармонія солодко-солоних відтінків створюють справжню гастрономічну насолоду."
     },
     "price": {
@@ -700,10 +740,12 @@
     },
     "name": {
       "en": "Megrelian meat khachapuri with cherry tomatoes",
+      "es": "Jachapuri megreliano de carne con tomates cherry",
       "ua": "Мегрельський М’ясний з помідорами Черрі"
     },
     "description": {
       "en": "A hearty, fragrant variation on classic Megrelian khachapuri. The filling combines juicy meat, fresh cherry tomatoes, spinach, basil and a light hint of garlic. Melted sulguni cheese adds tenderness, and a golden cheese crust on top gives the dish an appetizing look. Served hot — a dish that combines hearty meat, fresh vegetables and spicy Caucasian herbs.",
+      "es": "Una variación contundente y aromática del clásico jachapuri megreliano. El relleno combina carne jugosa, tomates cherry frescos, espinacas, albahaca y un ligero toque de ajo. El queso suluguni fundido aporta ternura, y una costra dorada de queso por encima le da un aspecto apetitoso. Se sirve caliente: un plato que combina carne contundente, verduras frescas y hierbas especiadas caucásicas.",
       "ua": "Ситна й ароматна варіація класичного мегрельського хачапурі. Начинка поєднує соковите м’ясо, свіжі помідори чері, шпинат, базилік і легку нотку часнику. Розтоплений сир сулугуні додає ніжності, а золотиста сирна скоринка зверху надає страві апетитного вигляду. Подається гарячим — страва, що поєднує ситність м’яса, свіжість овочів і пряність кавказьких трав."
     },
     "price": {
@@ -738,10 +780,12 @@
     },
     "name": {
       "en": "Megrelian chili khachapuri",
+      "es": "Jachapuri megreliano con guindilla",
       "ua": "Мегрельський Хачапурі Чилі"
     },
     "description": {
       "en": "A spicy take on classic Megrelian khachapuri with a bold character. Inside is melted sulguni cheese with hot chili pepper and fragrant spices. On top is a golden cheese crust that highlights the piquancy of the filling. Served hot — a dish for those who like a fiery kick and true Caucasian temperament.",
+      "es": "Una versión picante del clásico jachapuri megreliano con un carácter intenso. Por dentro, queso suluguni fundido con guindilla picante y especias aromáticas. Por encima, una costra dorada de queso que realza el picante del relleno. Se sirve caliente: un plato para quienes disfrutan de un toque ardiente y del auténtico temperamento caucásico.",
       "ua": "Пряна інтерпретація класичного мегрельського хачапурі з яскравим характером. Усередині — розтоплений сир сулугуні, доповнений гострим перцем чилі та ароматними спеціями. Зверху — рум’яна сирна скоринка, що підкреслює пікантність начинки. Подається гарячим — страва для тих, хто любить смак із вогником і справжній кавказький темперамент."
     },
     "price": {
@@ -776,10 +820,12 @@
     },
     "name": {
       "en": "Penovani puff pastry with cheese",
+      "es": "Penovani de hojaldre con queso",
       "ua": "Пеновани-листковий з сиром"
     },
     "description": {
       "en": "Classic Georgian khachapuri in delicate puff pastry. Inside is melted sulguni cheese that makes a stretchy, fragrant filling, and outside are crispy golden layers of pastry. Light, airy and yet full of flavor — this khachapuri combines simplicity, refinement and a true Georgian soul.",
+      "es": "Jachapuri georgiano clásico en delicado hojaldre. Por dentro, queso suluguni fundido que forma un relleno elástico y aromático, y por fuera, capas de hojaldre doradas y crujientes. Ligero, aireado y a la vez lleno de sabor: este jachapuri combina sencillez, refinamiento y una auténtica alma georgiana.",
       "ua": "Класичний грузинський хачапурі в ніжному листковому тісті. Усередині — розтоплений сир сулугуні, який створює тягучу, ароматну начинку, а ззовні — хрусткі, золотисті шари тіста. Легкий, повітряний і водночас насичений смаком — цей хачапурі поєднує простоту, витонченість і справжню грузинську душу."
     },
     "price": {
@@ -814,10 +860,12 @@
     },
     "name": {
       "en": "Penovani puff pastry with meat and cheese",
+      "es": "Penovani de hojaldre con carne y queso",
       "ua": "Пеновани-листковий з м’ясом та сиром"
     },
     "description": {
       "en": "A fragrant variation on classic penovani, where delicate puff pastry meets a juicy meat filling and melted sulguni cheese. Crispy and golden outside, soft, juicy and full of flavor inside. Every bite combines spiced meat, tender cheese and airy pastry — a true delight for gourmets.",
+      "es": "Una aromática variación del clásico penovani, donde el delicado hojaldre se une a un jugoso relleno de carne y queso suluguni fundido. Crujiente y dorado por fuera, suave, jugoso y lleno de sabor por dentro. Cada bocado combina carne especiada, queso tierno y hojaldre aireado: un auténtico placer para gourmets.",
       "ua": "Ароматна варіація класичного пеновані, де ніжне листкове тісто поєднується з соковитою м’ясною начинкою та розтопленим сиром сулугуні. Зовні — хрустке й рум’яне, всередині — м’яке, соковите й насичене смаком. Кожен шматочок дарує поєднання пряного м’яса, ніжного сиру та повітряного тіста — справжня насолода для гурманів"
     },
     "price": {
@@ -852,10 +900,12 @@
     },
     "name": {
       "en": "Penovani puff pastry with spinach and cream cheese",
+      "es": "Penovani de hojaldre con espinacas y queso crema",
       "ua": "Пеновани-листковий з шпинатом та крем сиром"
     },
     "description": {
       "en": "A delicate, fragrant dish in crispy puff pastry. Inside are juicy spinach and soft cream cheese that combine creamy tenderness with the freshness of greens. As it bakes, the pastry turns golden while the filling melts inside. A light, refined and yet filling khachapuri — an ideal choice for lovers of delicate flavors.",
+      "es": "Un plato delicado y aromático en hojaldre crujiente. Por dentro, jugosas espinacas y suave queso crema que combinan la ternura cremosa con la frescura de las hojas verdes. Al hornearse, el hojaldre se dora mientras el relleno se funde por dentro. Un jachapuri ligero, refinado y a la vez saciante: una elección ideal para los amantes de los sabores delicados.",
       "ua": "Ніжна, ароматна страва у хрусткому листковому тісті. Усередині — соковитий шпинат і м’який крем-сир, які створюють гармонійне поєднання вершкової ніжності та свіжості зелені. Під час випікання тісто набуває золотистої скоринки, а начинка тане всередині. Легкий, витончений і водночас ситний хачапурі — ідеальний вибір для поціновувачів ніжних смаків."
     },
     "price": {
@@ -887,10 +937,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Penovani puff pastry with chicken and cheese in sesame",
+      "es": "Penovani de hojaldre con pollo y queso con sésamo",
       "ua": "Пеновани-листковий з куркою та сиром в кунжуті"
     },
     "description": {
       "en": "A fragrant dish of delicate puff pastry sprinkled with golden sesame. Inside are juicy chicken, melted sulguni cheese and a light creamy note that create a perfect harmony of flavor. A crispy crust outside and a tender, stretchy filling inside. Served hot — a dish that combines homely comfort and the refinement of Georgian cuisine.",
+      "es": "Un aromático plato de delicado hojaldre espolvoreado con sésamo dorado. Por dentro, jugoso pollo, queso suluguni fundido y una ligera nota cremosa que crean una armonía de sabor perfecta. Una costra crujiente por fuera y un relleno tierno y elástico por dentro. Se sirve caliente: un plato que combina el confort hogareño y el refinamiento de la cocina georgiana.",
       "ua": "Ароматна страва з ніжного листкового тіста, посипаного золотистим кунжутом. Усередині — соковита курка, розтоплений сир сулугуні та легкий вершковий присмак, що створюють ідеальну гармонію смаку. Зовні — хрустка скоринка, усередині — ніжна, тягуча начинка. Подається гарячим — страва, що поєднує домашній комфорт і витонченість грузинської кухні."
     },
     "price": {
@@ -922,10 +974,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Penovani puff pastry with chicken, mushrooms and cheese",
+      "es": "Penovani de hojaldre con pollo, setas y queso",
       "ua": "Пеновани-листковий з куркою, грибами та сиром"
     },
     "description": {
       "en": "Crispy puff pastry in fragrant sesame, generously filled with juicy chicken, fried mushrooms and a tender cheese filling. A hearty, aromatic and incredibly tasty dish.",
+      "es": "Hojaldre crujiente con aromático sésamo, generosamente relleno de jugoso pollo, setas fritas y un tierno relleno de queso. Un plato contundente, aromático e increíblemente sabroso.",
       "ua": "Хрустке листкове тісто в ароматному кунжуті, щедро наповнене соковитою куркою, смаженими грибами та ніжною сирною начинкою. Ситна, запашна й надзвичайно смачна страва."
     },
     "price": {
@@ -960,10 +1014,12 @@
     },
     "name": {
       "en": "Penovani puff pastry with salmon and cream cheese",
+      "es": "Penovani de hojaldre con salmón y queso crema",
       "ua": "Пеновани-листковий з лососем та крем сиром"
     },
     "description": {
       "en": "A refined dish of delicate puff pastry baked to a golden crust. Inside are juicy salmon, soft cream cheese and light creamy notes that create a harmonious mix of the taste of the sea and tender pastry. Fragrant, delicate and yet filling — this khachapuri perfectly combines Georgian tradition with modern gastronomic style.",
+      "es": "Un plato refinado de delicado hojaldre horneado hasta dorarse. Por dentro, jugoso salmón, suave queso crema y ligeras notas cremosas que crean una armoniosa mezcla del sabor del mar y el tierno hojaldre. Aromático, delicado y a la vez saciante: este jachapuri combina a la perfección la tradición georgiana con un estilo gastronómico moderno.",
       "ua": "Вишукана страва з ніжного листкового тіста, запеченого до золотистої скоринки. Усередині — соковитий лосось, м’який крем-сир і легкі вершкові нотки, що створюють гармонійне поєднання смаку моря й ніжності тіста. Ароматний, делікатний і водночас ситний — цей хачапурі ідеально поєднує грузинську традицію та сучасну гастрономічну естетику."
     },
     "price": {
@@ -998,10 +1054,12 @@
     },
     "name": {
       "en": "Penovani puff pastry with quince, prosciutto and cream cheese",
+      "es": "Penovani de hojaldre con membrillo, prosciutto y queso crema",
       "ua": "Пеновани-листковий з айвою, прошутто та крем сиром"
     },
     "description": {
       "en": "Crispy puff pastry with a delicate cream cheese filling, thin slices of prosciutto and fragrant caramelized quince. A refined mix of sweet and salty notes in a modern take on a Georgian dish.",
+      "es": "Hojaldre crujiente con un delicado relleno de queso crema, finas lonchas de prosciutto y aromático membrillo caramelizado. Una refinada mezcla de notas dulces y saladas en una versión moderna de un plato georgiano.",
       "ua": "Хрустке листкове тісто із ніжною крем-сирною начинкою, тонкими скибками прошутто та ароматною карамелізованою айвою. Вишукане поєднання солодких і солоних нот у сучасній інтерпретації грузинської страви."
     },
     "price": {
@@ -1033,10 +1091,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Penovani puff pastry with vegetables",
+      "es": "Penovani de hojaldre con verduras",
       "ua": "Пеновани-листковий з овочами"
     },
     "description": {
       "en": "Fragrant Georgian pastry of delicate puff dough with a juicy vegetable filling. It includes fried eggplant, peppers, tomatoes, onion and herbs seasoned with oriental spices. Crispy pastry and a tender vegetable filling create a perfect harmony of flavor. A light, filling and bright dish, full of the sunny aroma of the Caucasus.",
+      "es": "Aromático hojaldre georgiano con un jugoso relleno de verduras. Lleva berenjena frita, pimientos, tomates, cebolla y hierbas sazonadas con especias orientales. El hojaldre crujiente y el tierno relleno de verduras crean una armonía de sabor perfecta. Un plato ligero, saciante y vivo, lleno del soleado aroma del Cáucaso.",
       "ua": "Ароматна грузинська випічка з ніжного листкового тіста, наповнена соковитою овочевою начинкою. До складу входять обсмажені баклажани, перець, помідори, цибуля та зелень, приправлені східними спеціями. Хрустке тісто й ніжна овочева начинка створюють ідеальну гармонію смаку. Легка, ситна й яскрава страва, сповнена сонячного аромату Кавказу"
     },
     "price": {
@@ -1068,10 +1128,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Penovani puff pastry with cheese and vegetables",
+      "es": "Penovani de hojaldre con queso y verduras",
       "ua": "Пеновани-листковий з сиром та овочами"
     },
     "description": {
       "en": "Crispy puff pastry baked until golden, with a tender cheese filling and juicy vegetables. A light, fragrant and very tasty version of classic penovani.",
+      "es": "Hojaldre crujiente horneado hasta dorarse, con un tierno relleno de queso y jugosas verduras. Una versión ligera, aromática y muy sabrosa del clásico penovani.",
       "ua": "Хрустке листкове тісто, запечене до золотистої рум’яності, з ніжною сирною начинкою та соковитими овочами. Легкий, ароматний і дуже смачний варіант класичного пеновані."
     },
     "price": {
@@ -1103,10 +1165,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Signature Yarilo with cheese",
+      "es": "Yarilo de la casa con queso",
       "ua": "Ярило фірмовий з сиром"
     },
     "description": {
       "en": "A signature khachapuri shaped like an eight-pointed sun star, a symbol of warmth and light. Inside is sulguni cheese that melts into the soft, golden dough. Each ray radiates the aroma of freshly baked bread and delicate creaminess. A dish that brings a feeling of harmony, comfort and true sunny flavor.",
+      "es": "Un jachapuri de autor con forma de estrella solar de ocho puntas, símbolo de calidez y luz. Por dentro, queso suluguni que se funde en la masa suave y dorada. Cada rayo irradia el aroma del pan recién horneado y una delicada cremosidad. Un plato que transmite armonía, confort y un auténtico sabor soleado.",
       "ua": "Авторський хачапурі у формі восьмипроменевої сонячної зірки, символу тепла та світла. Усередині — ніжне поєднання розтопленого сиру сулугуні, що тане в середині м’якого, золотистого тіста. Кожен промінь випромінює аромат свіжоспеченого хліба й ніжної вершковості. Страва, що дарує відчуття гармонії, затишку та справжнього сонячного смаку."
     },
     "price": {
@@ -1130,10 +1194,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Signature Yarilo with meat and cheese",
+      "es": "Yarilo de la casa con carne y queso",
       "ua": "Ярило фірмовий з м’ясом та сиром"
     },
     "description": {
       "en": "A signature eight-pointed khachapuri shaped like a sun star, embodying strength and warmth. The filling combines tender sulguni cheese with juicy veal and pork seasoned with satsebeli sauce. Fresh cilantro and parsley add aroma and brightness. Every ray of this khachapuri combines heartiness, spice and the sunny energy of the Caucasus.",
+      "es": "Un jachapuri de autor de ocho puntas con forma de estrella solar, que encarna la fuerza y la calidez. El relleno combina tierno queso suluguni con jugosa ternera y cerdo sazonados con salsa satsebeli. El cilantro y el perejil frescos aportan aroma y viveza. Cada rayo de este jachapuri combina contundencia, especias y la energía solar del Cáucaso.",
       "ua": "Авторський восьмикутний хачапурі у формі сонячної зірки, що втілює силу й тепло. Начинка поєднує ніжний сир сулугуні з соковитим м’ясом телятини та свинини, приправленим соусом сацебелі. Свіжа кінза й петрушка додають страві аромату та яскравості. Кожен промінь цього хачапурі — поєднання ситності, прянощів і сонячної енергії Кавказу."
     },
     "price": {
@@ -1157,10 +1223,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Signature Yarilo with cheese and vegetables",
+      "es": "Yarilo de la casa con queso y verduras",
       "ua": "Ярило фірмовий з сиром та овочами"
     },
     "description": {
       "en": "A signature eight-pointed khachapuri shaped like a sun star. Each ray is filled with melted sulguni cheese, and the center holds a harmonious mix of fresh vegetables: cherry tomatoes, bell pepper, spinach and champignons. Soft dough, a golden crust and the aroma of the cheese and vegetable filling bring a feeling of warmth, freshness and light. A dish that symbolizes the energy of the sun and the joy of life.",
+      "es": "Un jachapuri de autor de ocho puntas con forma de estrella solar. Cada rayo está relleno de queso suluguni fundido, y el centro alberga una armoniosa mezcla de verduras frescas: tomates cherry, pimiento, espinacas y champiñones. La masa suave, la costra dorada y el aroma del relleno de queso y verduras transmiten calidez, frescura y luz. Un plato que simboliza la energía del sol y la alegría de vivir.",
       "ua": "Авторський восьмикутний хачапурі у формі сонячної зірки. Кожен його промінь наповнений розтопленим сиром сулугуні, а в середині — гармонійне поєднання свіжих овочів: помідорів чері, болгарського перцю, шпинату та печериць. Ніжне тісто, золотиста скоринка та аромат сирно-овочевої начинки створюють відчуття тепла, свіжості й світла. Страва, що символізує енергію сонця та радість життя."
     },
     "price": {
@@ -1184,10 +1252,12 @@
     "image": null,
     "name": {
       "en": "Spicy Yarilo with cold-smoked duck breast",
+      "es": "Yarilo picante con magret de pato ahumado en frío",
       "ua": "Ярило Пряний з Качиною грудкою холодного копчення"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1205,10 +1275,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Signature spicy Yarilo with basturma, cherry tomatoes and chili pepper",
+      "es": "Yarilo picante de la casa con basturma, tomates cherry y guindilla",
       "ua": "Ярило фірмовий гострий з бастурмою, помідорами Черрі та перцем Чилі"
     },
     "description": {
       "en": "A signature khachapuri shaped like an eight-pointed star that combines Caucasian character with sunny energy. Inside are spiced basturma, juicy cherry tomatoes, hot chili pepper and melted sulguni cheese. Crispy dough, a rich aroma of spices and a light fiery kick create a true explosion of emotions. A dish that awakens the appetite and lights up your inner sun.",
+      "es": "Un jachapuri de autor con forma de estrella de ocho puntas que combina el carácter caucásico con la energía solar. Por dentro, basturma especiada, jugosos tomates cherry, guindilla picante y queso suluguni fundido. La masa crujiente, el intenso aroma de las especias y un ligero toque ardiente crean una auténtica explosión de emociones. Un plato que despierta el apetito y enciende tu sol interior.",
       "ua": "Авторський хачапурі у формі восьмипроменевої зірки, що поєднує кавказький характер і сонячну енергію. Усередині — пряна бастурма, соковиті чері томати, гострий перець чилі та розтоплений сир сулугуні. Хрустке тісто, насичений аромат спецій і легкий вогонь смаку створюють справжній вибух емоцій. Страва, що пробуджує апетит і запалює внутрішнє сонце"
     },
     "price": {
@@ -1235,10 +1307,12 @@
     },
     "name": {
       "en": "Signature Yarilo with Camembert and cherry tomatoes",
+      "es": "Yarilo de la casa con camembert y tomates cherry",
       "ua": "Ярило фірмовий з сиром Камамбер та помідорами Черрі"
     },
     "description": {
       "en": "A signature dish shaped like an eight-pointed star, a symbol of the sun and warmth. Inside is a refined blend of Camembert, sulguni and mozzarella with juicy cherry tomatoes. Black sesame adds a delicate nutty note and thyme a gentle Mediterranean aroma. As it bakes, the cheeses melt into a velvety texture, and each ray of the khachapuri radiates flavor and light — a true culinary legend of the sun.",
+      "es": "Un plato de autor con forma de estrella de ocho puntas, símbolo del sol y la calidez. Por dentro, una refinada mezcla de camembert, suluguni y mozzarella con jugosos tomates cherry. El sésamo negro aporta una delicada nota a nuez, y el tomillo, un suave aroma mediterráneo. Al hornearse, los quesos se funden en una textura aterciopelada, y cada rayo del jachapuri irradia sabor y luz: una auténtica leyenda culinaria del sol.",
       "ua": "Авторська страва у формі восьмипроменевої зірки, що символізує сонце й тепло. Усередині — вишукане поєднання сирів Камамбер, сулугуні та моцарели, доповнене соковитими томатами чері. Чорний кунжут надає делікатного горіхового присмаку, а тім’ян — ніжного середземноморського аромату. Під час випікання сири тануть, утворюючи оксамитову текстуру, а кожен промінь хачапурі випромінює смак і світло — справжня кулінарна легенда сонця"
     },
     "price": {

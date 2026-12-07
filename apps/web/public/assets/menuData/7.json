@@ -4,10 +4,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Shashlik",
+      "es": "Shashlik",
       "ua": "Шашлична"
     },
     "description": {
       "en": "Thin dough with tomato sauce, tomatoes, juicy charcoal-grilled pork or chicken, stretchy mozzarella and champignons. Topped with bell pepper, pesto and fresh basil. A hearty, fragrant and rich pizza with a smoky accent.",
+      "es": "Masa fina con salsa de tomate, tomates, jugoso cerdo o pollo a la brasa, mozzarella elástica y champiñones. Coronada con pimiento, pesto y albahaca fresca. Una pizza contundente, aromática e intensa con un toque ahumado.",
       "ua": "Тонке тісто з томатним соусом, томатами, соковитою свининою або куркою з мангалу, тягучою моцарелою та шампіньйонами. Доповнена болгарським перцем, соусом песто та свіжим базиліком. Ситна, ароматна й насичена піца з димним акцентом."
     },
     "price": {
@@ -31,10 +33,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Pepperoni",
+      "es": "Pepperoni",
       "ua": "Пепероні"
     },
     "description": {
       "en": "The classic combination of salami, stretchy mozzarella and tomato sauce on a thin golden crust. Piquant, fragrant and loved by many.",
+      "es": "La combinación clásica de salami, mozzarella elástica y salsa de tomate sobre una fina base dorada. Picante, aromática y querida por muchos.",
       "ua": "Класичне поєднання салямі, тягучої моцарели та томатного соусу на тонкому рум’яному тісті. Пікантна, ароматна й улюблена багатьма."
     },
     "price": {
@@ -68,10 +72,12 @@
     },
     "name": {
       "en": "Four cheese",
+      "es": "Cuatro quesos",
       "ua": "Чотири сири"
     },
     "description": {
       "en": "A blend of mozzarella, Dor Blue, sulguni and feta on soft dough with cheese sauce. Topped with walnuts, grapes, redcurrants and honey with chili pepper, with a fragrant touch of rosemary. A rich, contrasting and elegant pizza for true gourmets.",
+      "es": "Una mezcla de mozzarella, Dor Blue, suluguni y feta sobre masa suave con salsa de queso. Coronada con nueces, uvas, grosellas rojas y miel con guindilla, con un aromático toque de romero. Una pizza intensa, llena de contrastes y elegante para verdaderos gourmets.",
       "ua": "Поєднання моцарели, дорблю, сулугуні та фети на ніжному тісті з сирним соусом. Доповнена волоським горіхом, виноградом, порічкою та медом із перцем чилі, з ароматним акцентом розмарину. Насичена, контрастна й елегантна піца для справжніх гурманів."
     },
     "price": {
@@ -95,10 +101,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Vegetable pizza on lavash",
+      "es": "Pizza vegetal sobre lavash",
       "ua": "Овочева на лаваші"
     },
     "description": {
       "en": "A light, fragrant pizza on a thin lavash base. The topping combines juicy tomatoes, bell pepper, mushrooms and soft mozzarella. Tomato sauce adds richness, pesto a spicy Mediterranean aroma, and fresh basil completes the composition. A bright, light and very appetizing dish.",
+      "es": "Una pizza ligera y aromática sobre una fina base de lavash. La cobertura combina jugosos tomates, pimiento, setas y suave mozzarella. La salsa de tomate aporta intensidad, el pesto un especiado aroma mediterráneo, y la albahaca fresca completa la composición. Un plato vivo, ligero y muy apetitoso.",
       "ua": "Легка та ароматна піца на тонкій основі з лаваша. Начинка поєднує соковиті томати, болгарський перець, гриби та ніжну моцарелу. Томатний соус додає насиченості, песто — пряного середземноморського аромату, а свіжий базилік завершує смакову композицію. Яскрава, легка й дуже апетитна страва."
     },
     "price": {
@@ -125,10 +133,12 @@
     },
     "name": {
       "en": "Salami",
+      "es": "Salami",
       "ua": "Салямі"
     },
     "description": {
       "en": "Thin golden dough with tomato sauce, juicy tomatoes, salami and stretchy mozzarella. Topped with bell pepper, pesto, Parmesan and fresh basil. Bright, fragrant and full of flavor.",
+      "es": "Fina masa dorada con salsa de tomate, jugosos tomates, salami y mozzarella elástica. Coronada con pimiento, pesto, parmesano y albahaca fresca. Viva, aromática y llena de sabor.",
       "ua": "Тонке рум’яне тісто з томатним соусом, соковитими томатами, салямі та тягучою моцарелою. Доповнена болгарським перцем, соусом песто, пармезаном і свіжим базиліком. Яскрава, ароматна та насичена смаком."
     },
     "price": {
@@ -155,10 +165,12 @@
     },
     "name": {
       "en": "Chili",
+      "es": "Chili",
       "ua": "Чилі"
     },
     "description": {
       "en": "A piquant pizza with salami, cherry tomatoes, hot chili pepper and red pepper. Topped with stretchy mozzarella, garlic, green and black olives and fresh arugula. Bright, fragrant and fiery.",
+      "es": "Una pizza picante con salami, tomates cherry, guindilla y pimiento rojo. Coronada con mozzarella elástica, ajo, aceitunas verdes y negras y rúcula fresca. Viva, aromática y ardiente.",
       "ua": "Пікантна піца з салямі, томатами чері, гострим перцем чилі та червоним перцем. Доповнена тягучою моцарелою, часником, оливками, маслинами та свіжою руколою. Яскрава, ароматна й вогняна на смак."
     },
     "price": {
@@ -185,10 +197,12 @@
     },
     "name": {
       "en": "Philadelphia",
+      "es": "Philadelphia",
       "ua": "Філадельфія"
     },
     "description": {
       "en": "Soft dough with cream sauce, lightly salted salmon and creamy Philadelphia cheese. Topped with pesto, olives and fresh basil. A delicate, fragrant and elegant pizza with a sea accent.",
+      "es": "Masa suave con salsa de nata, salmón ligeramente salado y cremoso queso Philadelphia. Coronada con pesto, aceitunas y albahaca fresca. Una pizza delicada, aromática y elegante con un toque marino.",
       "ua": "Ніжне тісто з вершковим соусом, слабо солоною сьомгою та кремовим сиром «Філадельфія». Доповнена соусом песто, оливками та свіжим базиліком. Ніжна, ароматна й елегантна піца з морським акцентом."
     },
     "price": {
@@ -212,10 +226,12 @@
     "image": null,
     "name": {
       "en": "Prawn",
+      "es": "De langostinos",
       "ua": "Креветкова"
     },
     "description": {
       "en": "Tiger prawns, tomato sauce, mozzarella, olives, capers, basil, dill",
+      "es": "Langostinos tigre, salsa de tomate, mozzarella, aceitunas, alcaparras, albahaca, eneldo",
       "ua": "Креветка тигрова, томатний соус, моцарела, оливки, каперси, базилік, кріп"
     },
     "price": {
@@ -242,10 +258,12 @@
     },
     "name": {
       "en": "Seafood",
+      "es": "Marisco",
       "ua": "З морепродуктами"
     },
     "description": {
       "en": "Juicy cherry tomatoes, black olives, red onion and quail eggs on a garlic sauce base. Topped with Parmesan, mozzarella, arugula, lime and sesame. A bright, fragrant and harmonious pizza with a sea character.",
+      "es": "Jugosos tomates cherry, aceitunas negras, cebolla morada y huevos de codorniz sobre una base de salsa de ajo. Coronada con parmesano, mozzarella, rúcula, lima y sésamo. Una pizza viva, aromática y armoniosa con carácter marino.",
       "ua": "Соковиті томати чері, маслини, червона цибуля та перепелині яйця на основі з часниковим соусом. Доповнена пармезаном, моцарелою, руколою, лаймом і кунжутом. Яскрава, ароматна та гармонійна піца з морським характером."
     },
     "price": {
@@ -269,10 +287,12 @@
     "image": null,
     "name": {
       "en": "Mare Verde",
+      "es": "Mare Verde",
       "ua": "Маре Верде"
     },
     "description": {
       "en": "A delicate combination of lightly salted Norwegian salmon, avocado and juicy tomatoes on a cream sauce base. Topped with Parmesan, mozzarella and fresh arugula. Elegant, light and full of Mediterranean notes.",
+      "es": "Una delicada combinación de salmón noruego ligeramente salado, aguacate y jugosos tomates sobre una base de salsa de nata. Coronada con parmesano, mozzarella y rúcula fresca. Elegante, ligera y llena de notas mediterráneas.",
       "ua": "Ніжне поєднання слабо солоного норвезького лосося, авокадо та соковитих помідорів на основі вершкового соусу. Доповнена пармезаном, моцарелою та свіжою руколою. Елегантна, легка й насичена середземноморськими нотами."
     },
     "price": {
@@ -299,10 +319,12 @@
     },
     "name": {
       "en": "Prosciutto",
+      "es": "Prosciutto",
       "ua": "Прошутто"
     },
     "description": {
       "en": "Thin dough with tomato sauce, juicy tomatoes, prosciutto and stretchy mozzarella. Topped with feta, sun-dried tomatoes, Parmesan and fresh arugula. Refined, fragrant and well balanced.",
+      "es": "Masa fina con salsa de tomate, jugosos tomates, prosciutto y mozzarella elástica. Coronada con feta, tomates secos, parmesano y rúcula fresca. Refinada, aromática y bien equilibrada.",
       "ua": "Тонке тісто з томатним соусом, соковитими томатами, прошутто та тягучою моцарелою. Доповнена фетою, в’яленими томатами, пармезаном і свіжою руколою. Вишукана, ароматна та збалансована за смаком."
     },
     "price": {
@@ -326,10 +348,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Mushroom",
+      "es": "De setas",
       "ua": "Грибна"
     },
     "description": {
       "en": "Soft thin dough with cream sauce, champignons, stretchy mozzarella and black olives, topped with fresh parsley and arugula. Fragrant, juicy and well balanced.",
+      "es": "Masa fina y suave con salsa de nata, champiñones, mozzarella elástica y aceitunas negras, coronada con perejil fresco y rúcula. Aromática, jugosa y bien equilibrada.",
       "ua": "Ніжне тонке тісто з вершковим соусом, печерицями, тягучою моцарелою та маслинами, доповнене свіжою петрушкою й руколою. Ароматна, соковита та збалансована за смаком."
     },
     "price": {
@@ -356,10 +380,12 @@
     },
     "name": {
       "en": "Kids’ pizza",
+      "es": "Pizza infantil",
       "ua": "Дитяча"
     },
     "description": {
       "en": "A sweet pizza on a Nutella base with colorful M&M’s, soft marshmallows, cookie crumbs, pistachios and fresh redcurrants. Fairy-tale sweet and loved by kids.",
+      "es": "Una pizza dulce sobre base de Nutella con coloridos M&M’s, suaves malvaviscos, migas de galleta, pistachos y grosellas rojas frescas. Dulce como un cuento y querida por los niños.",
       "ua": "Солодка піца на основі Nutella з яскравими M&M’s, ніжними маршмелоу, крихтами печива, фісташками та свіжою червоною порічкою. Казково солодка й улюблена дітьми."
     },
     "price": {

@@ -7,10 +7,12 @@
     },
     "name": {
       "en": "Dor Blue",
+      "es": "Dor Blue",
       "ua": "Дорблю"
     },
     "description": {
       "en": "A delicate cream sauce with the piquant taste of noble blue mold. Made from Dorblu blue cheese and cream, with white wine and spices. Goes perfectly with meat, steaks, pasta, potatoes or vegetables, giving dishes a refined creamy, slightly salty taste.",
+      "es": "Una delicada salsa de nata con el sabor picante del noble moho azul. Elaborada con queso azul Dorblu y nata, con vino blanco y especias. Combina perfectamente con carne, filetes, pasta, patatas o verduras, y da a los platos un refinado sabor cremoso y ligeramente salado.",
       "ua": "Ніжний вершковий соус із пікантним смаком благородної плісняви. Готується з блакитного сиру Dorblu, вершків, з додаванням білого вина та спецій. Ідеально поєднується з м’ясом, стейками, пастою, картоплею чи овочами, надаючи стравам витонченого вершково-солонуватого смаку."
     },
     "price": {
@@ -34,10 +36,12 @@
     "image": null,
     "name": {
       "en": "Bazhe (walnut and garlic)",
+      "es": "Bazhe (nuez y ajo)",
       "ua": "Баже (горіхово-часниковий)"
     },
     "description": {
       "en": "A traditional Georgian sauce of ground walnuts, garlic and spices. Delicate, fragrant and rich, it complements meat, poultry and vegetables perfectly.",
+      "es": "Una salsa tradicional georgiana de nueces molidas, ajo y especias. Delicada, aromática y rica, complementa a la perfección carnes, aves y verduras.",
       "ua": "Традиційний грузинський соус з мелених волоських горіхів, часнику та спецій. Ніжний, ароматний і насичений, ідеально доповнює м’ясо, птицю та овочі."
     },
     "price": {
@@ -64,10 +68,12 @@
     },
     "name": {
       "en": "Guacamole",
+      "es": "Guacamole",
       "ua": "Гуакамоле"
     },
     "description": {
       "en": "A traditional Mexican sauce of soft ripe avocado and cream cheese with lime juice, garlic, cilantro and spices. It has a delicate creamy consistency, a fresh aroma and a light piquancy. Ideal with meat, fish, toast or as a dip on its own.",
+      "es": "Una salsa tradicional mexicana de aguacate maduro y suave con queso crema, zumo de lima, ajo, cilantro y especias. Tiene una delicada consistencia cremosa, un aroma fresco y un ligero toque picante. Ideal con carne, pescado, tostadas o para mojar.",
       "ua": "Традиційний мексиканський соус із м’якого стиглого авокадо, вершкового крем-сиру з додаванням лаймового соку, часнику, кінзи та спецій. Має ніжну кремову консистенцію, свіжий аромат і легку пікантність. Ідеально підходить до м’яса, риби, тостів або як самостійна закуска."
     },
     "price": {
@@ -94,10 +100,12 @@
     },
     "name": {
       "en": "Narsharab (pomegranate)",
+      "es": "Narsharab (granada)",
       "ua": "Наршараб"
     },
     "description": {
       "en": "A thick, fragrant pomegranate sauce made by reducing fresh pomegranate juice to a concentrated, sweet-and-sour consistency. It has a rich dark burgundy color and a bright taste with a light tang and fruity notes. Goes beautifully with meat, poultry, fish, cheeses and vegetables, adding a refined oriental aroma.",
+      "es": "Una salsa de granada espesa y aromática, elaborada reduciendo zumo fresco de granada hasta lograr una consistencia concentrada y agridulce. Tiene un intenso color burdeos oscuro y un sabor vivo con un ligero toque ácido y notas frutales. Combina de maravilla con carnes, aves, pescados, quesos y verduras, y aporta un refinado aroma oriental.",
       "ua": "Густий, ароматний гранатовий соус. Його готують шляхом уварювання свіжого гранатового соку до концентрованої, кисло-солодкої консистенції. Має насичений темно-бордовий колір, яскравий смак із легкою кислинкою та фруктовими нотками. Чудово поєднується з м’ясом, птицею, рибою, сирами та овочами, додаючи стравам вишуканого східного аромату"
     },
     "price": {
@@ -124,10 +132,12 @@
     },
     "name": {
       "en": "Honey mustard",
+      "es": "Miel y mostaza",
       "ua": "Медово-гірчичний"
     },
     "description": {
       "en": "A delicate yet piquant sauce that combines the sweetness of honey with the heat of mustard.\nIt has a pleasant aroma, a golden color and a balanced taste — sweet, spicy and slightly tangy at once.\nIdeal with meat, chicken, cheeses, salads or as a marinade for roasting.",
+      "es": "Una salsa delicada pero picante que combina el dulzor de la miel con el picor de la mostaza.\nTiene un aroma agradable, un color dorado y un sabor equilibrado: dulce, picante y ligeramente ácido a la vez.\nIdeal con carne, pollo, quesos, ensaladas o como marinada para asar.",
       "ua": "Ніжний і водночас пікантний соус, у якому поєднуються солодкість меду та гострота гірчиці.\nМає приємний аромат, золотистий колір і збалансований смак — одночасно солодкий, гострий і з легкою кислинкою.\nІдеально підходить до м’яса, курки, сирів, салатів або як маринад для запікання."
     },
     "price": {
@@ -154,10 +164,12 @@
     },
     "name": {
       "en": "Blueberry",
+      "es": "Arándanos",
       "ua": "Чорничний"
     },
     "description": {
       "en": "A fragrant fruit sauce of blueberries with sugar, dry red wine, a cinnamon stick and chili pepper. It has a rich dark purple color, a delicate texture and a pleasant sweet-and-sour taste with a light berry freshness. Goes well with meat, duck, cheese or steaks as well as with crêpes, desserts and ice cream, adding refinement and the bright aroma of summer.",
+      "es": "Una aromática salsa de arándanos con azúcar, vino tinto seco, una rama de canela y guindilla. Tiene un intenso color morado oscuro, una textura delicada y un agradable sabor agridulce con una ligera frescura de bayas. Combina bien con carne, pato, queso o filetes, así como con crepes, postres y helado, y aporta refinamiento y el vivo aroma del verano.",
       "ua": "Ароматний фруктовий соус із чорниці, з додаванням цукру, сухого червоного вина, палички кориці та перцю чилі. Має насичений темно-фіолетовий колір, ніжну текстуру та приємний солодко-кислий смак із легкою ягідною свіжістю. Чудово поєднується як із м’ясом, качкою, сиром чи стейками, так і з млинцями, десертами та морозивом, додаючи стравам витонченості й яскравого аромату літа."
     },
     "price": {
@@ -184,10 +196,12 @@
     },
     "name": {
       "en": "Satsebeli",
+      "es": "Satsebeli",
       "ua": "Сацебелі"
     },
     "description": {
       "en": "A traditional Georgian sauce with a rich aroma and a spicy taste. It is made from ripe tomatoes, garlic, cilantro, red pepper and spices. Satsebeli is served with meat, fish or vegetables — it adds piquancy and freshness and brings out their flavor.",
+      "es": "Una salsa tradicional georgiana de aroma intenso y sabor picante. Se elabora con tomates maduros, ajo, cilantro, pimiento rojo y especias. La satsebeli se sirve con carne, pescado o verduras: aporta picante y frescura y realza su sabor.",
       "ua": "Це традиційний грузинський соус із насиченим ароматом та пряним смаком. Його готують із стиглих помідорів, часнику, кінзи, червоного перцю та спецій. Сацебелі подають до м’яса, риби або овочів — він додає стравам пікантності та свіжості, підкреслюючи їхній смак."
     },
     "price": {
@@ -214,10 +228,12 @@
     },
     "name": {
       "en": "Creamy spinach",
+      "es": "Espinacas a la crema",
       "ua": "Вершково-шпинатний"
     },
     "description": {
       "en": "A delicate sauce of stewed spinach on a base of cream and garlic. It has a pleasant green hue, a creamy texture and a harmonious blend of mild creamy taste and the light freshness of spinach.\nGoes well with pasta, chicken, fish, potatoes or vegetables, adding a refined aroma and richness.",
+      "es": "Una delicada salsa de espinacas guisadas con base de nata y ajo. Tiene un agradable tono verde, una textura cremosa y una armoniosa mezcla de suave sabor cremoso y la ligera frescura de las espinacas.\nCombina bien con pasta, pollo, pescado, patatas o verduras, y aporta un aroma refinado y riqueza.",
       "ua": "Ніжний соус із тушкованого шпинату, приготований на основі вершків та часнику. Має приємний зелений відтінок, кремову текстуру та гармонійне поєднання м’якого вершкового смаку з легкою свіжістю шпинату.\nЧудово пасує до пасти, курки, риби, картоплі чи овочів, надаючи стравам витонченого аромату й насиченості."
     },
     "price": {
@@ -244,10 +260,12 @@
     },
     "name": {
       "en": "Cream",
+      "es": "Nata",
       "ua": "Вершковий"
     },
     "description": {
       "en": "A delicate, fragrant cream-based sauce with white wine and garlic. It has a soft creamy consistency, a pleasant creamy taste and a delicate aroma. Ideal with pasta, meat, fish, vegetables or potatoes, adding tenderness and richness.",
+      "es": "Una salsa delicada y aromática a base de nata con vino blanco y ajo. Tiene una consistencia suave y cremosa, un agradable sabor a nata y un aroma delicado. Ideal con pasta, carne, pescado, verduras o patatas, aporta ternura y riqueza.",
       "ua": "Ніжний і ароматний соус на основі вершків, з додаванням білого вина та часнику. Має м’яку кремову консистенцію, приємний вершковий смак і делікатний аромат. Ідеально поєднується з пастою, м’ясом, рибою, овочами або картоплею, додаючи стравам ніжності та насиченості"
     },
     "price": {
@@ -274,10 +292,12 @@
     },
     "name": {
       "en": "Cranberry",
+      "es": "Arándano rojo",
       "ua": "Журавлинний"
     },
     "description": {
       "en": "A fragrant sauce of fresh cranberries with sugar.\nIt has a bright ruby color, a pleasant sweet-and-sour taste and a light fruity aroma.\nIdeal with meat, especially turkey, duck or pork, as well as with cheese and desserts, adding a festive taste and refinement.",
+      "es": "Una aromática salsa de arándanos rojos frescos con azúcar.\nTiene un vivo color rubí, un agradable sabor agridulce y un ligero aroma frutal.\nIdeal con carne, sobre todo pavo, pato o cerdo, así como con queso y postres, aporta un sabor festivo y refinamiento.",
       "ua": "Ароматний соус із свіжої журавлини, з додаванням цукру.\nМає яскравий рубіновий колір, приємний кисло-солодкий смак і легкий фруктовий аромат.\nІдеально поєднується з м’ясом, особливо індичкою, качкою чи свининою, а також із сиром і десертами, надаючи стравам святкового смаку та витонченості."
     },
     "price": {
@@ -304,10 +324,12 @@
     },
     "name": {
       "en": "Adjika",
+      "es": "Adjika",
       "ua": "Аджика"
     },
     "description": {
       "en": "A traditional spicy Caucasian paste-sauce made from chili peppers, tomatoes, sweet peppers, garlic, salt, herbs and spices. It has a bright red color, a rich aroma and a hot, salty taste with distinct spice notes. Ideal with meat, fish, vegetables, bread and as a seasoning for soups, adding heat and the aroma of the Caucasus.",
+      "es": "Una tradicional pasta-salsa picante caucásica elaborada con guindillas, tomates, pimientos dulces, ajo, sal, hierbas y especias. Tiene un vivo color rojo, un aroma intenso y un sabor picante y salado con marcadas notas especiadas. Ideal con carne, pescado, verduras, pan y como condimento para sopas, aporta picante y el aroma del Cáucaso.",
       "ua": "Традиційна кавказька гостра паста-соус, приготована з перцю чилі, помідорів, солодкого перцю, часнику, солі, зелені та прянощів. Має яскраво-червоний колір, насичений аромат і пекучо-солоний смак із виразними нотами спецій. Ідеально підходить до м’яса, риби, овочів, хліба та як приправа до перших страв, надаючи їм гостроти й аромату Кавказу."
     },
     "price": {
@@ -334,10 +356,12 @@
     },
     "name": {
       "en": "Cheese and garlic",
+      "es": "Queso y ajo",
       "ua": "Сирно-часниковий"
     },
     "description": {
       "en": "A fragrant sauce of sulguni cheese, sour cream, matsoni and fresh garlic.\nIt has a thick creamy consistency, a rich cheesy taste and a pleasant garlicky kick.\nGoes well with meat, chicken, vegetables, potatoes, pasta or toast, adding tenderness and a distinct aroma.",
+      "es": "Una aromática salsa de queso suluguni, crema agria, matsoni y ajo fresco.\nTiene una consistencia espesa y cremosa, un intenso sabor a queso y un agradable toque de ajo.\nCombina bien con carne, pollo, verduras, patatas, pasta o tostadas, y aporta ternura y un aroma marcado.",
       "ua": "Ароматний соус із сиру сулугуні, сметани, мацоні та свіжого часнику.\nМає густу кремову консистенцію, насичений сирний смак і приємну часникову гостроту.\nЧудово поєднується з м’ясом, куркою, овочами, картоплею, пастою або тостами, додаючи стравам ніжності та виразного аромату."
     },
     "price": {
@@ -364,10 +388,12 @@
     },
     "name": {
       "en": "Tkemali",
+      "es": "Tkemali",
       "ua": "Ткемалі"
     },
     "description": {
       "en": "A traditional Georgian sauce of sour plums (tkemali), garlic, herbs, hot pepper and aromatic herbs, including cilantro, dill and mint.\nIt has a rich sour-and-spicy taste and a bright aroma; its color ranges from green to burgundy depending on the plum variety.\nIdeal with meat, shashlik, poultry, potatoes or bread, adding a distinct oriental piquancy.",
+      "es": "Una salsa tradicional georgiana de ciruelas ácidas (tkemali), ajo, hierbas, guindilla y hierbas aromáticas como cilantro, eneldo y menta.\nTiene un intenso sabor ácido y picante y un aroma vivo; su color va del verde al burdeos según la variedad de ciruela.\nIdeal con carne, shashlik, aves, patatas o pan, aporta un marcado toque picante oriental.",
       "ua": "Традиційний грузинський соус із кислих слив (ткемалі), часнику, зелені, гострого перцю та пряних трав, зокрема кінзи, кропу й м’яти.\nМає насичений кисло-гострий смак і яскравий аромат, колір варіюється від зеленого до бордового залежно від сорту слив.\nІдеально підходить до м’яса, шашлику, птиці, картоплі чи хліба, додаючи стравам виразної східної пікантності."
     },
     "price": {
@@ -394,10 +420,12 @@
     },
     "name": {
       "en": "Tomato with herbs",
+      "es": "Tomate con hierbas",
       "ua": "Томатний з зеленню"
     },
     "description": {
       "en": "A classic sauce of ripe tomatoes with garlic, onion and fresh herbs. It has a rich red color, a pleasant herbal aroma and a balanced sweet-and-sour taste. Goes well with meat, fish and vegetables.",
+      "es": "Una salsa clásica de tomates maduros con ajo, cebolla y hierbas frescas. Tiene un intenso color rojo, un agradable aroma a hierbas y un sabor agridulce equilibrado. Combina bien con carne, pescado y verduras.",
       "ua": "Класичний соус на основі стиглих помідорів, із додаванням часнику, цибулі та свіжої зелені. Має насичений червоний колір, приємний аромат трав і збалансований кисло-солодкий смак. Чудово підходить до м’яса, риби, овочів."
     },
     "price": {
@@ -424,10 +452,12 @@
     },
     "name": {
       "en": "White garlic",
+      "es": "Ajo blanca",
       "ua": "Білий часниковий"
     },
     "description": {
       "en": "A delicate sauce of sour cream, mayonnaise and matsoni with fresh garlic, lemon juice and salt. It has a light color, a thick consistency, a pleasant aroma and a balanced taste — fresh, creamy and piquant at once. Ideal with meat, poultry, potatoes, vegetables, pizza or seafood, bringing out the flavor of dishes with a light kick.",
+      "es": "Una delicada salsa de crema agria, mayonesa y matsoni con ajo fresco, zumo de limón y sal. Tiene un color claro, una consistencia espesa, un aroma agradable y un sabor equilibrado: fresco, cremoso y picante a la vez. Ideal con carne, aves, patatas, verduras, pizza o marisco, realza el sabor de los platos con un ligero toque.",
       "ua": "Ніжний соус на основі сметани, майонезу та мацоні з додаванням свіжого часнику, лимонного соку, солі. Має світлий колір, густу консистенцію, приємний аромат і збалансований смак — одночасно свіжий, вершковий і пікантний. Ідеально підходить до м’яса, птиці, картоплі, овочів, піци чи морепродуктів, підкреслюючи смак страв і додаючи легку гостроту."
     },
     "price": {

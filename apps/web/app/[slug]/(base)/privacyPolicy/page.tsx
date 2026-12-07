@@ -9,5 +9,6 @@ export default async function PrivacyPolicy(
 ) {
   const lang = (await props.params).slug;
 
-  return <main>{lang === 'en' ? <PrivacyPolicyEn /> : <PrivacyPolicyUa />}</main>;
+  // No Spanish legal text yet: `es` shows the English policy.
+  return <main>{lang === 'ua' ? <PrivacyPolicyUa /> : <PrivacyPolicyEn />}</main>;
 }

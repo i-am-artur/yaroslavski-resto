@@ -4,10 +4,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Khash with pickles, radish, cheese and lavash",
+      "es": "Khash con encurtidos, rábano, queso y lavash",
       "ua": "Хаш з соліннями, редисом, сиром та лавашем"
     },
     "description": {
       "en": "A traditional Caucasian dish of beef shanks simmered into a clear, rich broth. Served hot with garlic, herbs and lavash. Rich, nourishing and restorative — a dish that warms the body and restores strength.",
+      "es": "Un plato tradicional caucásico de patas de ternera cocidas a fuego lento hasta obtener un caldo claro y sabroso. Se sirve caliente con ajo, hierbas y lavash. Sabroso, nutritivo y reconstituyente: un plato que calienta el cuerpo y repone fuerzas.",
       "ua": "Традиційна кавказька страва з яловичих ніжок, зварених до прозорого наваристого бульйону. Подається гарячим із часником, зеленню та лавашем. Насичений, поживний і відновлювальний — страва, що зігріває тіло й додає сили"
     },
     "price": {
@@ -34,10 +36,12 @@
     },
     "name": {
       "en": "Borscht with sour cream, pampushky buns, garlic and salo",
+      "es": "Borsch con crema agria, panecillos pampushky, ajo y salo",
       "ua": "Борщ зі сметаною, пампушками, часником та салом"
     },
     "description": {
       "en": "Classic Ukrainian borscht with a rich beetroot flavor, generously seasoned with vegetables and spices. Served hot with a spoonful of thick sour cream and fragrant salo minced with garlic — for a true taste of home and warmth.",
+      "es": "Borsch ucraniano clásico con un intenso sabor a remolacha, generosamente aderezado con verduras y especias. Se sirve caliente con una cucharada de espesa crema agria y aromático salo picado con ajo, para un auténtico sabor a hogar y calidez.",
       "ua": "Класичний український борщ із насиченим буряковим смаком, щедро приправлений овочами та спеціями. Подається гарячим із ложкою густої сметани та ароматним салом, перекрученим із часником — для справжнього домашнього смаку й тепла."
     },
     "price": {
@@ -64,10 +68,12 @@
     },
     "name": {
       "en": "Green borscht with egg and sour cream",
+      "es": "Borsch verde con huevo y crema agria",
       "ua": "Борщ зелений з яйцем та сметаною"
     },
     "description": {
       "en": "Spring Ukrainian borscht cooked in a fragrant duck broth. It contains sorrel, nettle, wild garlic and spinach — a source of freshness and vitamins. Served with half a boiled egg and a spoonful of homemade sour cream — the tender, fragrant and homely taste of spring.",
+      "es": "Borsch ucraniano de primavera cocinado en un aromático caldo de pato. Lleva acedera, ortiga, ajo de oso y espinacas: una fuente de frescura y vitaminas. Se sirve con medio huevo cocido y una cucharada de crema agria casera: el sabor tierno, aromático y casero de la primavera.",
       "ua": "Весняний український борщ, зварений на ароматному бульйоні з уточки. У його складі щавель, кропива, черемша та шпинат — джерело свіжості й вітамінів. Подається з половинкою вареного яйця та ложкою домашньої сметани — ніжний, запашний і по-домашньому щирий смак весни."
     },
     "price": {
@@ -94,10 +100,12 @@
     },
     "name": {
       "en": "Fish soup with Norwegian salmon",
+      "es": "Sopa de pescado con salmón noruego",
       "ua": "Юшка з норвезьким лососем"
     },
     "description": {
       "en": "A delicate, fragrant soup in a light vegetable broth with large pieces of Norwegian salmon. It has a subtle creamy note enriched with herbs and spices. Served hot — refined, filling and yet light, for true lovers of fish.",
+      "es": "Una sopa delicada y aromática en un ligero caldo de verduras con grandes trozos de salmón noruego. Tiene una sutil nota cremosa enriquecida con hierbas y especias. Se sirve caliente: refinada, saciante y a la vez ligera, para los verdaderos amantes del pescado.",
       "ua": "Ніжна ароматна страва на легкому овочевому бульйоні, з великими шматочками норвезького лосося. Має делікатний вершковий присмак, збагачений зеленню та спеціями. Подається гарячою — вишукана, ситна й водночас легка страва для справжніх поціновувачів риби."
     },
     "price": {
@@ -121,10 +129,12 @@
     "image": "1.jpg",
     "name": {
       "en": "“Hetmanska” fish soup with sturgeon and Norwegian salmon",
+      "es": "Sopa de pescado «Hetmanska» con esturión y salmón noruego",
       "ua": "Юшка \"Гетьманська\" з осетром та норвезьким лососем"
     },
     "description": {
       "en": "A rich, fragrant broth with tender pieces of sturgeon and lightly salted Norwegian salmon. The hearty, rich and noble taste of traditional Ukrainian fish soup in a modern interpretation.",
+      "es": "Un caldo rico y aromático con tiernos trozos de esturión y salmón noruego ligeramente salado. El sabor contundente, rico y noble de la sopa de pescado tradicional ucraniana en una interpretación moderna.",
       "ua": "Наваристий ароматний бульйон із ніжними шматочками осетра та слабо солоного норвезького лосося. Ситний, насичений та шляхетний смак традиційної української юшки в сучасній інтерпретації."
     },
     "price": {
@@ -151,10 +161,12 @@
     },
     "name": {
       "en": "Kharcho with veal",
+      "es": "Kharcho de ternera",
       "ua": "Харчо з телятиною"
     },
     "description": {
       "en": "A spicy Georgian soup with tender veal, rice, tomatoes and fragrant spices. Walnuts give it a special thickness and a noble flavor. Served hot with herbs — rich, warming and full of oriental aroma.",
+      "es": "Una sopa georgiana especiada con tierna ternera, arroz, tomate y especias aromáticas. Las nueces le dan una espesura especial y un sabor noble. Se sirve caliente con hierbas: rica, reconfortante y llena de aroma oriental.",
       "ua": "Пряний грузинський суп із ніжною телятиною, рисом, томатами та запашними спеціями. Волоські горіхи додають страві особливої густини та благородного смаку. Подається гарячим із зеленню — насичений, зігріваючий і по-східному ароматний"
     },
     "price": {
@@ -181,10 +193,12 @@
     },
     "name": {
       "en": "Mixed-meat solyanka with sour cream",
+      "es": "Solianka de carnes variadas con crema agria",
       "ua": "Солянка збірна зі сметаною"
     },
     "description": {
       "en": "A thick, rich soup of several kinds of meat, sausages and smoked meats in a spiced broth with tomatoes, olives and lemon. Served hot with a spoonful of sour cream — piquant, fragrant and a true highlight of the Ukrainian table.",
+      "es": "Una sopa espesa y sabrosa de varios tipos de carne, salchichas y ahumados en un caldo especiado con tomate, aceitunas y limón. Se sirve caliente con una cucharada de crema agria: picante, aromática y una verdadera estrella de la mesa ucraniana.",
       "ua": "Густий, насичений суп із кількох видів м’яса, ковбасок і копченостей на пряному бульйоні з томатами, оливками та лимоном. Подається гарячою з ложкою сметани — пікантна, ароматна й справжня окраса українського столу."
     },
     "price": {
@@ -208,10 +222,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Khashlama with lamb",
+      "es": "Khashlama de cordero",
       "ua": "Хашлама з бараниною"
     },
     "description": {
       "en": "A juicy Armenian dish of young lamb pieces stewed with vegetables, herbs and spices. The meat turns tender and fragrant, and the broth rich and spicy. Served hot — a dish that combines simplicity, heartiness and the true homemade taste of Armenia.",
+      "es": "Un jugoso plato armenio de trozos de cordero joven guisados con verduras, hierbas y especias. La carne queda tierna y aromática, y el caldo, rico y especiado. Se sirve caliente: un plato que combina sencillez, contundencia y el auténtico sabor casero de Armenia.",
       "ua": "Соковита вірменська страва, приготована зі шматочків молодої баранини, тушкованих із овочами, зеленню та спеціями. М’ясо виходить м’яким і ароматним, а бульйон — насиченим і пряним. Подається гарячою — страва, що поєднує простоту, ситність і справжній домашній смак Вірменії."
     },
     "price": {
@@ -235,10 +251,12 @@
     "image": null,
     "name": {
       "en": "Creamy soup with Norwegian salmon",
+      "es": "Sopa cremosa con salmón noruego",
       "ua": "Суп вершковий з Норвезьким Лососем"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -256,10 +274,12 @@
     "image": null,
     "name": {
       "en": "Tom Yum",
+      "es": "Tom Yum",
       "ua": "Том Ям"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -277,10 +297,12 @@
     "image": null,
     "name": {
       "en": "Cream of prawn soup",
+      "es": "Crema de langostinos",
       "ua": "Креветковий Крем-суп"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -301,10 +323,12 @@
     },
     "name": {
       "en": "Chicken giblet soup",
+      "es": "Sopa de menudillos de pollo",
       "ua": "Суп з курячими потрошками"
     },
     "description": {
       "en": "A hearty homemade soup in a fragrant chicken broth with tender giblets, vegetables and herbs. A light, nourishing and honest dish that recalls the warmth of grandma’s kitchen.",
+      "es": "Una contundente sopa casera en un aromático caldo de pollo con tiernos menudillos, verduras y hierbas. Un plato ligero, nutritivo y sincero que recuerda la calidez de la cocina de la abuela.",
       "ua": "Наваристий домашній суп на ароматному курячому бульйоні з додаванням ніжних потрошків, овочів та зелені. Легка, поживна й щира страва, що нагадує тепло бабусиної кухні."
     },
     "price": {
@@ -331,10 +355,12 @@
     },
     "name": {
       "en": "Cream of mushroom soup",
+      "es": "Crema de setas",
       "ua": "Грибний крем-суп"
     },
     "description": {
       "en": "A delicate champignon soup on a cream base. A velvety texture, subtle aroma and rich mushroom flavor. Served hot with croutons or a drop of cream — a light, refined dish for true gourmets.",
+      "es": "Una delicada sopa de champiñones con base de nata. Textura aterciopelada, aroma sutil e intenso sabor a setas. Se sirve caliente con picatostes o un toque de nata: un plato ligero y refinado para verdaderos gourmets.",
       "ua": "Ніжний суп із печериць, приготований на вершковій основі. Має оксамитову текстуру, делікатний аромат і насичений грибний смак. Подається гарячим із грінками чи краплею вершків — легка, витончена страва для справжніх гурманів"
     },
     "price": {
@@ -361,10 +387,12 @@
     },
     "name": {
       "en": "Cream of cheese soup",
+      "es": "Crema de queso",
       "ua": "Сирний крем-суп"
     },
     "description": {
       "en": "A smooth cream soup with melted cheeses, a rich aroma and a velvety texture. Light, nourishing and yet refined, served hot — a dish that warms you from the first spoonful.",
+      "es": "Una suave crema con quesos fundidos, un rico aroma y una textura aterciopelada. Ligera, nutritiva y a la vez refinada, se sirve caliente: un plato que reconforta desde la primera cucharada.",
       "ua": "Ніжний вершковий суп із розтопленими сирами, що дарує насичений аромат і оксамитову текстуру. Легкий, поживний і водночас вишуканий, подається гарячим — страва, що зігріває з першої ложки."
     },
     "price": {
@@ -391,10 +419,12 @@
     },
     "name": {
       "en": "Okroshka (cold soup) with chicken",
+      "es": "Okroshka (sopa fría) con pollo",
       "ua": "Окрошка з куркою"
     },
     "description": {
       "en": "A cool summer dish of fresh vegetables, boiled chicken and herbs. Dressed with kvass or kefir and sour cream for a light, refreshing and nourishing taste. Ideal on a hot day — filling, fresh and homely.",
+      "es": "Un fresco plato veraniego de verduras frescas, pollo cocido y hierbas. Se aliña con kvas o kéfir y crema agria para un sabor ligero, refrescante y nutritivo. Ideal en un día caluroso: saciante, fresco y casero.",
       "ua": "Прохолодна літня страва на основі свіжих овочів, вареної курки та зелені. Заправляється квасом або кефіром зі сметаною, утворюючи легкий, освіжний і поживний смак. Ідеальний вибір у спеку — ситно, свіжо й по-домашньому смачно"
     },
     "price": {
@@ -421,10 +451,12 @@
     },
     "name": {
       "en": "Okroshka (cold soup) with veal tongue",
+      "es": "Okroshka (sopa fría) con lengua de ternera",
       "ua": "Окрошка з телячим язиком"
     },
     "description": {
       "en": "A cold dish of fresh vegetables, herbs and tender boiled veal tongue. Refined in taste and pleasantly fresh, dressed with sour cream. The perfect mix of tenderness, coolness and heartiness.",
+      "es": "Un plato frío de verduras frescas, hierbas y tierna lengua de ternera cocida. De sabor refinado y agradablemente fresco, aliñado con crema agria. La mezcla perfecta de ternura, frescor y contundencia.",
       "ua": "Холодна страва на основі свіжих овочів, зелені та ніжного відварного телячого язика. Має вишуканий смак і приємну свіжість, заправляється сметаною. Ідеальне поєднання ніжності, прохолоди та ситності."
     },
     "price": {
@@ -451,10 +483,12 @@
     },
     "name": {
       "en": "Okroshka (cold soup) with Norwegian salmon and tomatoes",
+      "es": "Okroshka (sopa fría) con salmón noruego y tomate",
       "ua": "Окрошка з норвезьким лососем та помідорами"
     },
     "description": {
       "en": "An original cold dish of fresh vegetables, juicy tomatoes and tender Norwegian salmon. Light, fragrant and refined, with a pleasant tang and a gentle creamy note. A true summer update of traditional okroshka.",
+      "es": "Un original plato frío de verduras frescas, jugosos tomates y tierno salmón noruego. Ligero, aromático y refinado, con un agradable toque ácido y una suave nota cremosa. Una auténtica versión veraniega de la okroshka tradicional.",
       "ua": "Оригінальна холодна страва на основі свіжих овочів, соковитих томатів і ніжного норвезького лосося. Легка, ароматна й вишукана, з приємною кислинкою та ніжним вершковим відтінком. Справжнє літнє оновлення традиційної окрошки."
     },
     "price": {
@@ -478,10 +512,12 @@
     "image": null,
     "name": {
       "en": "Okroshka (cold soup) with duck",
+      "es": "Okroshka (sopa fría) con pato",
       "ua": "Окрошка з Качкою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -499,10 +535,12 @@
     "image": null,
     "name": {
       "en": "Okroshka (cold soup) with cold-smoked duck",
+      "es": "Okroshka (sopa fría) con pato ahumado en frío",
       "ua": "Окрошка з Качкою холодного копчення"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -520,10 +558,12 @@
     "image": null,
     "name": {
       "en": "Okroshka (cold soup) with tiger prawns and tomatoes",
+      "es": "Okroshka (sopa fría) con langostinos tigre y tomate",
       "ua": "Окрошка з Тигровими Креветками та помідорами"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -541,10 +581,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Okroshka (cold soup) with sturgeon",
+      "es": "Okroshka (sopa fría) con esturión",
       "ua": "Окрошка з осетром"
     },
     "description": {
       "en": "A refreshing cold soup on matsoni with a hint of mint, tender pieces of sturgeon, cucumbers, avocado and quail eggs. A light, modern and refined take on classic okroshka.",
+      "es": "Una refrescante sopa fría a base de matsoni con un toque de menta, tiernos trozos de esturión, pepino, aguacate y huevos de codorniz. Una versión ligera, moderna y refinada de la okroshka clásica.",
       "ua": "Освіжаючий холодний суп на мацоні з ароматом м’яти, ніжними шматочками осетра, огірками, авокадо та перепелиними яйцями. Легка, сучасна та вишукана інтерпретація класичної окрошки."
     },
     "price": {

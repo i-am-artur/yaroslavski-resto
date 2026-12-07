@@ -7,10 +7,12 @@
     },
     "name": {
       "en": "Sweet pork ribs with grilled pineapple and blueberry sauce",
+      "es": "Costillas de cerdo dulces con piña a la parrilla y salsa de arándanos",
       "ua": "Солодкі свинячі реберця з ананасом гриль та чорничним соусом"
     },
     "description": {
       "en": "A refined dish of tender pork ribs baked to a caramel crust in a fragrant honey and spice glaze. Juicy grilled pineapple adds a light tropical sweetness, while blueberry sauce deepens the flavor with fruity freshness. The mix of sweet, smoky and berry notes makes a true gastronomic symphony.",
+      "es": "Un plato refinado de tiernas costillas de cerdo horneadas hasta lograr una costra caramelizada en un aromático glaseado de miel y especias. La jugosa piña a la parrilla aporta un ligero dulzor tropical, y la salsa de arándanos intensifica el sabor con frescura frutal. La mezcla de notas dulces, ahumadas y de bayas crea una auténtica sinfonía gastronómica.",
       "ua": "Вишукана страва, де ніжні свинячі реберця запікаються до карамельної скоринки в ароматній медово-пряній глазурі. Соковитий ананас-гриль додає легку тропічну солодкість, а чорничний соус підкреслює глибину смаку й надає фруктової свіжості. Поєднання солодкого, димного та ягідного відтінків створює справжню гастрономічну симфонію."
     },
     "price": {
@@ -37,10 +39,12 @@
     },
     "name": {
       "en": "Veal steak with “Yerevan” side dish",
+      "es": "Filete de ternera con guarnición «Ereván»",
       "ua": "Стейк з телятини з гарніром \"Єреван\""
     },
     "description": {
       "en": "Veal steak marinated with rosemary and thyme, with the “Yerevan” side dish — a juicy steak of choice veal marinated in fragrant rosemary, thyme and spices, grilled to a perfect crust. Served with the “Yerevan” side — tender green beans stewed with tomatoes — and cheese and garlic sauce that adds piquancy and creamy tenderness. A harmonious dish that combines the aroma of herbs, the tenderness of the meat and bright oriental flavors.",
+      "es": "Filete de ternera marinado con romero y tomillo, con guarnición «Ereván»: un jugoso filete de ternera selecta marinado en aromático romero, tomillo y especias, asado a la parrilla hasta lograr una costra perfecta. Se sirve con la guarnición «Ereván» —tiernas judías verdes guisadas con tomate— y salsa de queso y ajo, que aporta un toque picante y ternura cremosa. Un plato armonioso que combina el aroma de las hierbas, la ternura de la carne y vivos sabores orientales.",
       "ua": "Стейк із телятини маринований з розмарином та тім’яном з гарніром «Єреван» — соковитий стейк із добірної телятини, замаринований у суміші ароматного розмарину, тім’яну та спецій, обсмажений на грилі до ідеальної скоринки. Подається з гарніром «Єреван» — ніжною спаржевою квасолею, тушкованою з томатами, і сирно-часниковим соусом, що додає пікантності й вершкової ніжності. Гармонійна страва, у якій поєднано аромат трав, м’якість м’яса та яскравість східних смаків"
     },
     "price": {
@@ -64,10 +68,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Veal tenderloin with mashed potatoes",
+      "es": "Solomillo de ternera con puré de patatas",
       "ua": "Теляча вирізка з картопляним пюре"
     },
     "description": {
       "en": "Tender, juicy veal tenderloin cooked to perfect softness, served with light, creamy mashed potatoes. A classic pairing of delicate meat and a tender side.",
+      "es": "Tierno y jugoso solomillo de ternera cocinado hasta una suavidad perfecta, servido con un puré de patatas ligero y cremoso. Una combinación clásica de carne delicada y una guarnición tierna.",
       "ua": "Ніжна соковита теляча вирізка, обсмажена до ідеальної м’якості, подається з повітряним кремовим картопляним пюре. Класичне поєднання делікатного м’яса та ніжного гарніру."
     },
     "price": {
@@ -91,10 +97,12 @@
     "image": { "thumb": "52.webp", "full": ["52b.webp"] },
     "name": {
       "en": "Veal tenderloin medallions with grilled corn",
+      "es": "Medallones de solomillo de ternera con maíz a la parrilla",
       "ua": "Медальйони з телячої вирізки з кукурудзою гриль"
     },
     "description": {
       "en": "Veal tenderloin medallions with grilled corn and Dor Blue sauce — tender pieces of veal tenderloin seared to a perfect crust that keeps the meat juicy and soft. Served with fragrant grilled corn for a light sweetness and a refined Dor Blue sauce with noble blue cheese that deepens the flavor. A harmonious mix of meat, smoke and creamy piquancy — a dish for true gourmets.",
+      "es": "Medallones de solomillo de ternera con maíz a la parrilla y salsa Dor Blue: tiernos trozos de solomillo de ternera sellados hasta lograr una costra perfecta que mantiene la carne jugosa y suave. Se sirven con aromático maíz a la parrilla, que aporta un ligero dulzor, y una refinada salsa Dor Blue con noble queso azul que intensifica el sabor. Una armoniosa mezcla de carne, humo y picante cremoso: un plato para verdaderos gourmets.",
       "ua": "Медальйони з телячої вирізки з кукурудзою-гриль і соусом «Дорблю» — ніжні шматочки телячої вирізки, обсмажені до ідеальної скоринки, що зберігає соковитість і м’якість м’яса. Подаються з ароматною кукурудзою-гриль, яка додає легку солодкість, і вишуканим соусом «Дорблю» з благородним блакитним сиром, що підкреслює глибину смаку. Гармонійне поєднання м’яса, диму та вершкової пікантності — страва для справжніх гурманів."
     },
     "price": {
@@ -118,10 +126,12 @@
     "image": null,
     "name": {
       "en": "Sturgeon with mushrooms and spinach in cream",
+      "es": "Esturión con setas y espinacas a la nata",
       "ua": "Осетр з печерицями та шпинатом у вершках"
     },
     "description": {
       "en": "Charcoal-grilled sturgeon with a side of mushrooms and spinach in cream — a refined dish in which tender sturgeon fillet is baked over charcoal to a golden crust, keeping the fish naturally juicy and noble in flavor. The side of mushrooms and spinach stewed in delicate cream adds a creamy texture and a subtle aroma. Served with cream sauce — an elegant blend of smoke, tenderness and harmonious flavor.",
+      "es": "Esturión a la brasa con guarnición de setas y espinacas a la nata: un plato refinado en el que el tierno filete de esturión se asa a la brasa hasta dorarse, conservando la jugosidad natural y el noble sabor del pescado. La guarnición de setas y espinacas guisadas en delicada nata aporta una textura cremosa y un aroma sutil. Se sirve con salsa de nata: una elegante mezcla de humo, ternura y sabor armonioso.",
       "ua": "Осетер на мангалі з гарніром із печериць та шпинату у вершках — вишукана страва, у якій ніжне філе осетра запікається на вугіллі до золотистої скоринки, зберігаючи природну соковитість і благородний смак риби. Гарнір із печериць і шпинату, тушкованих у ніжних вершках, доповнює страву кремовою текстурою й витонченим ароматом. Подається з вершковим соусом — елегантне поєднання диму, ніжності та гармонії смаку."
     },
     "price": {
@@ -145,10 +155,12 @@
     "image": { "thumb": "54.jpg", "full": ["54b.jpg"] },
     "name": {
       "en": "Salmon with grilled vegetables and pomegranate sauce",
+      "es": "Salmón con verduras a la parrilla y salsa de granada",
       "ua": "Сьомга з овочами гриль та гранатовим соусом"
     },
     "description": {
       "en": "Tender salmon fillet grilled to a golden crust that keeps the fish juicy and naturally flavorful. Served with assorted grilled vegetables — eggplant, peppers, tomatoes and zucchini — that add smoky aroma and freshness. Pomegranate sauce completes the dish with a light tang and fruity richness. A refined, harmonious dish with a bright oriental accent.",
+      "es": "Tierno filete de salmón asado a la parrilla hasta lograr una costra dorada que mantiene el pescado jugoso y con su sabor natural. Se sirve con verduras variadas a la parrilla —berenjena, pimiento, tomate y calabacín— que aportan aroma ahumado y frescura. La salsa de granada completa el plato con un ligero toque ácido y riqueza frutal. Un plato refinado y armonioso con un vivo toque oriental.",
       "ua": "Ніжне філе сьомги, обсмажене на грилі до золотистої скоринки, що зберігає соковитість і природний смак риби. Подається з асорті овочів-гриль — баклажанами, перцем, томатами та кабачками, які додають аромату диму й свіжості. Гранатовий соус завершує композицію легкою кислинкою та фруктовою насиченістю. Вишукана, гармонійна страва з яскравим акцентом Сходу."
     },
     "price": {
@@ -172,10 +184,12 @@
     "image": null,
     "name": {
       "en": "Grilled dorado with wok vegetables and cream sauce",
+      "es": "Dorada a la parrilla con verduras al wok y salsa de nata",
       "ua": "Дорадо на грилі з овочами ВОК з вершковим соусом"
     },
     "description": {
       "en": "Tender dorado grilled to a golden crust, keeping its juiciness and refined taste. Served with wok vegetables — bell pepper, cherry tomatoes, champignons and green beans — stir-fried in soy sauce with fragrant garlic. A delicate cream sauce adds softness and a harmonious aftertaste. A light, elegant mix of sea aroma, vegetable freshness and creamy tenderness.",
+      "es": "Tierna dorada asada a la parrilla hasta lograr una costra dorada, conservando su jugosidad y su sabor refinado. Se sirve con verduras al wok —pimiento, tomates cherry, champiñones y judías verdes— salteadas en salsa de soja con ajo aromático. Una delicada salsa de nata aporta suavidad y un regusto armonioso. Una mezcla ligera y elegante de aroma marino, frescura vegetal y ternura cremosa.",
       "ua": "Ніжна дорадо, обсмажена на грилі до золотої скоринки, зберігає свою соковитість і вишуканий смак. Подається з овочами WOK — болгарським перцем, томатами чері, шампіньйонами та спаржевою квасолею, обсмаженими у соєвому соусі з ароматним часником. Ніжний вершковий соус додає страві м’якості та гармонійного післясмаку. Легке, витончене поєднання морського аромату, овочевої свіжості та вершкової ніжності."
     },
     "price": {
@@ -202,10 +216,12 @@
     },
     "name": {
       "en": "Grilled mackerel with braised spinach and balsamic sauce",
+      "es": "Caballa a la parrilla con espinacas estofadas y salsa balsámica",
       "ua": "Скумбрія на грилі з припущеним шпинатом з соусом бальзамік"
     },
     "description": {
       "en": "Juicy mackerel fillet grilled to a golden crust, keeping its tender texture and smoky aroma. Served with braised spinach that adds freshness and lightness, and balsamic sauce for a refined sweet-and-sour note. A harmonious combination of the taste of the sea, greens and a noble sauce.",
+      "es": "Jugoso filete de caballa asado a la parrilla hasta lograr una costra dorada, conservando su textura tierna y su aroma ahumado. Se sirve con espinacas estofadas, que aportan frescura y ligereza, y salsa balsámica para una refinada nota agridulce. Una combinación armoniosa del sabor del mar, las hojas verdes y una salsa noble.",
       "ua": "Соковите філе скумбрії, обсмажене на грилі до золотистої скоринки, зберігає ніжну текстуру та аромат диму. Подається з припущеним шпинатом, що додає страві свіжості й легкості, та соусом бальзамік, який надає витонченої кисло-солодкої нотки. Гармонійне поєднання смаку моря, зелені та благородного соусу."
     },
     "price": {
@@ -229,10 +245,12 @@
     "image": { "thumb": "57.jpg", "full": ["57b.jpg"] },
     "name": {
       "en": "Rack of lamb with spicy sauté and adjika",
+      "es": "Costillar de cordero con salteado picante y adjika",
       "ua": "Каре баранини з гострим соте та аджикою"
     },
     "description": {
       "en": "Juicy young lamb ribs grilled to a golden-brown crust, keeping the meat tender and richly aromatic. Served with a spicy vegetable sauté — bell pepper, tomatoes, onion and spices — that adds brightness and piquancy. Homemade adjika completes the dish, bringing out the depth of the meat and giving it a true Caucasian character.",
+      "es": "Jugosas costillas de cordero joven asadas a la parrilla hasta lograr una costra dorada, manteniendo la carne tierna y muy aromática. Se sirven con un salteado picante de verduras —pimiento, tomate, cebolla y especias— que aporta viveza y picante. La adjika casera completa el plato, realza la profundidad de la carne y le da un auténtico carácter caucásico.",
       "ua": "Соковиті реберця молодої баранини, обсмажені на грилі до рум’яної скоринки, зберігають ніжність і насичений аромат м’яса. Подаються з гострим овочевим соте — болгарським перцем, томатами, цибулею та спеціями, що додають яскравості та пікантності. Домашня аджика завершує композицію, підкреслюючи глибину смаку м’яса й надаючи страві справжнього кавказького характеру."
     },
     "price": {
@@ -256,10 +274,12 @@
     "image": { "thumb": "58.jpg", "full": ["58b.jpg"] },
     "name": {
       "en": "Duck breast with caramelized pear",
+      "es": "Magret de pato con pera caramelizada",
       "ua": "Качина грудка з карамелізованою грушею"
     },
     "description": {
       "en": "With cherry sauce",
+      "es": "Con salsa de cereza",
       "ua": "Під вишневим соусом"
     },
     "price": {
@@ -283,10 +303,12 @@
     "image": { "thumb": "59.webp", "full": ["59b.webp"] },
     "name": {
       "en": "Chicken tabaka with crispy skin",
+      "es": "Pollo tabaka con piel crujiente",
       "ua": "Курча тапака з хрусткою скоринкою"
     },
     "description": {
       "en": "Chicken tabaka (half a coquelet) with Creole-style potatoes and satsebeli sauce — a juicy young chicken cooked under a press to a golden crust while staying tender inside. Served with fragrant Creole-style potatoes fried with spices and the classic Georgian satsebeli sauce — a bright, piquant tomato accompaniment. A harmonious dish that combines smoky aroma, spice and tenderness in every bite.",
+      "es": "Pollo tabaka (medio picantón) con patatas a la criolla y salsa satsebeli: un jugoso pollo joven cocinado bajo prensa hasta lograr una costra dorada mientras se mantiene tierno por dentro. Se sirve con aromáticas patatas a la criolla fritas con especias y la clásica salsa georgiana satsebeli, un acompañamiento de tomate vivo y picante. Un plato armonioso que combina aroma ahumado, especias y ternura en cada bocado.",
       "ua": "Курча тапака (пів курчати Кокле) з картоплею по-креольськи та соусом Сацебелі — соковите молоде курча, приготоване під пресом до золотистої скоринки, що зберігає ніжність м’яса всередині. Подається з ароматною картоплею по-креольськи, обсмаженою з прянощами, та класичним грузинським соусом Сацебелі — яскравим, томатно-пікантним доповненням. Гармонійна страва, що поєднує димний аромат, пряність і ніжність у кожному шматочку."
     },
     "price": {
@@ -310,10 +332,12 @@
     "image": { "thumb": "60.jpg", "full": ["60b.jpg"] },
     "name": {
       "en": "Veal tolma in grape leaves",
+      "es": "Tolma de ternera en hojas de parra",
       "ua": "Толма з Телятини у виноградному листі"
     },
     "description": {
       "en": "Veal tolma in grape leaves with matsoni and garlic sauce — a traditional Armenian dish of tender veal, rice and spices wrapped in fragrant grape leaves. Served hot with a chilled matsoni and garlic sauce that adds freshness and piquancy. A refined combination of spiced meat, a gentle tang and Armenian character.",
+      "es": "Tolma de ternera en hojas de parra con salsa de matsoni y ajo: un plato tradicional armenio de tierna ternera, arroz y especias envueltos en aromáticas hojas de parra. Se sirve caliente con una fresca salsa de matsoni y ajo que aporta frescura y picante. Una refinada combinación de carne especiada, un suave toque ácido y carácter armenio.",
       "ua": "Толма з телятини у виноградних листях із соусом «Мацоні та часником» — традиційна вірменська страва з ніжної телятини, рису та спецій, загорнутих у ароматні виноградні листки. Подається гарячою з охолодженим соусом «Мацоні з часником», що додає страві свіжості та пікантності. Вишукане поєднання пряного м’яса, ніжної кислинки та вірменського колориту"
     },
     "price": {
@@ -337,10 +361,12 @@
     "image": null,
     "name": {
       "en": "Veal tolma in cabbage leaves",
+      "es": "Tolma de ternera en hojas de col",
       "ua": "Толма з Телятини у капустному листі"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -358,10 +384,12 @@
     "image": null,
     "name": {
       "en": "Duck tolma in grape leaves",
+      "es": "Tolma de pato en hojas de parra",
       "ua": "Толма з Качиного м’яса у виноградному листі"
     },
     "description": {
       "en": "Duck tolma in grape leaves with matsoni sauce — a refined Armenian dish of tender duck meat, rice and aromatic spices wrapped in grape leaves. Served hot with a refreshing matsoni sauce that adds a light tang and brings out the rich taste of the duck. A fragrant, juicy and harmonious dish for true gourmets.",
+      "es": "Tolma de pato en hojas de parra con salsa de matsoni: un refinado plato armenio de tierna carne de pato, arroz y especias aromáticas envueltos en hojas de parra. Se sirve caliente con una refrescante salsa de matsoni que aporta un ligero toque ácido y realza el rico sabor del pato. Un plato aromático, jugoso y armonioso para verdaderos gourmets.",
       "ua": "Толма з качиного м’яса у виноградних листях із соусом «Мацоні» — вишукана страва вірменської кухні з ніжного качиного м’яса, рису та пряних спецій, загорнутих у виноградні листки. Подається гарячою з освіжаючим соусом «Мацоні», який додає легку кислинку й підкреслює насичений смак качатини. Ароматна, соковита та гармонійна страва для справжніх гурманів."
     },
     "price": {
@@ -385,10 +413,12 @@
     "image": null,
     "name": {
       "en": "Salmon tolma in grape leaves",
+      "es": "Tolma de salmón en hojas de parra",
       "ua": "Толма з Лосося у виноградному листі"
     },
     "description": {
       "en": "Tender salmon fillet wrapped in fragrant grape leaves and gently stewed. A juicy, soft and elegant dish with a light Armenian accent.",
+      "es": "Tierno filete de salmón envuelto en aromáticas hojas de parra y guisado a fuego lento. Un plato jugoso, suave y elegante con un ligero toque armenio.",
       "ua": "Ніжне філе лосося, загорнуте у ароматні виноградні листки та делікатно протушковане. Соковита, м’яка та елегантна страва з легким вірменським акцентом."
     },
     "price": {
@@ -412,10 +442,12 @@
     "image": null,
     "name": {
       "en": "Steamed chicken cutlet",
+      "es": "Filete de pollo al vapor",
       "ua": "Парова куряча котлета"
     },
     "description": {
       "en": "A light, dietary dish of chicken fillet steamed without frying. It has a soft texture and a light taste, and keeps the meat naturally juicy. An ideal choice for those who value healthy, light and natural food.",
+      "es": "Un plato ligero y dietético de filete de pollo cocinado al vapor sin freír. Tiene una textura suave y un sabor ligero, y conserva la jugosidad natural de la carne. Una elección ideal para quienes valoran la comida saludable, ligera y natural.",
       "ua": "Ніжна, дієтична страва з курячого філе, приготована на парі без обсмаження. Має м’яку текстуру, легкий смак і зберігає природну соковитість м’яса. Ідеальний вибір для тих, хто цінує користь, легкість і натуральність."
     },
     "price": {

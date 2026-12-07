@@ -2,6 +2,7 @@
 export const languages = [
   { id: 'ua', fullName: 'Українська', htmlLang: 'uk' },
   { id: 'en', fullName: 'English', htmlLang: 'en' },
+  { id: 'es', fullName: 'Español', htmlLang: 'es' },
 ] as const;
 
 export type Language = (typeof languages)[number];

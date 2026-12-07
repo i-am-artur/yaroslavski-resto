@@ -7,10 +7,12 @@
     },
     "name": {
       "en": "Uzvar (dried fruit compote)",
+      "es": "Uzvar (compota de frutas secas)",
       "ua": "Узвар"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -37,10 +39,12 @@
     },
     "name": {
       "en": "Mors (berry drink)",
+      "es": "Mors (bebida de bayas)",
       "ua": "Морс"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -64,10 +68,12 @@
     "image": null,
     "name": {
       "en": "Freshly squeezed orange juice",
+      "es": "Zumo de naranja recién exprimido",
       "ua": "Свіжовичавлений сік Апельсин"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -91,10 +97,12 @@
     "image": null,
     "name": {
       "en": "Freshly squeezed grapefruit juice",
+      "es": "Zumo de pomelo recién exprimido",
       "ua": "Свіжовичавлений сік Грейпфрут"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -118,10 +126,12 @@
     "image": null,
     "name": {
       "en": "Milkshake",
+      "es": "Batido",
       "ua": "Молочний коктейль"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -142,10 +152,12 @@
     },
     "name": {
       "en": "Tan (Armenian yogurt drink)",
+      "es": "Tan (bebida armenia de yogur)",
       "ua": "Тан"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -172,10 +184,12 @@
     },
     "name": {
       "en": "Natural citrus lemonade",
+      "es": "Limonada natural de cítricos",
       "ua": "Натуральний Лимонад Цитрусовий"
     },
     "description": {
       "en": "Oranges, lemons, grapefruit, lime, mint, sugar",
+      "es": "Naranjas, limones, pomelo, lima, menta, azúcar",
       "ua": "Апельсини, лимони, грейпфрут, лайм, м’ята, цукор"
     },
     "price": {
@@ -207,10 +221,12 @@
     "image": null,
     "name": {
       "en": "Natural blackcurrant lemonade",
+      "es": "Limonada natural de grosella negra",
       "ua": "Натуральний Лимонад Чорна смородина"
     },
     "description": {
       "en": "Purple basil, mint and lemon",
+      "es": "Albahaca morada, menta y limón",
       "ua": "Синій базилік, м’ята та лимон"
     },
     "price": {
@@ -242,10 +258,12 @@
     "image": null,
     "name": {
       "en": "Natural redcurrant lemonade",
+      "es": "Limonada natural de grosella roja",
       "ua": "Натуральний Лимонад Червона порічка"
     },
     "description": {
       "en": "Mint, lemon, sugar",
+      "es": "Menta, limón, azúcar",
       "ua": "М’ята, лимон, цукор"
     },
     "price": {
@@ -277,10 +295,12 @@
     "image": null,
     "name": {
       "en": "Natural mojito lemonade",
+      "es": "Limonada natural mojito",
       "ua": "Натуральний Лимонад Мохіто"
     },
     "description": {
       "en": "Lemons, lime, mint, sugar",
+      "es": "Limones, lima, menta, azúcar",
       "ua": "Лимони, лайм, м’ята, цукор"
     },
     "price": {
@@ -315,10 +335,12 @@
     },
     "name": {
       "en": "Natural raspberry mojito lemonade",
+      "es": "Limonada natural mojito de frambuesa",
       "ua": "Натуральний Лимонад Малиновий Мохіто"
     },
     "description": {
       "en": "Raspberries, lime, mint, sugar",
+      "es": "Frambuesas, lima, menta, azúcar",
       "ua": "Малина, лайм, м’ята, цукор"
     },
     "price": {
@@ -350,10 +372,12 @@
     "image": null,
     "name": {
       "en": "Natural strawberry mojito lemonade",
+      "es": "Limonada natural mojito de fresa",
       "ua": "Натуральний Лимонад Полуничний Мохіто"
     },
     "description": {
       "en": "Strawberries, lemon, mint, sugar",
+      "es": "Fresas, limón, menta, azúcar",
       "ua": "Полуниця, лимон, м’ята, цукор"
     },
     "price": {
@@ -385,10 +409,12 @@
     "image": null,
     "name": {
       "en": "Natural cucumber lemonade",
+      "es": "Limonada natural de pepino",
       "ua": "Натуральний Лимонад Огірковий"
     },
     "description": {
       "en": "Cucumbers, oranges, lime, mint, basil",
+      "es": "Pepinos, naranjas, lima, menta, albahaca",
       "ua": "Огірки, апельсини, лайм, м’ята, базилік"
     },
     "price": {
@@ -420,10 +446,12 @@
     "image": null,
     "name": {
       "en": "Natural ginger lemonade",
+      "es": "Limonada natural de jengibre",
       "ua": "Натуральний Лимонад Імбирний"
     },
     "description": {
       "en": "Lemons, mint, ginger",
+      "es": "Limones, menta, jengibre",
       "ua": "Лимони, м’ята, імбир"
     },
     "price": {
@@ -455,10 +483,12 @@
     "image": null,
     "name": {
       "en": "Natural orange lemonade",
+      "es": "Limonada natural de naranja",
       "ua": "Натуральний Лимонад Апельсиновий"
     },
     "description": {
       "en": "Oranges, lemons, sugar, mint",
+      "es": "Naranjas, limones, azúcar, menta",
       "ua": "Апельсини, лимони, цукор, м’ята"
     },
     "price": {
@@ -491,10 +521,12 @@
     "image": null,
     "name": {
       "en": "“Georgian Bouquet”",
+      "es": "«Ramo georgiano»",
       "ua": "\"Грузинський букет\""
     },
     "description": {
       "en": "Highly carbonated. Various flavors",
+      "es": "Con mucho gas. Varios sabores",
       "ua": "Напій сильно газований. В асортименті"
     },
     "price": {
@@ -518,10 +550,12 @@
     "image": null,
     "name": {
       "en": "Assorted juices",
+      "es": "Zumos variados",
       "ua": "Соки в асортименті"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -545,10 +579,12 @@
     "image": null,
     "name": {
       "en": "Morshynska Premium water",
+      "es": "Agua Morshynska Premium",
       "ua": "Вода Моршинська Premium"
     },
     "description": {
       "en": "Sparkling / still",
+      "es": "Con gas / sin gas",
       "ua": "Газ / не газ"
     },
     "price": {
@@ -572,10 +608,12 @@
     "image": null,
     "name": {
       "en": "Jermuk",
+      "es": "Jermuk",
       "ua": "Джермук"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -593,10 +631,12 @@
     "image": null,
     "name": {
       "en": "Borjomi",
+      "es": "Borjomi",
       "ua": "Боржомі"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -620,10 +660,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Coca-Cola, Fanta, Sprite",
+      "es": "Coca-Cola, Fanta, Sprite",
       "ua": "Coca-Cola, Fanta, Sprite"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -651,10 +693,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Espresso",
+      "es": "Espresso",
       "ua": "Кава Еспресо"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -678,10 +722,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Americano",
+      "es": "Americano",
       "ua": "Кава Американо"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -705,10 +751,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Latte with cream",
+      "es": "Latte con nata",
       "ua": "Кава Лате з вершками"
     },
     "description": {
       "en": "With grated chocolate, caramel and Snickers",
+      "es": "Con chocolate rallado, caramelo y Snickers",
       "ua": "З тертим шоколадом, карамеллю та снікерсом"
     },
     "price": {
@@ -732,10 +780,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Latte",
+      "es": "Latte",
       "ua": "Кава Лате"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -759,10 +809,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Cappuccino",
+      "es": "Capuchino",
       "ua": "Капучино"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -786,10 +838,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Coffee glacé with a scoop of vanilla ice cream",
+      "es": "Café glacé con una bola de helado de vainilla",
       "ua": "Кава Глясе з кулькою морозива пломбір"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -807,10 +861,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hot cocoa with marshmallows",
+      "es": "Chocolate caliente con malvaviscos",
       "ua": "Какао з маршмеллоу"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -834,10 +890,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Mountain herbal tea",
+      "es": "Infusión de hierbas de montaña",
       "ua": "Чай гірський трав’яний"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -859,10 +917,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green or black tea with fresh mint",
+      "es": "Té verde o negro con menta fresca",
       "ua": "Чай зелений або чорний зі свіжою м’ятою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -884,10 +944,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Black tea or Earl Grey",
+      "es": "Té negro o Earl Grey",
       "ua": "Чай чорний або чорний з бергамотом"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -909,10 +971,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green tea or jasmine green tea",
+      "es": "Té verde o té verde con jazmín",
       "ua": "Чай зелений або зелений з жасмином"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -934,10 +998,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Linden tea with honey",
+      "es": "Infusión de tilo con miel",
       "ua": "Липовий чай з медом"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -959,10 +1025,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Spiced tea",
+      "es": "Té especiado",
       "ua": "Чай зі спеціями"
     },
     "description": {
       "en": "Black tea, orange, cloves, cinnamon, cardamom, star anise, pepper",
+      "es": "Té negro, naranja, clavo, canela, cardamomo, anís estrellado, pimienta",
       "ua": "Чорний чай, апельсин, гвоздика, кориця, кардамон, бад’ян, перець"
     },
     "price": {
@@ -980,10 +1048,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Raspberry tea",
+      "es": "Té de frambuesa",
       "ua": "Малиновий чай"
     },
     "description": {
       "en": "Raspberries, mint, lime, honey",
+      "es": "Frambuesas, menta, lima, miel",
       "ua": "Малина, м’ята, лайм, мед"
     },
     "price": {
@@ -1001,10 +1071,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Strawberry tea",
+      "es": "Té de fresa",
       "ua": "Полуничний чай"
     },
     "description": {
       "en": "Strawberries, basil, fresh mint, honey",
+      "es": "Fresas, albahaca, menta fresca, miel",
       "ua": "Полуниця, базилік, свіжа м’ята, мед"
     },
     "price": {
@@ -1022,10 +1094,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hot citrus",
+      "es": "Cítricos calientes",
       "ua": "Гарячий цитрус"
     },
     "description": {
       "en": "Hibiscus tea, grapefruit, lemon, orange, honey",
+      "es": "Infusión de hibisco, pomelo, limón, naranja, miel",
       "ua": "Чай каркаде, грейпфрут, лимон, апельсин, мед"
     },
     "price": {
@@ -1043,10 +1117,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hibiscus tea with mint and lime",
+      "es": "Infusión de hibisco con menta y lima",
       "ua": "Чай каркаде з м’ятою та лаймом"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1064,10 +1140,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Cranberry tea",
+      "es": "Té de arándano rojo",
       "ua": "Журавлинний чай"
     },
     "description": {
       "en": "Cranberries, orange, lemon, cinnamon and honey",
+      "es": "Arándanos rojos, naranja, limón, canela y miel",
       "ua": "Журавлина, апельсин, лимон, кориця та мед"
     },
     "price": {
@@ -1085,10 +1163,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sea buckthorn tea",
+      "es": "Té de espino amarillo",
       "ua": "Обліпиховий чай"
     },
     "description": {
       "en": "Sea buckthorn, orange, ginger, mint, cinnamon, star anise, honey",
+      "es": "Espino amarillo, naranja, jengibre, menta, canela, anís estrellado, miel",
       "ua": "Обліпиха, апельсин, імбир, м'ята, кориця, бад'ян, мед"
     },
     "price": {
@@ -1106,10 +1186,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Pomegranate tea",
+      "es": "Té de granada",
       "ua": "Гранатовий чай"
     },
     "description": {
       "en": "Pomegranate, orange, lemon, tangerine, fresh mint, cloves, cinnamon, black tea, honey",
+      "es": "Granada, naranja, limón, mandarina, menta fresca, clavo, canela, té negro, miel",
       "ua": "Гранат, апельсин, лимон, мандарин, свіжа м’ята, гвоздика, кориця, чорний чай, мед"
     },
     "price": {
@@ -1127,10 +1209,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Chamomile tea",
+      "es": "Infusión de manzanilla",
       "ua": "Ромашковий чай"
     },
     "description": {
       "en": "Chamomile, cinnamon, star anise, raisins and honey",
+      "es": "Manzanilla, canela, anís estrellado, pasas y miel",
       "ua": "Ромашка, кориця, бад’ян, родзинки та мед"
     },
     "price": {
@@ -1148,10 +1232,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green or black tea with ginger",
+      "es": "Té verde o negro con jengibre",
       "ua": "Зелений або Чорний чай з імбиром"
     },
     "description": {
       "en": "With oranges, lemons, fresh mint and honey",
+      "es": "Con naranjas, limones, menta fresca y miel",
       "ua": "Апельсинами, лимонами, свіжою м'ятою та медом"
     },
     "price": {
@@ -1169,10 +1255,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green tea with orange and lime",
+      "es": "Té verde con naranja y lima",
       "ua": "Зелений чай з апельсином та лаймом"
     },
     "description": {
       "en": "With fresh mint and honey",
+      "es": "Con menta fresca y miel",
       "ua": "Свіжою м’ятою і медом"
     },
     "price": {
@@ -1190,10 +1278,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jam / honey",
+      "es": "Mermelada / miel",
       "ua": "Варення/Мед"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1211,10 +1301,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Stella Artois draught beer",
+      "es": "Cerveza de barril Stella Artois",
       "ua": "Пиво кег Stella Artois"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1242,10 +1334,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hoegaarden draught beer",
+      "es": "Cerveza de barril Hoegaarden",
       "ua": "Пиво кег Hoegaarden"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1273,10 +1367,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Povna Dizhka draught beer",
+      "es": "Cerveza de barril Povna Dizhka",
       "ua": "Пиво кег Повна Діжка"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1304,10 +1400,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hoegaarden Wit-Blanche beer",
+      "es": "Cerveza Hoegaarden Wit-Blanche",
       "ua": "Пиво Hoegaarden Wit-Blanche"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1331,10 +1429,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Corona Extra beer",
+      "es": "Cerveza Corona Extra",
       "ua": "Пиво Corona Extra"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1358,10 +1458,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Stella Artois Premium / non-alcoholic beer",
+      "es": "Cerveza Stella Artois Premium / sin alcohol",
       "ua": "Пиво Stella Artois Premium/N.A."
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1385,10 +1487,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bud beer",
+      "es": "Cerveza Bud",
       "ua": "Пиво Bud"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1412,10 +1516,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Povna Dizhka beer",
+      "es": "Cerveza Povna Dizhka",
       "ua": "Пиво Повна Діжка"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1439,10 +1545,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Piña Colada",
+      "es": "Piña Colada",
       "ua": "Піна Колада"
     },
     "description": {
       "en": "White rum, Malibu, pineapple juice, cream",
+      "es": "Ron blanco, Malibu, zumo de piña, nata",
       "ua": "Білий ром, малібу, ананасовий сік, вершки"
     },
     "price": {
@@ -1460,10 +1568,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Margarita",
+      "es": "Margarita",
       "ua": "Маргарита"
     },
     "description": {
       "en": "Tequila, Cointreau, fresh lemon juice",
+      "es": "Tequila, Cointreau, zumo de limón natural",
       "ua": "Текіла, куантро, лимонний фреш"
     },
     "price": {
@@ -1481,10 +1591,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Be-Ton",
+      "es": "Be-Ton",
       "ua": "Бе-Тон"
     },
     "description": {
       "en": "Becherovka, tonic",
+      "es": "Becherovka, tónica",
       "ua": "Бехеровка, тонік"
     },
     "price": {
@@ -1502,10 +1614,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Blue Hawaii",
+      "es": "Blue Hawaii",
       "ua": "Блакитні Гаваї"
     },
     "description": {
       "en": "Malibu, white rum, Blue Curaçao, orange juice",
+      "es": "Malibu, ron blanco, Blue Curaçao, zumo de naranja",
       "ua": "Малібу, білий ром, лікер Блю-Курасау, сік апельсину"
     },
     "price": {
@@ -1523,10 +1637,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Blue Lagoon",
+      "es": "Blue Lagoon",
       "ua": "Блакитна Лагуна"
     },
     "description": {
       "en": "Blue Curaçao, vodka, Sprite",
+      "es": "Blue Curaçao, vodka, Sprite",
       "ua": "Лікер Блю-Курасау, горілка, спрайт"
     },
     "price": {
@@ -1544,10 +1660,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sex on the Beach",
+      "es": "Sex on the Beach",
       "ua": "Секс на пляжі"
     },
     "description": {
       "en": "Peach liqueur, vodka, orange juice, berry mors",
+      "es": "Licor de melocotón, vodka, zumo de naranja, mors de bayas",
       "ua": "Лікер персиковий, горілка, сік апельсиновий, морс"
     },
     "price": {
@@ -1565,10 +1683,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Long Island Iced Tea",
+      "es": "Long Island Iced Tea",
       "ua": "Лонг Айленд"
     },
     "description": {
       "en": "White rum, triple sec, vodka, tequila, gin, Coca-Cola, fresh lemon juice",
+      "es": "Ron blanco, triple seco, vodka, tequila, ginebra, Coca-Cola, zumo de limón natural",
       "ua": "Білий ром, трипл сек, горілка, текіла, джин, кока-кола, лимонний фреш"
     },
     "price": {
@@ -1586,10 +1706,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Cuba Libre",
+      "es": "Cuba Libre",
       "ua": "Куба-Лібре"
     },
     "description": {
       "en": "Dark rum, Coca-Cola",
+      "es": "Ron oscuro, Coca-Cola",
       "ua": "Чорний ром, кока-кола"
     },
     "price": {
@@ -1607,10 +1729,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bloody Mary",
+      "es": "Bloody Mary",
       "ua": "Кривава Мері"
     },
     "description": {
       "en": "Vodka, tomato juice, Tabasco",
+      "es": "Vodka, zumo de tomate, Tabasco",
       "ua": "Горілка, сік томатний, табаско"
     },
     "price": {
@@ -1628,10 +1752,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Green Mexican",
+      "es": "Mexicano verde",
       "ua": "Зелений мексиканець"
     },
     "description": {
       "en": "Tequila, Pisang Ambon, fresh lemon juice",
+      "es": "Tequila, Pisang Ambon, zumo de limón natural",
       "ua": "Текіла, Пізанг, лимонний фреш"
     },
     "price": {
@@ -1649,10 +1775,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Black Mexican",
+      "es": "Mexicano negro",
       "ua": "Чорний мексиканець"
     },
     "description": {
       "en": "Absinthe, Kahlúa, fresh lemon juice",
+      "es": "Absenta, Kahlúa, zumo de limón natural",
       "ua": "Абсент, калуа, лимонний фреш"
     },
     "price": {
@@ -1670,10 +1798,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hiroshima",
+      "es": "Hiroshima",
       "ua": "Хіросіма"
     },
     "description": {
       "en": "Sambuca, Baileys, absinthe",
+      "es": "Sambuca, Baileys, absenta",
       "ua": "Самбука, бейліс, абсент"
     },
     "price": {
@@ -1691,10 +1821,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Fly in Sambuca",
+      "es": "Mosca en Sambuca",
       "ua": "Муха в Самбуці"
     },
     "description": {
       "en": "Sambuca, coffee",
+      "es": "Sambuca, café",
       "ua": "Самбука, кава"
     },
     "price": {
@@ -1712,10 +1844,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Mojito",
+      "es": "Mojito",
       "ua": "Мохіто"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1733,10 +1867,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Raspberry Mojito",
+      "es": "Mojito de frambuesa",
       "ua": "Малиновий Мохіто"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1754,10 +1890,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Blackcurrant Mojito",
+      "es": "Mojito de grosella negra",
       "ua": "Мохіто Чорна смородина"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1775,10 +1913,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Aperol Spritz",
+      "es": "Aperol Spritz",
       "ua": "Апероль Шприц"
     },
     "description": {
       "en": "Aperol, prosecco, Schweppes",
+      "es": "Aperol, prosecco, Schweppes",
       "ua": "Апероль, просекко, швепс"
     },
     "price": {
@@ -1796,10 +1936,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Absolut Elyx vodka, 42.3%",
+      "es": "Vodka Absolut Elyx, 42,3 %",
       "ua": "Горілка Absolut Elyx, 42,3%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1817,10 +1959,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Absolut vodka, 40%",
+      "es": "Vodka Absolut, 40 %",
       "ua": "Горілка Absolut 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1844,10 +1988,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Finlandia vodka, 40%",
+      "es": "Vodka Finlandia, 40 %",
       "ua": "Горілка Finlandia Біла, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1871,10 +2017,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hetman vodka",
+      "es": "Vodka Hetman",
       "ua": "Горілка Гетьман"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1898,10 +2046,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Chacha, 40%",
+      "es": "Chacha, 40 %",
       "ua": "Чача 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1925,10 +2075,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Charochka vodka",
+      "es": "Vodka Charochka",
       "ua": "Горілка Чарочка"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1952,10 +2104,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat 3 stars, 40%",
+      "es": "Ararat 3 estrellas, 40 %",
       "ua": "Арарат 3 зірки, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -1979,10 +2133,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat 5 stars, 40%",
+      "es": "Ararat 5 estrellas, 40 %",
       "ua": "Арарат 5 зірок, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2006,10 +2162,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Ani 7 years, 40%",
+      "es": "Ararat Ani 7 años, 40 %",
       "ua": "Арарат Ani 7 років, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2033,10 +2191,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Akhtamar 10 years, 40%",
+      "es": "Ararat Akhtamar 10 años, 40 %",
       "ua": "Арарат Ахтамар 10 років, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2060,10 +2220,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Dvin, aged 10 years, 50%",
+      "es": "Ararat Dvin, envejecido 10 años, 50 %",
       "ua": "Арарат Двін 10 років витримки, 50%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2081,10 +2243,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Vaspurakan 15 years, 40%",
+      "es": "Ararat Vaspurakan 15 años, 40 %",
       "ua": "Арарат Васпуракан 15 років, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2102,10 +2266,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Coffee, 30%",
+      "es": "Ararat Café, 30 %",
       "ua": "Арарат Coffee 30%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2129,10 +2295,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Apricot, 30%",
+      "es": "Ararat Albaricoque, 30 %",
       "ua": "Арарат Apricot 30%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2156,10 +2324,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Cherry, 30%",
+      "es": "Ararat Cereza, 30 %",
       "ua": "Арарат Cherry 30%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2183,10 +2353,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Ararat Honey, 30%",
+      "es": "Ararat Miel, 30 %",
       "ua": "Арарат Honey 30%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2210,10 +2382,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Askaneli brandy, 3 years",
+      "es": "Brandy Askaneli, 3 años",
       "ua": "Бренді Асканелі 3-річний"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2237,10 +2411,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Askaneli brandy, 5 years",
+      "es": "Brandy Askaneli, 5 años",
       "ua": "Бренді Асканелі 5-річний"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2264,10 +2440,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Armenian brandy, 5 stars",
+      "es": "Brandy armenio, 5 estrellas",
       "ua": "Вірменський 5 зірок"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2291,10 +2469,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jameson Irish Whiskey, 40%",
+      "es": "Whiskey irlandés Jameson, 40 %",
       "ua": "Віскі Jameson Irish Whisky, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2312,10 +2492,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jameson Caskmates IPA Edition whiskey, 40%",
+      "es": "Whiskey Jameson Caskmates IPA Edition, 40 %",
       "ua": "Віскі Jameson Caskmates IPA Edition, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2333,10 +2515,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jameson Cold Brew whiskey, 30%",
+      "es": "Whiskey Jameson Cold Brew, 30 %",
       "ua": "Віскі Jameson Cold Brew, 30%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2354,10 +2538,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jameson Crested whiskey, 40%",
+      "es": "Whiskey Jameson Crested, 40 %",
       "ua": "Віскі Jameson Crested, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2375,10 +2561,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Dewar’s White Label whisky, aged 3+ years, 40%",
+      "es": "Whisky Dewar’s White Label, envejecido 3+ años, 40 %",
       "ua": "Віскі Dewar’s White Label від 3 років витримки, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2396,10 +2584,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Dewar’s Caribbean Smooth 8 YO Blended Scotch Whisky, 40%",
+      "es": "Dewar’s Caribbean Smooth 8 YO Blended Scotch Whisky, 40 %",
       "ua": "Віскі Dewar’s Caribbean Smooth 8 YO Blended Scotch Whisky, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2417,10 +2607,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Dewar’s Portuguese Smooth 8 YO Blended Scotch Whisky, 40%",
+      "es": "Dewar’s Portuguese Smooth 8 YO Blended Scotch Whisky, 40 %",
       "ua": "Віскі Dewar’s Portuguese Smooth 8 YO Blended Scotch Whisky, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2438,10 +2630,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Dewar’s Special Reserve whisky, aged 12 years, 40%",
+      "es": "Whisky Dewar’s Special Reserve, envejecido 12 años, 40 %",
       "ua": "Віскі Dewar’s Special Reserve 12 років витримки, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2459,10 +2653,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Hankey Bannister Original whisky",
+      "es": "Whisky Hankey Bannister Original",
       "ua": "Віскі Hankey Bannister Original"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2480,10 +2676,12 @@
     "image": "1.jpg",
     "name": {
       "en": "William Lawson’s whisky, 40%",
+      "es": "Whisky William Lawson’s, 40 %",
       "ua": "Віскі William Lawson’s, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2501,10 +2699,12 @@
     "image": "1.jpg",
     "name": {
       "en": "William Lawson’s Super Spiced, 35%",
+      "es": "William Lawson’s Super Spiced, 35 %",
       "ua": "William Lawson’s Super Spiced, 35%"
     },
     "description": {
       "en": "Liqueur",
+      "es": "Licor",
       "ua": "Напій лікеро-горілчаний"
     },
     "price": {
@@ -2522,10 +2722,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jack Daniel’s Tennessee Old No. 7 whiskey, 40%",
+      "es": "Whiskey Jack Daniel’s Tennessee Old No. 7, 40 %",
       "ua": "Віскі Jack Daniel’s Tennessee Old No.7, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2543,10 +2745,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jack Daniel’s Tennessee Fire whiskey liqueur, 35%",
+      "es": "Licor de whiskey Jack Daniel’s Tennessee Fire, 35 %",
       "ua": "Віскі-Лікер Jack Daniels Tennessee Fire, 35%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2564,10 +2768,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jack Daniel’s Honey whiskey liqueur, 35%",
+      "es": "Licor de whiskey Jack Daniel’s Honey, 35 %",
       "ua": "Віскі Лікер Jack Daniel’s Honey, 35%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2585,10 +2791,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Jack Daniel’s Gentleman Jack whiskey, 40%",
+      "es": "Whiskey Jack Daniel’s Gentleman Jack, 40 %",
       "ua": "Віскі Jack Daniel’s Gentleman Jack, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2606,10 +2814,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Finsbury London Dry Gin, 37.5%",
+      "es": "Finsbury London Dry Gin, 37,5 %",
       "ua": "Джин Finsbury London Dry Gin, 37,5%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2627,10 +2837,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Finsbury Platinum gin, 47%",
+      "es": "Ginebra Finsbury Platinum, 47 %",
       "ua": "Джин Finsbury Platinum, 47%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2648,10 +2860,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Finsbury Wild Strawberry gin, 37.5%",
+      "es": "Ginebra Finsbury Wild Strawberry, 37,5 %",
       "ua": "Джин Finsbury Wild Strawberry, 37,5%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2669,10 +2883,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sierra Silver tequila, 38%",
+      "es": "Tequila Sierra Silver, 38 %",
       "ua": "Текіла Sierra Silver, 38%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2690,10 +2906,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sierra Antiguo Plata tequila, 40%",
+      "es": "Tequila Sierra Antiguo Plata, 40 %",
       "ua": "Текіла Sierra Antiguo Plata, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2711,10 +2929,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sierra Antiguo Añejo 100% Agave tequila",
+      "es": "Tequila Sierra Antiguo Añejo 100 % Agave",
       "ua": "Текіла Sierra Antiguo Anejo 100% Agave"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2732,10 +2952,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sierra Milenario Blanco tequila, 41.5%",
+      "es": "Tequila Sierra Milenario Blanco, 41,5 %",
       "ua": "Текіла Sierra Milenario Blanco, 41,5%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2753,10 +2975,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Sierra Milenario Fumado tequila, 41.5%",
+      "es": "Tequila Sierra Milenario Fumado, 41,5 %",
       "ua": "Текіла Sierra Milenario Fumado, 41,5%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2774,10 +2998,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Molinari Sambuca liqueur",
+      "es": "Licor Molinari Sambuca",
       "ua": "Лікер Самбука Molinari"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2795,10 +3021,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Baileys Original liqueur, 17%",
+      "es": "Licor Baileys Original, 17 %",
       "ua": "Лікер Baileys Original, 17%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2816,10 +3044,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Baileys Salted Caramel liqueur, 17%",
+      "es": "Licor Baileys Salted Caramel, 17 %",
       "ua": "Лікер Baileys Salted Caramel, 17%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2837,10 +3067,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Baileys Strawberries & Cream liqueur, 17%",
+      "es": "Licor Baileys Strawberries & Cream, 17 %",
       "ua": "Лікер Baileys Strawberries & Cream, 17%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2858,10 +3090,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Malibu liqueur, 21%",
+      "es": "Licor Malibu, 21 %",
       "ua": "Лікер Malibu, 21%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2879,10 +3113,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Kahlúa liqueur, 16%",
+      "es": "Licor Kahlúa, 16 %",
       "ua": "Лікер Kahlua, 16%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2900,10 +3136,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Cointreau liqueur, 40%",
+      "es": "Licor Cointreau, 40 %",
       "ua": "Лікер Cointreau, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2921,10 +3159,12 @@
     "image": "1.jpg",
     "name": {
       "en": "De Kuyper liqueurs",
+      "es": "Licores De Kuyper",
       "ua": "Лікери De Kuyper"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2942,10 +3182,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Becherovka herbal liqueur, 38%",
+      "es": "Licor de hierbas Becherovka, 38 %",
       "ua": "Лікерна настоянка на травах Becherovka, 38%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2963,10 +3205,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Becherovka Lemond liqueur, 20%",
+      "es": "Licor Becherovka Lemond, 20 %",
       "ua": "Настоянка лікерна Becherovka Lemond, 20%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -2984,10 +3228,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Xenta Absenta absinthe, 70%",
+      "es": "Absenta Xenta Absenta, 70 %",
       "ua": "Настоянка Xenta Absenta, 70%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3005,10 +3251,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Aperol Aperitivo",
+      "es": "Aperol Aperitivo",
       "ua": "Настоянка Aperol Aperetivo"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3026,10 +3274,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Martini Bianco vermouth, 15%",
+      "es": "Vermut Martini Bianco, 15 %",
       "ua": "Вермут Martini Bianco, 15%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3047,10 +3297,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bacardi Spiced rum, 40%",
+      "es": "Ron Bacardi Spiced, 40 %",
       "ua": "Ром Bacardi Spiced, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3068,10 +3320,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bacardi Carta Blanca rum, 40%",
+      "es": "Ron Bacardi Carta Blanca, 40 %",
       "ua": "Ром Bacardi Carta Blanca, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3089,10 +3343,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bacardi Carta Negra rum, 40%",
+      "es": "Ron Bacardi Carta Negra, 40 %",
       "ua": "Ром Bacardi Carta Negra, 40%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3110,10 +3366,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Bacardi Oakheart Original spirit drink, 35%",
+      "es": "Bebida espirituosa Bacardi Oakheart Original, 35 %",
       "ua": "Ромовий напій Bacardi Oakheart Original, 35%"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3131,10 +3389,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Khvanchkara",
+      "es": "Khvanchkara",
       "ua": "Хванчкара"
     },
     "description": {
       "en": "Red semi-sweet",
+      "es": "Tinto semidulce",
       "ua": "Червоне напівсолодке"
     },
     "price": {
@@ -3158,10 +3418,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Kindzmarauli",
+      "es": "Kindzmarauli",
       "ua": "Кіндзмараулі"
     },
     "description": {
       "en": "Red semi-sweet",
+      "es": "Tinto semidulce",
       "ua": "Червоне напівсолодке"
     },
     "price": {
@@ -3185,10 +3447,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Mukuzani",
+      "es": "Mukuzani",
       "ua": "Мукузані"
     },
     "description": {
       "en": "Red dry",
+      "es": "Tinto seco",
       "ua": "Червоне сухе"
     },
     "price": {
@@ -3212,10 +3476,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Pirosmani",
+      "es": "Pirosmani",
       "ua": "Піросмані"
     },
     "description": {
       "en": "Red semi-dry",
+      "es": "Tinto semiseco",
       "ua": "Червоне напівсухе"
     },
     "price": {
@@ -3239,10 +3505,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Saperavi",
+      "es": "Saperavi",
       "ua": "Сапераві"
     },
     "description": {
       "en": "Red dry",
+      "es": "Tinto seco",
       "ua": "Червоне сухе"
     },
     "price": {
@@ -3266,10 +3534,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Alazani Valley",
+      "es": "Alazani Valley",
       "ua": "Алазанська долина"
     },
     "description": {
       "en": "Red and white semi-sweet",
+      "es": "Tinto y blanco semidulce",
       "ua": "Червоне та біле напівсолодке"
     },
     "price": {
@@ -3293,10 +3563,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Tsinandali",
+      "es": "Tsinandali",
       "ua": "Цинандалі"
     },
     "description": {
       "en": "White dry",
+      "es": "Blanco seco",
       "ua": "Біле сухе"
     },
     "price": {
@@ -3320,10 +3592,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Don Leon",
+      "es": "Don Leon",
       "ua": "Don Leon"
     },
     "description": {
       "en": "Red dry / red semi-sweet / white dry / white semi-sweet / rosé dry",
+      "es": "Tinto seco / tinto semidulce / blanco seco / blanco semidulce / rosado seco",
       "ua": "Червоне сухе / червоне напівсолодке / біле сухе / біле напівсолодке / рожеве сухе"
     },
     "price": {
@@ -3347,10 +3621,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Conde de Monterroso La Mancha Verdejo",
+      "es": "Conde de Monterroso La Mancha Verdejo",
       "ua": "Conde de Monterroso La Mancha Verdejo"
     },
     "description": {
       "en": "White dry",
+      "es": "Blanco seco",
       "ua": "Біле сухе"
     },
     "price": {
@@ -3374,10 +3650,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Conde de Monterroso La Mancha Crianza 2017",
+      "es": "Conde de Monterroso La Mancha Crianza 2017",
       "ua": "Conde de Monterroso La Mancha Crianza 2017р"
     },
     "description": {
       "en": "Red dry",
+      "es": "Tinto seco",
       "ua": "Червоне сухе"
     },
     "price": {
@@ -3401,10 +3679,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Conde de Monterroso La Mancha Tempranillo",
+      "es": "Conde de Monterroso La Mancha Tempranillo",
       "ua": "Conde de Monterroso La Mancha Tempranillo"
     },
     "description": {
       "en": "Red dry",
+      "es": "Tinto seco",
       "ua": "Червоне сухе"
     },
     "price": {
@@ -3428,10 +3708,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Martini Asti DOCG, Prosecco",
+      "es": "Martini Asti DOCG, Prosecco",
       "ua": "Martini Asti DOCG, Prosecco"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -3455,10 +3737,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Padery Alty Frizzantino DRY",
+      "es": "Padery Alty Frizzantino DRY",
       "ua": "Padery Alty Frizzantino DRY"
     },
     "description": {
       "en": "Sparkling white dry wine",
+      "es": "Vino blanco seco espumoso",
       "ua": "Ігристе біле сухе вино"
     },
     "price": {
@@ -3482,10 +3766,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Padery Alty Lambrusco Rosso Emilia IGP AMABILE",
+      "es": "Padery Alty Lambrusco Rosso Emilia IGP AMABILE",
       "ua": "Padery Alty Lambrusco Rosso Emilia IGP AMABILE"
     },
     "description": {
       "en": "Sparkling red semi-sweet wine",
+      "es": "Vino tinto semidulce espumoso",
       "ua": "Ігристе червоне напівсолодке віно"
     },
     "price": {
@@ -3509,10 +3795,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Padery Alty Lambrusco Rosato Emilia IGP AMABILE",
+      "es": "Padery Alty Lambrusco Rosato Emilia IGP AMABILE",
       "ua": "Padery Alty Lambrusco Rosato Emilia IGP AMABILE"
     },
     "description": {
       "en": "Sparkling rosé semi-sweet wine",
+      "es": "Vino rosado semidulce espumoso",
       "ua": "Ігристе рожеве напівсолодке віно"
     },
     "price": {
@@ -3536,10 +3824,12 @@
     "image": "1.jpg",
     "name": {
       "en": "Padery Alty Lambrusco Bianco Emilia IGP AMABILE",
+      "es": "Padery Alty Lambrusco Bianco Emilia IGP AMABILE",
       "ua": "Padery Alty Lambrusco Bianco Emilia IGP AMABILE"
     },
     "description": {
       "en": "Sparkling white semi-sweet wine",
+      "es": "Vino blanco semidulce espumoso",
       "ua": "Ігристе біле напівсолодке віно"
     },
     "price": {

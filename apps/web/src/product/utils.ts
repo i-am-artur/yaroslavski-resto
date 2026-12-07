@@ -1,14 +1,13 @@
+const units: { [unit: string]: { [lang: string]: string } } = {
+  g: { ua: 'г', en: 'g', es: 'g' },
+  ball: { ua: 'кулька', en: 'scoop', es: 'bola' },
+  ml: { ua: 'мл', en: 'ml', es: 'ml' },
+  qty: { ua: 'шт', en: 'pcs', es: 'uds.' },
+};
+
 export function capacityUnit(unit: string, lang: string) {
-  switch (unit) {
-    case 'g':
-      return lang === 'ua' ? 'г' : 'g';
-    case 'ball':
-      return lang === 'ua' ? 'кулька' : 'scoop';
-    case 'ml':
-      return lang === 'ua' ? 'мл' : 'ml';
-    case 'qty':
-      return lang === 'ua' ? 'шт' : 'pcs';
-    default:
-      return '';
-  }
+  const labels = units[unit];
+  if (!labels) return '';
+
+  return labels[lang] ?? labels.en;
 }

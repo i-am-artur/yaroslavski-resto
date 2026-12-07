@@ -3,6 +3,7 @@
     "id": 1,
     "name": {
       "en": "Appetizers",
+      "es": "Entrantes",
       "ua": "Смаколики"
     },
     "delivery": true,
@@ -12,6 +13,7 @@
     "id": 3,
     "name": {
       "en": "Salads",
+      "es": "Ensaladas",
       "ua": "Салати"
     },
     "delivery": true,
@@ -21,6 +23,7 @@
     "id": 2,
     "name": {
       "en": "Soups",
+      "es": "Sopas",
       "ua": "Перші страви"
     },
     "delivery": true,
@@ -30,6 +33,7 @@
     "id": 4,
     "name": {
       "en": "Main courses",
+      "es": "Platos principales",
       "ua": "Основні страви"
     },
     "delivery": true,
@@ -39,6 +43,7 @@
     "id": 62,
     "name": {
       "en": "Side dishes",
+      "es": "Guarniciones",
       "ua": "Додаткові страви"
     },
     "delivery": true,
@@ -48,6 +53,7 @@
     "id": 5,
     "name": {
       "en": "Charcoal grill",
+      "es": "Parrilla a la brasa",
       "ua": "Мангал"
     },
     "delivery": true,
@@ -57,6 +63,7 @@
     "id": 60,
     "name": {
       "en": "Sauces",
+      "es": "Salsas",
       "ua": "Соуси"
     },
     "delivery": true,
@@ -66,6 +73,7 @@
     "id": 6,
     "name": {
       "en": "Khachapuri",
+      "es": "Jachapuri",
       "ua": "Хачапурі"
     },
     "delivery": true,
@@ -75,6 +83,7 @@
     "id": 7,
     "name": {
       "en": "Pizza",
+      "es": "Pizza",
       "ua": "Піца"
     },
     "delivery": true,
@@ -84,6 +93,7 @@
     "id": 30,
     "name": {
       "en": "Drinks",
+      "es": "Bebidas",
       "ua": "Напої"
     },
     "delivery": true,
@@ -93,6 +103,7 @@
     "id": 61,
     "name": {
       "en": "Desserts",
+      "es": "Postres",
       "ua": "Десерти"
     },
     "delivery": true,
@@ -102,6 +113,7 @@
     "id": 70,
     "name": {
       "en": "Lenten menu",
+      "es": "Menú de Cuaresma",
       "ua": "Пісне меню"
     },
     "delivery": true,
@@ -111,6 +123,7 @@
     "id": 9,
     "name": {
       "en": "Hot appetizers",
+      "es": "Entrantes calientes",
       "ua": "Гарячі смаколики"
     },
     "delivery": true,
@@ -120,6 +133,7 @@
     "id": 8,
     "name": {
       "en": "Cold appetizers",
+      "es": "Entrantes fríos",
       "ua": "Холодні смаколики"
     },
     "delivery": true,
@@ -129,6 +143,7 @@
     "id": 11,
     "name": {
       "en": "Lavash appetizers",
+      "es": "Entrantes en lavash",
       "ua": "Лавашні смаколики"
     },
     "delivery": true,
@@ -138,6 +153,7 @@
     "id": 13,
     "name": {
       "en": "Salads",
+      "es": "Ensaladas",
       "ua": "Салати"
     },
     "delivery": true,
@@ -147,6 +163,7 @@
     "id": 14,
     "name": {
       "en": "Warm salads",
+      "es": "Ensaladas templadas",
       "ua": "Теплі Салати"
     },
     "delivery": true,
@@ -156,6 +173,7 @@
     "id": 17,
     "name": {
       "en": "Main courses",
+      "es": "Platos principales",
       "ua": "Основні страви"
     },
     "delivery": true,
@@ -165,6 +183,7 @@
     "id": 20,
     "name": {
       "en": "Grilled fish",
+      "es": "Pescado a la parrilla",
       "ua": "Мангал риба"
     },
     "delivery": true,
@@ -174,6 +193,7 @@
     "id": 21,
     "name": {
       "en": "Grilled pork",
+      "es": "Cerdo a la parrilla",
       "ua": "Мангал свинина"
     },
     "delivery": true,
@@ -183,6 +203,7 @@
     "id": 22,
     "name": {
       "en": "Grilled poultry",
+      "es": "Aves a la parrilla",
       "ua": "Мангал птиця"
     },
     "delivery": true,
@@ -192,6 +213,7 @@
     "id": 23,
     "name": {
       "en": "Grilled veal, lamb and platters",
+      "es": "Ternera, cordero y parrilladas",
       "ua": "Мангал телятина, баранина та асорті"
     },
     "delivery": true,
@@ -201,6 +223,7 @@
     "id": 19,
     "name": {
       "en": "Grilled vegetables",
+      "es": "Verduras a la parrilla",
       "ua": "Овочі на мангалі"
     },
     "delivery": true,
@@ -210,6 +233,7 @@
     "id": 64,
     "name": {
       "en": "Sauces",
+      "es": "Salsas",
       "ua": "Соуси"
     },
     "delivery": true,
@@ -219,6 +243,7 @@
     "id": 25,
     "name": {
       "en": "Adjarian khachapuri",
+      "es": "Jachapuri adjariano",
       "ua": "Аджарський"
     },
     "delivery": true,
@@ -228,6 +253,7 @@
     "id": 26,
     "name": {
       "en": "Megrelian khachapuri",
+      "es": "Jachapuri megreliano",
       "ua": "Мегрельський"
     },
     "delivery": true,
@@ -237,6 +263,7 @@
     "id": 27,
     "name": {
       "en": "Penovani puff pastry khachapuri",
+      "es": "Jachapuri penovani de hojaldre",
       "ua": "Пеновани-листковий"
     },
     "delivery": true,
@@ -246,6 +273,7 @@
     "id": 29,
     "name": {
       "en": "Signature Yarilo khachapuri",
+      "es": "Jachapuri Yarilo de la casa",
       "ua": "Ярило фірмовий"
     },
     "delivery": true,
@@ -255,6 +283,7 @@
     "id": 32,
     "name": {
       "en": "Non-alcoholic",
+      "es": "Sin alcohol",
       "ua": "Безалкогольні"
     },
     "delivery": true,
@@ -264,6 +293,7 @@
     "id": 31,
     "name": {
       "en": "Alcoholic",
+      "es": "Con alcohol",
       "ua": "Алкогольні"
     },
     "delivery": true,
@@ -273,6 +303,7 @@
     "id": 33,
     "name": {
       "en": "Low-alcohol",
+      "es": "Baja graduación",
       "ua": "Слабоалкогольні"
     },
     "delivery": true,
@@ -282,6 +313,7 @@
     "id": 34,
     "name": {
       "en": "Spirits",
+      "es": "Bebidas espirituosas",
       "ua": "Міцні алкогольні"
     },
     "delivery": true,
@@ -291,6 +323,7 @@
     "id": 36,
     "name": {
       "en": "Wine",
+      "es": "Vino",
       "ua": "Вино"
     },
     "delivery": true,
@@ -300,6 +333,7 @@
     "id": 37,
     "name": {
       "en": "Cocktails",
+      "es": "Cócteles",
       "ua": "Коктейлі"
     },
     "parentId": 31
@@ -308,6 +342,7 @@
     "id": 38,
     "name": {
       "en": "Draught beer",
+      "es": "Cerveza de barril",
       "ua": "Пиво кег"
     },
     "delivery": true,
@@ -317,6 +352,7 @@
     "id": 39,
     "name": {
       "en": "Bottled beer",
+      "es": "Cerveza embotellada",
       "ua": "Пиво пляшка"
     },
     "delivery": true,
@@ -326,6 +362,7 @@
     "id": 47,
     "name": {
       "en": "Vodka",
+      "es": "Vodka",
       "ua": "Горілка"
     },
     "delivery": true,
@@ -335,6 +372,7 @@
     "id": 46,
     "name": {
       "en": "Cognac and brandy",
+      "es": "Coñac y brandy",
       "ua": "Коньяк та Бренди"
     },
     "delivery": true,
@@ -344,6 +382,7 @@
     "id": 41,
     "name": {
       "en": "Whisky",
+      "es": "Whisky",
       "ua": "Віскі"
     },
     "parentId": 34
@@ -352,6 +391,7 @@
     "id": 45,
     "name": {
       "en": "Rum",
+      "es": "Ron",
       "ua": "Ром"
     },
     "parentId": 34
@@ -360,6 +400,7 @@
     "id": 42,
     "name": {
       "en": "Gin",
+      "es": "Ginebra",
       "ua": "Джин"
     },
     "parentId": 34
@@ -368,6 +409,7 @@
     "id": 43,
     "name": {
       "en": "Tequila",
+      "es": "Tequila",
       "ua": "Текіла"
     },
     "parentId": 34
@@ -376,6 +418,7 @@
     "id": 44,
     "name": {
       "en": "Liqueurs, tinctures and vermouths",
+      "es": "Licores, tinturas y vermuts",
       "ua": "Лікери, Настоянки, Вермути"
     },
     "parentId": 34
@@ -384,6 +427,7 @@
     "id": 50,
     "name": {
       "en": "Cold",
+      "es": "Frías",
       "ua": "Холодні"
     },
     "delivery": true,
@@ -393,6 +437,7 @@
     "id": 51,
     "name": {
       "en": "Hot",
+      "es": "Calientes",
       "ua": "Гарячі"
     },
     "delivery": true,
@@ -402,6 +447,7 @@
     "id": 52,
     "name": {
       "en": "House-made drinks",
+      "es": "Bebidas de la casa",
       "ua": "Напої власного виробництва"
     },
     "delivery": true,
@@ -411,6 +457,7 @@
     "id": 53,
     "name": {
       "en": "Soft drinks and water",
+      "es": "Refrescos y agua",
       "ua": "Напої та вода"
     },
     "delivery": true,
@@ -420,6 +467,7 @@
     "id": 54,
     "name": {
       "en": "Coffee",
+      "es": "Café",
       "ua": "Кава"
     },
     "delivery": true,
@@ -429,6 +477,7 @@
     "id": 55,
     "name": {
       "en": "Tea",
+      "es": "Té",
       "ua": "Чай"
     },
     "parentId": 51
@@ -437,6 +486,7 @@
     "id": 57,
     "name": {
       "en": "Fresh juice",
+      "es": "Zumos naturales",
       "ua": "Свіжовичавлений сік"
     },
     "delivery": true,
@@ -446,6 +496,7 @@
     "id": 56,
     "name": {
       "en": "Natural lemonades",
+      "es": "Limonadas naturales",
       "ua": "Натуральні Лимонади"
     },
     "delivery": true,
@@ -455,6 +506,7 @@
     "id": 58,
     "name": {
       "en": "Irish whiskey",
+      "es": "Whiskey irlandés",
       "ua": "Віскі Ірландський"
     },
     "parentId": 41
@@ -463,6 +515,7 @@
     "id": 59,
     "name": {
       "en": "Scotch whisky",
+      "es": "Whisky escocés",
       "ua": "Шотландський Віскі"
     },
     "parentId": 41
@@ -471,6 +524,7 @@
     "id": 65,
     "name": {
       "en": "American whiskey",
+      "es": "Whiskey americano",
       "ua": "Віскі США"
     },
     "parentId": 41
@@ -479,6 +533,7 @@
     "id": 66,
     "name": {
       "en": "Desserts",
+      "es": "Postres",
       "ua": "Десерти"
     },
     "delivery": true,
@@ -488,6 +543,7 @@
     "id": 63,
     "name": {
       "en": "Ice cream",
+      "es": "Helados",
       "ua": "Морозиво"
     },
     "parentId": 61
@@ -496,6 +552,7 @@
     "id": 68,
     "name": {
       "en": "Crêpes",
+      "es": "Crepes",
       "ua": "Млинці"
     },
     "delivery": true,
@@ -505,6 +562,7 @@
     "id": 69,
     "name": {
       "en": "Varenyky",
+      "es": "Varéniki",
       "ua": "Вареники"
     },
     "delivery": true,
@@ -514,6 +572,7 @@
     "id": 71,
     "name": {
       "en": "Soups",
+      "es": "Sopas",
       "ua": "Перші страви"
     },
     "delivery": true,
@@ -523,6 +582,7 @@
     "id": 72,
     "name": {
       "en": "Appetizers",
+      "es": "Entrantes",
       "ua": "Смаколики"
     },
     "delivery": true,
@@ -532,6 +592,7 @@
     "id": 73,
     "name": {
       "en": "Main courses",
+      "es": "Platos principales",
       "ua": "Основні страви"
     },
     "delivery": true,
@@ -541,6 +602,7 @@
     "id": 74,
     "name": {
       "en": "Khachapuri",
+      "es": "Jachapuri",
       "ua": "Хачапурі"
     },
     "delivery": true,
@@ -550,6 +612,7 @@
     "id": 75,
     "name": {
       "en": "Penovani puff pastry khachapuri",
+      "es": "Jachapuri penovani de hojaldre",
       "ua": "Пеновани-листковий"
     },
     "delivery": true,
@@ -559,6 +622,7 @@
     "id": 76,
     "name": {
       "en": "Imeretian khachapuri",
+      "es": "Jachapuri imeretiano",
       "ua": "Імеретинський"
     },
     "delivery": true,
@@ -568,6 +632,7 @@
     "id": 77,
     "name": {
       "en": "Megrelian khachapuri",
+      "es": "Jachapuri megreliano",
       "ua": "Мегрельський"
     },
     "delivery": true,
@@ -577,6 +642,7 @@
     "id": 78,
     "name": {
       "en": "Pizza",
+      "es": "Pizza",
       "ua": "Піца"
     },
     "delivery": true,
@@ -586,6 +652,7 @@
     "id": 79,
     "name": {
       "en": "Salads",
+      "es": "Ensaladas",
       "ua": "Салати"
     },
     "delivery": true,

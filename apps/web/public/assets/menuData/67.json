@@ -4,10 +4,12 @@
     "image": null,
     "name": {
       "en": "Crêpes with cream cheese and lightly salted Norwegian salmon",
+      "es": "Crepes con queso crema y salmón noruego ligeramente salado",
       "ua": "Млинці з крем сиром та слабо солоним норвезьким лососем"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -34,10 +36,12 @@
     },
     "name": {
       "en": "Crêpes with red caviar",
+      "es": "Crepes con caviar rojo",
       "ua": "Млинці з Червоною Ікрою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -61,10 +65,12 @@
     "image": { "thumb": "m7t.jpg", "full": ["m7.jpg"] },
     "name": {
       "en": "Crêpes with meat and sour cream",
+      "es": "Crepes con carne y crema agria",
       "ua": "Млинці з м'ясом та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -88,10 +94,12 @@
     "image": { "thumb": "m8t.jpg", "full": ["m8.jpg"] },
     "name": {
       "en": "Breaded crêpes with chicken julienne",
+      "es": "Crepes empanadas con juliana de pollo",
       "ua": "Млинці з курячим жульєном в паніровці"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -115,10 +123,12 @@
     "image": { "thumb": "m6t.jpg", "full": ["m6.jpg"] },
     "name": {
       "en": "Crêpes with cottage cheese and sour cream",
+      "es": "Crepes con requesón y crema agria",
       "ua": "Млинці з сиром та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -142,10 +152,12 @@
     "image": { "thumb": "m1t.jpg", "full": ["m1.jpg"] },
     "name": {
       "en": "Crêpes with cherries and cottage cheese",
+      "es": "Crepes con cerezas y requesón",
       "ua": "Млинці з вишнею та сиром"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -169,10 +181,12 @@
     "image": { "thumb": "m4t.jpg", "full": ["m4.jpg"] },
     "name": {
       "en": "Crêpes with raspberries and cottage cheese",
+      "es": "Crepes con frambuesas y requesón",
       "ua": "Млинці з малиною та сиром"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -196,10 +210,12 @@
     "image": { "thumb": "m5t.jpg", "full": ["m5.jpg"] },
     "name": {
       "en": "Crêpes with condensed milk",
+      "es": "Crepes con leche condensada",
       "ua": "Млинці зі згущеним молоком"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -223,10 +239,12 @@
     "image": { "thumb": "m3t.jpg", "full": ["m3.jpg"] },
     "name": {
       "en": "Crêpes with toffee",
+      "es": "Crepes con dulce de leche",
       "ua": "Млинці з Ірискою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -250,10 +268,12 @@
     "image": { "thumb": "n2t.jpg", "full": ["n2.jpg"] },
     "name": {
       "en": "Varenyky with meat and sour cream",
+      "es": "Varéniki con carne y crema agria",
       "ua": "Вареники з м'ясом та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -277,10 +297,12 @@
     "image": null,
     "name": {
       "en": "Varenyky with cottage cheese and sour cream",
+      "es": "Varéniki con requesón y crema agria",
       "ua": "Вареники з сиром та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -304,10 +326,12 @@
     "image": { "thumb": "v2t.jpg", "full": ["v2.jpg"] },
     "name": {
       "en": "Varenyky with braised cabbage and fried onion",
+      "es": "Varéniki con col estofada y cebolla frita",
       "ua": "Вареники з тушкованою капустою з цибулевою зажаркою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -331,10 +355,12 @@
     "image": { "thumb": "v2t.jpg", "full": ["v2.jpg"] },
     "name": {
       "en": "Varenyky with potatoes, mushrooms and fried onion",
+      "es": "Varéniki con patata, setas y cebolla frita",
       "ua": "Вареники з картоплею та грибами з цибулевою зажаркою"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -358,10 +384,12 @@
     "image": { "thumb": "v1t.jpg", "full": ["v1.jpg"] },
     "name": {
       "en": "Varenyky with cherries and sour cream",
+      "es": "Varéniki con cerezas y crema agria",
       "ua": "Вареники з вишнею та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -385,10 +413,12 @@
     "image": null,
     "name": {
       "en": "Varenyky with raspberries and sour cream",
+      "es": "Varéniki con frambuesas y crema agria",
       "ua": "Вареники з малиною та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
@@ -412,10 +442,12 @@
     "image": { "thumb": "n1t.jpg", "full": ["n1.jpg"] },
     "name": {
       "en": "Varenyky with bilberries and sour cream",
+      "es": "Varéniki con arándanos silvestres y crema agria",
       "ua": "Вареники з черникою та сметаною"
     },
     "description": {
       "en": "",
+      "es": "",
       "ua": ""
     },
     "price": {
