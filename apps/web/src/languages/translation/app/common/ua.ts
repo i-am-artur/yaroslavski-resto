@@ -7,6 +7,14 @@ export const commonT = {
     languageSelect: 'Вибір мови',
     categorySelect: 'Вибір категорії',
   },
+  modeSwitch: {
+    label: 'Спосіб замовлення',
+    eatIn: 'У закладі',
+    delivery: 'Доставка',
+  },
+  tableSession: {
+    expired: 'Сесія за столиком завершилася. Відскануйте QR-код ще раз',
+  },
   callService: {
     callWaiter: 'Виклик офіціанта',
   },

@@ -3,7 +3,10 @@ import { faUtensils } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import dynamic from 'next/dynamic';
 import { Fragment, useState } from 'react';
-import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import {
+  useAppContext,
+  useOrderingContext,
+} from '../../../../../../../src/app/context/AppContext';
 import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { capacityUnit } from '../../../../../../../src/product/utils';
 import { css, cx } from '../../../../../../../styled-system/css';
@@ -17,14 +20,14 @@ export default function Prices(props: { value: any }) {
   const appCtx = useAppContext();
   const cartDispatch = useCartDispatch();
 
-  const [selectedPrice, setSelectedPrice] = useState<any>(props.value.price.qr[0]);
+  const { canOrder, prices } = useOrderingContext();
   const [showAddedOrder, setShowAddedOrder] = useState(false);
-  const canOrder = !!appCtx?.table?.name || appCtx?.delivery?.isDelivery;
-  // const canOrder = true;
 
-  const qrPrice = props.value.price.qr;
-  const deliveryPrice = props.value.price.delivery ?? [];
-  const price = appCtx?.delivery?.isDelivery ? deliveryPrice : qrPrice;
+  // Keep the chosen size, not the price: the price always comes from the active mode's list.
+  const price = prices(props.value);
+  const [selectedCapacity, setSelectedCapacity] = useState<any>(null);
+  const selectedPrice =
+    price.find((el: any) => el.capacity === selectedCapacity) ?? price[0];
 
   return (
     price.length > 0 && (
@@ -55,7 +58,7 @@ export default function Prices(props: { value: any }) {
               >
                 {canOrder && price.length > 1 ? (
                   <button
-                    onClick={() => setSelectedPrice(el)}
+                    onClick={() => setSelectedCapacity(el.capacity)}
                     disabled={canOrder ? false : true}
                     className={cx(
                       canOrder &&
@@ -63,15 +66,16 @@ export default function Prices(props: { value: any }) {
                           zIndex: 0,
                           padding: '2px',
                           border:
-                            selectedPrice.value === el.value
+                            selectedPrice.capacity === el.capacity
                               ? '2px solid black'
                               : '2px solid #808080',
-                          color: selectedPrice.value === el.value ? 'black' : '#6d6d6d',
+                          color:
+                            selectedPrice.capacity === el.capacity ? 'black' : '#6d6d6d',
                           borderRadius: '4px',
                           fontWeight:
-                            selectedPrice.value === el.value ? 'bolder' : 'normal',
+                            selectedPrice.capacity === el.capacity ? 'bolder' : 'normal',
                           backgroundColor:
-                            selectedPrice.value === el.value ? '#f5f5f5' : 'white',
+                            selectedPrice.capacity === el.capacity ? '#f5f5f5' : 'white',
                         })
                     )}
                   >

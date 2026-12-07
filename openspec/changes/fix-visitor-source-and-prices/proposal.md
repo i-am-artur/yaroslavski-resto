@@ -13,7 +13,7 @@ In delivery mode, eat-in prices go into the cart and the Telegram order while th
   - Anything else, including `?isDelivery=0` and unknown table ids: eat-in mode with no table session.
 - Add an **Eat-in | Delivery** switch to the options bar on the menu and basket pages, placed before "Call a waiter" and the basket button. Every visitor sees it, so website visitors can place delivery orders too.
 - **BREAKING (behaviour):** a table session expires exactly **1 hour** after the QR scan. Activity does not extend it. It is checked on load, on a timer while the page is open, and before an order or waiter call is sent. On expiry the table and the eat-in cart are cleared and the visitor is asked to scan the QR code again.
-- Ordering is allowed in delivery mode, or in eat-in mode with a valid table session. The waiter call is available only in eat-in mode with a valid table session. Eat-in without a table session shows the menu plus a hint to scan the QR code.
+- Ordering is allowed in delivery mode, or in eat-in mode with a valid table session. The waiter call is available only in eat-in mode with a valid table session. Eat-in without a table session shows the menu only.
 - Fix the price bug: prices always come from the active mode (`price.qr` for eat-in, `price.delivery` for delivery). The cart stores the selected size, so an item can never carry the other mode's price.
 - Eat-in and delivery keep separate carts. Switching modes shows the other cart and keeps both.
 

@@ -3,47 +3,32 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { useEffect } from 'react';
 import tables from '../../../public/assets/tables.json';
 import { useAppContextDispatch } from '../../../src/app/context/AppContext';
-import { lsSaveTableInfo } from '../../../src/localStorage/table';
-import { lsSaveIsDeliveryInfo } from '../../../src/localStorage/isDelivery';
 import { lsGetLanguage } from '../../../src/localStorage/language';
 import { defaultLanguage } from '../../../src/languages/data';
 
 export default function ClientPage() {
-  // lsDeleteTableInfo();
   const searchParams = useSearchParams();
   const router = useRouter();
   const appCtxDispatch = useAppContextDispatch();
-  const tableId = (() => {
-    const searchParamTableId = searchParams.get('tableId');
-    const tableIdInt = parseInt(searchParamTableId ?? '');
-    return isNaN(tableIdInt) ? null : tableIdInt;
-  })();
-
-  const tableName = tables.find((t: any) => t.id === tableId)?.name;
-
-  const isDelivery = (() => {
-    const searchParamIsDelivery = searchParams.get('isDelivery');
-    const isDeliveryInt = parseInt(searchParamIsDelivery ?? '');
-    return isNaN(isDeliveryInt) ? false : true;
-  })();
 
   useEffect(() => {
-    const table =
-      !!tableName && !!tableId
-        ? {
-            id: tableId,
-            name: tableName,
-            time: new Date().getTime(),
-          }
-        : null;
-    appCtxDispatch?.setTable(table);
-    appCtxDispatch?.setDelivery({ isDelivery, time: new Date().getTime() });
+    const tableId = parseInt(searchParams.get('tableId') ?? '');
+    const table = tables.find((t: any) => t.id === tableId);
 
-    lsSaveTableInfo(table);
-    lsSaveIsDeliveryInfo({ isDelivery });
+    // A known table wins over the delivery flag: a QR at a table is the stronger signal.
+    if (table) {
+      appCtxDispatch?.setMode('eat-in');
+      appCtxDispatch?.startTableSession({ id: table.id, name: table.name });
+    } else if (searchParams.get('isDelivery') === '1') {
+      appCtxDispatch?.setMode('delivery');
+      appCtxDispatch?.endTableSession();
+    } else {
+      appCtxDispatch?.setMode('eat-in');
+      appCtxDispatch?.endTableSession();
+    }
 
     router.replace(`/${lsGetLanguage() ?? defaultLanguage}/categories`);
-  }, [tableId]);
+  }, []);
 
   return <p></p>;
 }

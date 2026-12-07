@@ -8,6 +8,14 @@ export const commonT = {
     languageSelect: 'Selección de idioma',
     categorySelect: 'Selección de categoría',
   },
+  modeSwitch: {
+    label: 'Modo de pedido',
+    eatIn: 'En el local',
+    delivery: 'A domicilio',
+  },
+  tableSession: {
+    expired: 'Su sesión de mesa ha caducado. Escanee el código QR de nuevo',
+  },
   callService: {
     callWaiter: 'Llamar al camarero',
   },

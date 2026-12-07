@@ -87,7 +87,7 @@ The system SHALL check whether the table session has expired when a page loads, 
 - **THEN** the delivery cart keeps its items
 
 ### Requirement: Available actions depend on the ordering context
-In delivery mode the system SHALL allow adding to the basket and ordering, and SHALL hide the waiter call. In eat-in mode with a valid table session it SHALL allow ordering and the waiter call. In eat-in mode without a valid session it SHALL show the menu only, with a hint to scan the table QR code.
+In delivery mode the system SHALL allow adding to the basket and ordering, and SHALL hide the waiter call. In eat-in mode with a valid table session it SHALL allow ordering and the waiter call. In eat-in mode without a valid session it SHALL show the menu only.
 
 #### Scenario: Eat-in with a valid table
 - **WHEN** the mode is eat-in and the table session is valid
@@ -95,7 +95,7 @@ In delivery mode the system SHALL allow adding to the basket and ordering, and S
 
 #### Scenario: Eat-in without a table
 - **WHEN** the mode is eat-in and there is no valid table session
-- **THEN** prices are shown without "Add to order", the basket and waiter call are hidden, and a hint asks the visitor to scan the QR code at their table
+- **THEN** prices are shown without "Add to order", and the basket and waiter call are hidden
 
 #### Scenario: Delivery
 - **WHEN** the mode is delivery

@@ -2,7 +2,7 @@
 import { button } from '@repo/shared/styled-system/recipes';
 import { css, cx } from '../../../../../styled-system/css';
 import { useCart, useCartDispatch } from '../../_components/CartContext';
-import { useAppContext } from '../../../../../src/app/context/AppContext';
+import { useOrderingContext } from '../../../../../src/app/context/AppContext';
 import { useLanguage } from '../../../../../src/languages/LanguageContext';
 import { capacityUnit } from '../../../../../src/product/utils';
 import { telegramMessage } from '../../../../../src/services/service';
@@ -19,13 +19,13 @@ export default function Order(props: {
 }) {
   const cart = useCart();
   const cartDispatch = useCartDispatch();
-  const appCtx = useAppContext();
+  const { mode, tableSession, assertTableValid } = useOrderingContext();
   const { t } = useLanguage();
   const [orderError, setOrderError] = useState(false);
 
   // The order message goes to restaurant staff, so it stays in Ukrainian for any UI language.
   const clientContacts = (() => {
-    if (appCtx?.delivery?.isDelivery) {
+    if (mode === 'delivery') {
       return (
         `Им'я: ${props.clientContacts.name}\n` +
         `Адреса: ${props.clientContacts.address}\n` +
@@ -44,7 +44,10 @@ export default function Order(props: {
         onClick={async () => {
           props.onContactError(defaultContactError);
 
-          if (appCtx?.delivery?.isDelivery) {
+          // An expired table session empties the eat-in cart and shows the notice instead.
+          if (mode === 'eat-in' && !assertTableValid()) return;
+
+          if (mode === 'delivery') {
             if (
               props.clientContacts.name === '' ||
               props.clientContacts.address === '' ||
@@ -82,9 +85,9 @@ export default function Order(props: {
           const orderResponse = await telegramMessage(
             'Заказ ' +
               (() => {
-                if (appCtx?.delivery?.isDelivery) return 'доставка. \n';
+                if (mode === 'delivery') return 'доставка. \n';
 
-                return `: Стол ${appCtx?.table?.name}`;
+                return `: Стол ${tableSession?.name}`;
               })() +
               (() => {
                 const orderDate = new Date();

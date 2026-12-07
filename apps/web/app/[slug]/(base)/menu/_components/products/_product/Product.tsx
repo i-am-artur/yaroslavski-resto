@@ -4,7 +4,7 @@ import { Fragment, useState } from 'react';
 import Prices from './Prices';
 import Divider from '../../../../../../../src/ui/Divider';
 import { css } from '../../../../../../../styled-system/css';
-import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useOrderingContext } from '../../../../../../../src/app/context/AppContext';
 import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { localized } from '../../../../../../../src/languages/utils';
 // import FullView from './FullView';
@@ -13,12 +13,8 @@ const FullView = dynamic(() => import('./FullView'));
 export default function Product(props: { value: any }) {
   const [fullViewOpen, setFullViewOpen] = useState(false);
   const { lang } = useLanguage();
-  const appCtx = useAppContext();
-
-  const qrPrice = props.value.price.qr;
-  const deliveryPrice = props.value.price.delivery ?? [];
-  const price = appCtx?.delivery?.isDelivery ? deliveryPrice : qrPrice;
-  // const price = !props.value.price.delivery ? props.value.price.qr : [];
+  const { prices } = useOrderingContext();
+  const price = prices(props.value);
 
   // TODO: whisky USA are not shown
 

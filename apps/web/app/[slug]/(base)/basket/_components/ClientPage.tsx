@@ -6,7 +6,7 @@ import { css, cx } from '../../../../../styled-system/css';
 import Order from './Order';
 import Products from './Products';
 import Total from './Total';
-import { useAppContext } from '../../../../../src/app/context/AppContext';
+import { useOrderingContext } from '../../../../../src/app/context/AppContext';
 import { useLanguage } from '../../../../../src/languages/LanguageContext';
 import { useCart } from '../../_components/CartContext';
 import ClientContacts from './ClientContacts';
@@ -30,7 +30,7 @@ export const defaultContactError = {
 };
 
 export default function ClientPage() {
-  const appCtx = useAppContext();
+  const { mode, canOrder } = useOrderingContext();
   const cart = useCart();
   const { lang, t } = useLanguage();
   const [orderIsSent, setOrderIsSent] = useState(false);
@@ -52,59 +52,57 @@ export default function ClientPage() {
   return (
     <Fragment>
       <main className={css({ padding: 'side.h' })}>
-        {!orderIsSent &&
-          !cartIsEmpty &&
-          (appCtx?.table?.id || appCtx?.delivery?.isDelivery) && (
-            <Fragment>
-              <div
-                className={css({
-                  display: 'flex',
-                  justifyContent: 'space-between',
-                })}
-              >
-                <h4>{t.basket.item}</h4>
-                <h4>{t.basket.quantity}</h4>
-              </div>
-              <div
-                title='divider'
-                className={css({
-                  marginTop: 'unit.v',
-                  marginBottom: 'item.v',
-                  height: 1,
-                  width: '100%',
-                  backgroundColor: '#ccc',
-                })}
-              />
-              <Products cartItems={cart.cartItems} />
+        {!orderIsSent && !cartIsEmpty && canOrder && (
+          <Fragment>
+            <div
+              className={css({
+                display: 'flex',
+                justifyContent: 'space-between',
+              })}
+            >
+              <h4>{t.basket.item}</h4>
+              <h4>{t.basket.quantity}</h4>
+            </div>
+            <div
+              title='divider'
+              className={css({
+                marginTop: 'unit.v',
+                marginBottom: 'item.v',
+                height: 1,
+                width: '100%',
+                backgroundColor: '#ccc',
+              })}
+            />
+            <Products cartItems={cart.cartItems} />
 
-              <div
-                className={css({
-                  display: 'flex',
-                  justifyContent: 'flex-end',
-                  fontSize: '1.2rem',
-                  marginTop: 'unit.v',
-                })}
-              >
-                <span>
-                  {t.basket.total}: <Total value={total} /> &#8372;
-                </span>
-                <span className={css({ marginLeft: 'unit.h' })}> </span>
-              </div>
-              {appCtx.delivery?.isDelivery && (
-                <ClientContacts
-                  newClientContacts={clientContacts}
-                  onChange={setClientContacts}
-                  contactError={contactError}
-                />
-              )}
-
-              <Order
-                onOrder={() => setOrderIsSent(true)}
-                clientContacts={clientContacts}
-                onContactError={setContactError}
+            <div
+              className={css({
+                display: 'flex',
+                justifyContent: 'flex-end',
+                fontSize: '1.2rem',
+                marginTop: 'unit.v',
+              })}
+            >
+              <span>
+                {t.basket.total}: <Total value={total} /> &#8372;
+              </span>
+              <span className={css({ marginLeft: 'unit.h' })}> </span>
+            </div>
+            {mode === 'delivery' && (
+              <ClientContacts
+                newClientContacts={clientContacts}
+                onChange={setClientContacts}
+                contactError={contactError}
               />
-            </Fragment>
-          )}
+            )}
+
+            <Order
+              onOrder={() => setOrderIsSent(true)}
+              clientContacts={clientContacts}
+              onContactError={setContactError}
+            />
+          </Fragment>
+        )}
         {orderIsSent && (
           <h1
             className={css({ marginTop: '100px', textAlign: 'center', color: 'green' })}
@@ -112,7 +110,7 @@ export default function ClientPage() {
             {t.basket.thankYou}
           </h1>
         )}
-        {(cartIsEmpty || (!appCtx?.table?.id && !appCtx?.delivery?.isDelivery)) && (
+        {(cartIsEmpty || !canOrder) && (
           <NextLink
             href={`/${lang}/menu`}
             className={cx(

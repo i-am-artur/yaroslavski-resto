@@ -4,11 +4,14 @@ import {
   ReactNode,
   SetStateAction,
   createContext,
+  useCallback,
   useContext,
   useEffect,
   useState,
 } from 'react';
-import { useAppContext } from '../../../../src/app/context/AppContext';
+import { useOrderingContext } from '../../../../src/app/context/AppContext';
+import { lsGetCart, lsSaveCart } from '../../../../src/localStorage/cart';
+import { OrderingMode } from '../../../../src/localStorage/orderingMode';
 
 interface ICart {
   cartItems: any[];
@@ -28,55 +31,32 @@ export function useCartDispatch() {
   return useContext(cartDispatchContext);
 }
 
+// Eat-in and delivery keep separate carts; only the active mode's cart is exposed.
 export default function CartContext(props: { children: ReactNode | ReactNode[] }) {
-  const appCtx = useAppContext();
-  const [cartItems, setCartItems] = useState<any[]>([]);
+  const { mode, tableSession } = useOrderingContext();
+  const [carts, setCarts] = useState<Record<OrderingMode, any[]>>({
+    'eat-in': [],
+    delivery: [],
+  });
 
+  // Reload when the table session changes too: ending it empties the eat-in cart in storage.
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const cartItemsKey = (() => {
-        if (appCtx?.delivery?.isDelivery) return 'deliveryCartItems';
-        if (appCtx?.table?.id) return 'qrCartItems';
-        return '';
-      })();
+    setCarts({ 'eat-in': lsGetCart('eat-in'), delivery: lsGetCart('delivery') });
+  }, [mode, tableSession]);
 
-      if (cartItemsKey === '') return;
-
-      const lsCartItems = localStorage.getItem(cartItemsKey);
-
-      if (lsCartItems) {
-        const parsedCartItems = JSON.parse(lsCartItems);
-
-        const isLongTime =
-          new Date().getTime() - parsedCartItems?.time > 7 * 24 * 60 * 60 * 1000;
-        if (!isLongTime && parsedCartItems?.cartItems.length > 0) {
-          setCartItems(parsedCartItems?.cartItems);
-        }
-
-        if (isLongTime) {
-          return setCartItems([]);
-        }
-      }
-    }
-  }, [appCtx?.delivery?.isDelivery, appCtx?.table?.id]);
-
-  useEffect(() => {
-    const cartItemsKey = (() => {
-      if (appCtx?.delivery?.isDelivery) return 'deliveryCartItems';
-      if (appCtx?.table?.id) return 'qrCartItems';
-      return '';
-    })();
-
-    if (cartItemsKey !== '') {
-      window.localStorage.setItem(
-        cartItemsKey,
-        JSON.stringify({ cartItems, time: new Date().getTime() })
-      );
-    }
-  }, [cartItems]);
+  const setCartItems: Dispatch<SetStateAction<any[]>> = useCallback(
+    (value) => {
+      setCarts((pre) => {
+        const cartItems = typeof value === 'function' ? value(pre[mode]) : value;
+        lsSaveCart(mode, cartItems);
+        return { ...pre, [mode]: cartItems };
+      });
+    },
+    [mode]
+  );
 
   return (
-    <cartContext.Provider value={{ cartItems }}>
+    <cartContext.Provider value={{ cartItems: carts[mode] }}>
       <cartDispatchContext.Provider value={{ setCartItems }}>
         {props.children}
       </cartDispatchContext.Provider>

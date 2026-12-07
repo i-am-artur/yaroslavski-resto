@@ -78,7 +78,7 @@ This fixes the carry-over bug: switching modes changes which entry is read, not 
 
 ### D6. Mode switch UI
 
-There is a new `src/ui/buttons/ModeSwitch.tsx`, a two-button segmented control built from the existing `button` recipe. The active mode uses `variant: 'solid'` and the inactive one is outlined. It sits first in the options bar row in `menu/_components/Options.tsx`, and at the top of the basket page. Labels go in `common.modeSwitch.{eatIn, delivery}`. The "scan the QR" and "session expired" notices go in `common.tableSession.{scanToOrder, expired}`, translated into ua, en and es (`en`/`es` use `satisfies CommonT`).
+There is a new `src/ui/buttons/ModeSwitch.tsx`, a two-button segmented control built from the existing `button` recipe. The active mode uses `variant: 'solid'` and the inactive one is outlined. It sits first in the options bar row in `menu/_components/Options.tsx`, and at the top of the basket page. Labels go in `common.modeSwitch.{eatIn, delivery}`. The "session expired" notice goes in `common.tableSession.expired`, translated into ua, en and es (`en`/`es` use `satisfies CommonT`).
 
 The `Options` row now always renders: the switch is always shown, while the waiter call and basket follow `canCallWaiter` and `canOrder`.
 
@@ -94,7 +94,7 @@ A valid table wins over `isDelivery`, because a physical QR at a table is the st
 
 - [The device clock is wrong or changes] → Expiry uses wall-clock `Date.now()`. A guest who moves the clock back keeps the session longer. This is acceptable given the non-goal on enforcement.
 - [Old localStorage data after deploy] → The old `isDelivery` key is deleted on mount, and those visitors default to eat-in until they use the switch or the delivery link. Old `table` entries carry `time` rather than `scannedAt`. They are read with `scannedAt ?? time`, so a session older than 1h simply expires.
-- [A visitor in eat-in without a table thinks ordering is broken] → The persistent "scan the QR code at your table to order" hint in the options bar explains it.
+- [A visitor in eat-in without a table thinks ordering is broken] → Accepted: no hint is shown; only an expired session gets a notice.
 - [Static prerender has no `window`] → Storage helpers keep their `typeof window` guards. Context starts with `mode: 'eat-in'` and `tableSession: null`, then hydrates on mount. There may be a brief first-paint flash of eat-in pricing before a delivery visitor's mode loads, the same as today's behaviour.
 - [The 30s interval runs on every page] → The cost is negligible. It runs only while a table session exists.
 

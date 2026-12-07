@@ -2,7 +2,7 @@
 import { faUtensils } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import NextLink from 'next/link';
-import { useAppContext } from '../../../../../../../src/app/context/AppContext';
+import { useOrderingContext } from '../../../../../../../src/app/context/AppContext';
 import { useLanguage } from '../../../../../../../src/languages/LanguageContext';
 import { css, cx } from '../../../../../../../styled-system/css';
 import { button } from '../../../../../../../styled-system/recipes';
@@ -10,14 +10,12 @@ import { useCart } from '../../../../_components/CartContext';
 
 export default function ShowBasket() {
   const cart = useCart();
-  const appCtx = useAppContext();
+  const { canOrder } = useOrderingContext();
   const { lang, t } = useLanguage();
-  const table = appCtx?.table?.id;
-  const isDelivery = appCtx?.delivery?.isDelivery;
   const isDisabled = cart?.cartItems?.length === 0;
 
   return (
-    (table || isDelivery) && (
+    canOrder && (
       <NextLink
         aria-disabled={isDisabled}
         href={isDisabled ? '' : `/${lang}/basket`}
